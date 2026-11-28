@@ -126,8 +126,10 @@ def main(ids):
         kick = pd.Timestamp(comp['date'])
         pc = next((p for p in sm.get('pickcenter', []) if p.get('provider', {}).get('name') == 'DraftKings'), None)
         print(f"{an} @ {hn}  {kick.tz_convert('America/Chicago'):%a %b %d %I:%M %p} CT")
-        if comp['status']['type']['name'] != 'STATUS_SCHEDULED':
-            print('  [started - not carded]\n'); continue
+        stname = comp['status']['type']['name']
+        if comp['status']['type'].get('completed') or stname in ('STATUS_FINAL', 'STATUS_POSTPONED', 'STATUS_CANCELED'):
+            print(f'  [{stname} - not carded]\n'); continue
+        live = stname != 'STATUS_SCHEDULED'      # Chris bets live on DK: keep started games, with a warning
         if not pc:
             print('  [no DraftKings line on ESPN]\n'); continue
         sp = float(pc['spread']); tot = float(pc['overUnder'])
@@ -135,6 +137,9 @@ def main(ids):
         hsp = pc.get('homeTeamOdds', {}).get('spreadOdds'); asp = pc.get('awayTeamOdds', {}).get('spreadOdds')
         ovo, uno = pc.get('overOdds'), pc.get('underOdds')
         checks = []
+        if live:
+            checks.append(f"IN PROGRESS ({comp['status']['type'].get('shortDetail', stname)}): picks are vs the DK line ESPN shows; the model is PREGAME only - "
+                          "if DK's live line has moved with the score, the edge at the live price is unknown")
         for nm in (hn, an):
             if nm not in R['pass_epa'][1].index:
                 checks.append(f'NOT VERIFIED: {nm} is not in the ratings (name mismatch) - no pick')

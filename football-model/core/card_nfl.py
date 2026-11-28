@@ -83,8 +83,9 @@ def main(week=None):
         hn, an = ESPN2NFLV.get(ha, ha), ESPN2NFLV.get(aa, aa)
         kick = pd.Timestamp(comp['date'])
         print(f"{an} @ {hn}  {kick.tz_convert('America/Chicago'):%a %b %d %I:%M %p} CT")
-        if st != 'STATUS_SCHEDULED':
+        if comp['status']['type'].get('completed') or st in ('STATUS_FINAL', 'STATUS_POSTPONED', 'STATUS_CANCELED'):
             print(f'  [{st} - not carded]\n'); continue
+        live = st != 'STATUS_SCHEDULED'          # Chris bets live on DK: keep started games, with a warning
         sm = get(f"{E}/summary?event={e['id']}")
         pc = next((p for p in sm.get('pickcenter', []) if p.get('provider', {}).get('name') == 'DraftKings'), None)
         if not pc or pc.get('spread') is None:
@@ -94,6 +95,9 @@ def main(week=None):
         hsp = pc.get('homeTeamOdds', {}).get('spreadOdds'); asp = pc.get('awayTeamOdds', {}).get('spreadOdds')
         ovo, uno = pc.get('overOdds'), pc.get('underOdds')
         checks = []
+        if live:
+            checks.append(f"IN PROGRESS ({comp['status']['type'].get('shortDetail', st)}): picks are vs the DK line ESPN shows; the model is PREGAME only - "
+                          "if DK's live line has moved with the score, the edge at the live price is unknown")
         if hn not in R['pass_epa'][1].index or an not in R['pass_epa'][1].index:
             print(f'  ** NOT VERIFIED: {hn}/{an} not in the ratings - no pick\n'); continue
         g = sch[(sch.season == 2026) & (sch.home_team == hn) & (sch.away_team == an)]

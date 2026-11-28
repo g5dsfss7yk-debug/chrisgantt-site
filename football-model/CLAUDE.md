@@ -48,3 +48,5 @@ Betting work: football-model/core/HANDOFF.md (the old v3 README is retired). Sta
        every variable is known BEFORE kickoff.
    (g) When Chris questions an approach, test a genuinely different angle (different question or data), not the
        same model with more variables.
+   (h) Chris bets LIVE on DK after kickoff (Nov 28): never drop a game because it started - the cards keep in-progress
+       games with a warning that the model is pregame only and its edge holds only at the pregame line.
