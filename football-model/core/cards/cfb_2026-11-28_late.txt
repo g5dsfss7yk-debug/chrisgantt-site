@@ -1,0 +1,400 @@
+core COLLEGE card - 2026-11-28 23:58 UTC. DK lines from ESPN (DraftKings). No college pick passed with corrected data (amendment 23): every pick is a LEAN.
+** Ratings use play-by-play through 2026 week 12 only (the free data has not added later weeks).
+** In-season recalibration: margin +0.37 pts (from 1470 games this season), amendment 19.
+** Spreads are CENTERED (amendment 29, Chris's call): the model's recent home lean of +0.2 pts vs DK is removed.
+** No college injury list exists (ESPN: none) - injuries and starting lineups are NOT checked by any tool: check by hand.
+
+** Totals are SLATE-CENTERED (amendment 24/25): median model-vs-DK gap across these 19 games = +3.2 pts, removed so Overs/Unders are balanced. Run the card on the WHOLE day's slate.
+
+South Carolina @ Clemson  Sat Nov 28 02:10 PM CT
+  [STATUS_FINAL - not carded]
+
+Georgia Tech @ Georgia  Sat Nov 28 02:30 PM CT
+  [STATUS_FINAL - not carded]
+
+Duke @ Wake Forest  Sat Nov 28 02:30 PM CT
+  [STATUS_FINAL - not carded]
+
+USC @ UCLA  Sat Nov 28 02:30 PM CT
+  [STATUS_FINAL - not carded]
+
+Cincinnati @ BYU  Sat Nov 28 02:30 PM CT
+  [STATUS_FINAL - not carded]
+
+SMU @ Stanford  Sat Nov 28 02:30 PM CT
+  SPREAD  SMU -7 (-115.0)  model: SMU by 6.8, centered edge 0.1  LEAN (under 2 pts off: 51.9% 2020-22 / 52.7% 2023-26 - not proven)
+  WINNER  SMU (-285) model chance 67%, value at DK price -7%  LEAN (winner 3%+ value: ROI +19.8% / +0.7%, not proven)
+  TOTAL   Over 59.5 (-112.0)  model 63.2, slate gap +3.2 -> edge +0.5  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
+  DEFENSE SMU: pass D 62, run D 134, pass rush 42, takeaways 118, big plays allowed 127, success allowed 99 | composite -0.86 (rank 119 of 138)
+  DEFENSE Stanford: pass D 58, run D 112, pass rush 91, takeaways 41, big plays allowed 50, success allowed 76 | composite -0.08 (rank 71 of 138)
+  DEFENSE-FIRST (live test, no record yet): Stanford +7 (model SMU by 4.7, edge 2.3); Over 59.5 (model 61.4, edge 1.9)
+  inputs: QB value +0.211/+0.114, Elo 1668/1229, talent 764/706, rest 7/7 days, travel 1464 mi (away/home)
+  ** IN PROGRESS (0:49 - 4th): picks are vs the DK line ESPN shows; the model is PREGAME only - if DK's live line has moved with the score, the edge at the live price is unknown
+  ** Stanford QB: Davis Warren (most passes in last game: Stanford Cardinal at California Golden Bears; 20 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** SMU QB: Kevin Jennings (most passes in last game: SMU Mustangs at Notre Dame Fighting Irish; 31 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** CHANGE: spread (home) moved +10 -> +7 since the opener (DK via ESPN)
+  ** weather (ESPN forecast): 67F, gusts 3 mph, precip 0%
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+Penn State @ Maryland  Sat Nov 28 02:30 PM CT
+  SPREAD  Maryland +9.5 (-108.0)  model: Penn State by 8.2, centered edge 1.0  LEAN (under 2 pts off: 51.9% 2020-22 / 52.7% 2023-26 - not proven)
+  WINNER  Penn State (-340) model chance 70%, value at DK price -7%  LEAN (winner 3%+ value: ROI +19.8% / +0.7%, not proven)
+  TOTAL   Over 47.5 (-112.0)  model 52.5, slate gap +3.2 -> edge +1.8  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
+  DEFENSE Penn State: pass D 18, run D 105, pass rush 87, takeaways 107, big plays allowed 18, success allowed 30 | composite +0.23 (rank 50 of 138)
+  DEFENSE Maryland: pass D 59, run D 108, pass rush 41, takeaways 84, big plays allowed 96, success allowed 89 | composite -0.28 (rank 86 of 138)
+  DEFENSE-FIRST (live test, no record yet): Penn State -9.5 (model Penn State by 11.0, edge 1.5); Over 47.5 (model 47.6, edge 0.1)
+  inputs: QB value +0.167/+0.063, Elo 1798/1329, talent 774/720, rest 7/7 days, travel 135 mi (away/home)
+  ** IN PROGRESS (End of 4th): picks are vs the DK line ESPN shows; the model is PREGAME only - if DK's live line has moved with the score, the edge at the live price is unknown
+  ** Maryland QB: Malik Washington (most passes in last game: Maryland Terrapins at USC Trojans; 17 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** Penn State QB: Rocco Becht (most passes in last game: Rutgers Scarlet Knights at Penn State Nittany Lions; 45 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** CHANGE: spread (home) moved +7.5 -> +9.5 since the opener (DK via ESPN)
+  ** CHANGE: total moved 49.5 -> 47.5 since the opener (DK via ESPN)
+  ** weather (ESPN forecast): 48F, gusts 8 mph, precip 1%
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+Tulane @ South Florida  Sat Nov 28 02:30 PM CT
+  [STATUS_FINAL - not carded]
+
+UTEP @ Northern Illinois  Sat Nov 28 02:30 PM CT
+  [STATUS_FINAL - not carded]
+
+Massachusetts @ Bowling Green  Sat Nov 28 02:30 PM CT
+  [STATUS_FINAL - not carded]
+
+Jacksonville State @ Delaware  Sat Nov 28 02:30 PM CT
+  [STATUS_FINAL - not carded]
+
+UAB @ North Texas  Sat Nov 28 03:00 PM CT
+  SPREAD  North Texas -3 (-105.0)  model: North Texas by 3.8, centered edge 0.6  LEAN (under 2 pts off: 51.9% 2020-22 / 52.7% 2023-26 - not proven)
+  WINNER  North Texas (-148) model chance 60%, value at DK price +0%  LEAN (winner 3%+ value: ROI +19.8% / +0.7%, not proven)
+  TOTAL   Under 45.5 (-118.0)  model 46.4, slate gap +3.2 -> edge -2.2  LEAN (slate-centered, 2+ pts off: 52.0% 2020-22 / 55.7% 2023-26)
+  DEFENSE UAB: pass D 16, run D 40, pass rush 18, takeaways 30, big plays allowed 10, success allowed 24 | composite +1.40 (rank 15 of 138)
+  TURNOVER MISMATCH: UAB takeaways (top 25%) vs North Texas giveaways (worst 25%)
+  DEFENSE North Texas: pass D 132, run D 54, pass rush 57, takeaways 23, big plays allowed 132, success allowed 79 | composite -0.46 (rank 95 of 138)
+  DEFENSE-FIRST (live test, no record yet): UAB +3 (model UAB by 2.6, edge 5.6); Under 45.5 (model 43.6, edge 1.9)
+  inputs: QB value +0.239/-0.001, Elo 1368/1612, talent 606/602, rest 7/7 days, travel 598 mi (away/home)
+  ** IN PROGRESS (4:05 - 4th): picks are vs the DK line ESPN shows; the model is PREGAME only - if DK's live line has moved with the score, the edge at the live price is unknown
+  ** North Texas QB: Chris Jimerson Jr. (most passes in last game: North Texas Mean Green at Tulane Green Wave; 1 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** NOT VERIFIED - BACKUP QB: Chris Jimerson Jr. has 1 starts in the data (needs 4) - spread/total NOT VERIFIED
+  ** UAB QB: Ryder Burton (most passes in last game: UTSA Roadrunners at UAB Blazers; 12 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** CHANGE: total moved 48.5 -> 45.5 since the opener (DK via ESPN)
+  ** weather (ESPN forecast): 70F, gusts 21 mph, precip 0% - BAD WEATHER: passing/receiving/receptions Overs NOT VERIFIED
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+Oklahoma @ Missouri  Sat Nov 28 03:15 PM CT
+  SPREAD  Missouri +1.5 (-122.0)  model: Oklahoma by 0.4, centered edge 0.9  LEAN (under 2 pts off: 51.9% 2020-22 / 52.7% 2023-26 - not proven)
+  WINNER  Oklahoma (-112) model chance 51%, value at DK price -2%  LEAN (winner 3%+ value: ROI +19.8% / +0.7%, not proven)
+  TOTAL   Over 42.5 (-108.0)  model 46.6, slate gap +3.2 -> edge +0.9  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
+  DEFENSE Oklahoma: pass D 26, run D 35, pass rush 8, takeaways 88, big plays allowed 55, success allowed 27 | composite +0.94 (rank 25 of 138)
+  RUN-D MISMATCH: Oklahoma run defense (top 25%) vs Missouri run offense (worst 25%)
+  DEFENSE Missouri: pass D 55, run D 57, pass rush 63, takeaways 55, big plays allowed 45, success allowed 53 | composite +0.30 (rank 45 of 138)
+  DEFENSE-FIRST (live test, no record yet): Oklahoma -1.5 (model Oklahoma by 3.4, edge 1.9); Under 42.5 (model 40.0, edge 2.5)
+  inputs: QB value +0.204/+0.209, Elo 1676/1767, talent 851/808, rest 7/7 days, travel 382 mi (away/home)
+  ** IN PROGRESS (11:44 - 4th): picks are vs the DK line ESPN shows; the model is PREGAME only - if DK's live line has moved with the score, the edge at the live price is unknown
+  ** Missouri QB: Austin Simmons (most passes in last game: Kentucky Wildcats at Missouri Tigers; 15 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** Oklahoma QB: John Mateer (most passes in last game: Texas A&M Aggies at Oklahoma Sooners; 29 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** CHANGE: spread (home) moved -1.5 -> +1.5 since the opener (DK via ESPN)
+  ** weather (ESPN forecast): 51F, gusts 8 mph, precip 0%
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+Michigan State @ Rutgers  Sat Nov 28 03:15 PM CT
+  SPREAD  Rutgers +2.5 (-112.0)  model: Michigan State by 1.4, centered edge 0.9  LEAN (under 2 pts off: 51.9% 2020-22 / 52.7% 2023-26 - not proven)
+  WINNER  Michigan State (-130) model chance 54%, value at DK price -3%  LEAN (winner 3%+ value: ROI +19.8% / +0.7%, not proven)
+  TOTAL   Over 45.5 (-105.0)  model 50.5, slate gap +3.2 -> edge +1.8  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
+  DEFENSE Michigan State: pass D 97, run D 90, pass rush 35, takeaways 126, big plays allowed 14, success allowed 92 | composite -0.15 (rank 77 of 138)
+  PASS-RUSH MISMATCH: Michigan State pass rush (top 25%) vs Rutgers line that gives up sacks (worst 25%)
+  DEFENSE Rutgers: pass D 135, run D 113, pass rush 132, takeaways 90, big plays allowed 109, success allowed 126 | composite -1.52 (rank 131 of 138)
+  DEFENSE-FIRST (live test, no record yet): Michigan State -2.5 (model Michigan State by 6.6, edge 4.1); Over 45.5 (model 48.8, edge 3.3)
+  inputs: QB value -0.066/+0.217, Elo 1444/1304, talent 685/709, rest 8/7 days, travel 539 mi (away/home)
+  ** IN PROGRESS (12:04 - 4th): picks are vs the DK line ESPN shows; the model is PREGAME only - if DK's live line has moved with the score, the edge at the live price is unknown
+  ** Rutgers QB: AJ Surace (most passes in last game: Rutgers Scarlet Knights at Penn State Nittany Lions; 5 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** Michigan State QB: Kayd Coffman (most passes in last game: Oregon Ducks at Michigan State Spartans; 2 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** NOT VERIFIED - BACKUP QB: Kayd Coffman has 2 starts in the data (needs 4) - spread/total NOT VERIFIED
+  ** CHANGE: total moved 48.5 -> 45.5 since the opener (DK via ESPN)
+  ** weather (ESPN forecast): 46F, gusts 17 mph, precip 0% - BAD WEATHER: passing/receiving/receptions Overs NOT VERIFIED
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+Boise State @ Colorado State  Sat Nov 28 05:00 PM CT
+  SPREAD  Boise State -21.5 (-105.0)  model: Boise State by 22.4, centered edge 1.2  LEAN (under 2 pts off: 51.9% 2020-22 / 52.7% 2023-26 - not proven)
+  WINNER  Boise State (-1800) model chance 93%, value at DK price -2%  LEAN (winner 3%+ value: ROI +19.8% / +0.7%, not proven)
+  TOTAL   Under 77.5 (-108.0)  model 76.6, slate gap +3.2 -> edge -4.1  LEAN (slate-centered, 2+ pts off: 52.0% 2020-22 / 55.7% 2023-26)
+  DEFENSE Boise State: pass D 80, run D 94, pass rush 110, takeaways 105, big plays allowed 112, success allowed 49 | composite -0.60 (rank 106 of 138)
+  DEFENSE Colorado State: pass D 137, run D 138, pass rush 129, takeaways 137, big plays allowed 138, success allowed 138 | composite -4.04 (rank 138 of 138)
+  DEFENSE-FIRST (live test, no record yet): Boise State -21.5 (model Boise State by 31.8, edge 10.3); Over 77.5 (model 86.8, edge 9.3)
+  inputs: QB value +0.183/+0.248, Elo 1714/970, talent 641/640, rest 7/7 days, travel 606 mi (away/home)
+  ** IN PROGRESS (13:18 - 2nd): picks are vs the DK line ESPN shows; the model is PREGAME only - if DK's live line has moved with the score, the edge at the live price is unknown
+  ** Colorado State QB: Hauss Hejny (most passes in last game: Colorado State Rams at Fresno State Bulldogs; 9 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** Boise State QB: Maddux Madsen (most passes in last game: San Diego State Aztecs at Boise State Broncos; 32 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** CHANGE: total moved 75.5 -> 77.5 since the opener (DK via ESPN)
+  ** weather (ESPN forecast): 37F, gusts 28 mph, precip 74% - BAD WEATHER: passing/receiving/receptions Overs NOT VERIFIED
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+Kansas @ Oklahoma State  Sat Nov 28 05:15 PM CT
+  SPREAD  Oklahoma State -6 (-108.0)  model: Oklahoma State by 7.0, centered edge 0.7  LEAN (under 2 pts off: 51.9% 2020-22 / 52.7% 2023-26 - not proven)
+  WINNER  Oklahoma State (-225) model chance 67%, value at DK price -2%  LEAN (winner 3%+ value: ROI +19.8% / +0.7%, not proven)
+  TOTAL   Under 65.5 (-110.0)  model 65.7, slate gap +3.2 -> edge -3.0  LEAN (slate-centered, 2+ pts off: 52.0% 2020-22 / 55.7% 2023-26)
+  DEFENSE Kansas: pass D 29, run D 48, pass rush 59, takeaways 24, big plays allowed 57, success allowed 41 | composite +0.65 (rank 33 of 138)
+  TURNOVER MISMATCH: Kansas takeaways (top 25%) vs Oklahoma State giveaways (worst 25%)
+  DEFENSE Oklahoma State: pass D 115, run D 55, pass rush 75, takeaways 57, big plays allowed 130, success allowed 68 | composite -0.48 (rank 97 of 138)
+  DEFENSE-FIRST (live test, no record yet): Kansas +6 (model Oklahoma State by 2.6, edge 3.4); Under 65.5 (model 65.2, edge 0.3)
+  inputs: QB value +0.157/+0.270, Elo 1577/1557, talent 685/673, rest 7/7 days, travel 220 mi (away/home)
+  ** IN PROGRESS (2:11 - 1st): picks are vs the DK line ESPN shows; the model is PREGAME only - if DK's live line has moved with the score, the edge at the live price is unknown
+  ** Oklahoma State QB: Drew Mestemaker (most passes in last game: Oklahoma State Cowboys at Arizona State Sun Devils; 18 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** Kansas QB: Isaiah Marshall (most passes in last game: BYU Cougars at Kansas Jayhawks; 10 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** CHANGE: total moved 67.5 -> 65.5 since the opener (DK via ESPN)
+  ** weather (ESPN forecast): 57F, gusts 13 mph, precip 0%
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+Notre Dame @ Syracuse  Sat Nov 28 11:00 AM CT
+  [STATUS_FINAL - not carded]
+
+Boston College @ Miami  Sat Nov 28 11:00 AM CT
+  [STATUS_FINAL - not carded]
+
+Louisville @ Kentucky  Sat Nov 28 11:00 AM CT
+  [STATUS_FINAL - not carded]
+
+Michigan @ Ohio State  Sat Nov 28 11:00 AM CT
+  [STATUS_FINAL - not carded]
+
+NC State @ North Carolina  Sat Nov 28 11:00 AM CT
+  [STATUS_FINAL - not carded]
+
+UConn @ Wyoming  Sat Nov 28 11:00 AM CT
+  [STATUS_FINAL - not carded]
+
+Navy @ Charlotte  Sat Nov 28 11:00 AM CT
+  [STATUS_FINAL - not carded]
+
+Central Michigan @ Ball State  Sat Nov 28 11:00 AM CT
+  [STATUS_FINAL - not carded]
+
+Louisiana Tech @ Georgia Southern  Sat Nov 28 11:00 AM CT
+  [STATUS_FINAL - not carded]
+
+Illinois @ Northwestern  Sat Nov 28 11:30 AM CT
+  [STATUS_FINAL - not carded]
+
+LSU @ Arkansas  Sat Nov 28 11:45 AM CT
+  [STATUS_FINAL - not carded]
+
+Florida Atlantic @ East Carolina  Sat Nov 28 12:00 PM CT
+  [STATUS_FINAL - not carded]
+
+Kennesaw State @ Western Kentucky  Sat Nov 28 12:00 PM CT
+  [STATUS_FINAL - not carded]
+
+Marshall @ UL Monroe  Sat Nov 28 12:00 PM CT
+  [STATUS_FINAL - not carded]
+
+Southern Miss @ Old Dominion  Sat Nov 28 12:00 PM CT
+  [STATUS_FINAL - not carded]
+
+UCF @ Colorado  Sat Nov 28 01:00 PM CT
+  [STATUS_FINAL - not carded]
+
+Kansas State @ Iowa State  Sat Nov 28 01:00 PM CT
+  [STATUS_FINAL - not carded]
+
+Army @ Rice  Sat Nov 28 01:00 PM CT
+  [STATUS_FINAL - not carded]
+
+Coastal Carolina @ James Madison  Sat Nov 28 01:00 PM CT
+  [STATUS_FINAL - not carded]
+
+Louisiana @ Georgia State  Sat Nov 28 01:00 PM CT
+  [STATUS_FINAL - not carded]
+
+Liberty @ Missouri State  Sat Nov 28 01:00 PM CT
+  [STATUS_FINAL - not carded]
+
+Sam Houston @ Florida International  Sat Nov 28 01:00 PM CT
+  [STATUS_FINAL - not carded]
+
+New Mexico State @ Middle Tennessee  Sat Nov 28 01:00 PM CT
+  [STATUS_FINAL - not carded]
+
+Virginia @ Virginia Tech  Sat Nov 28 02:00 PM CT
+  [STATUS_FINAL - not carded]
+
+Troy @ Arkansas State  Sat Nov 28 02:00 PM CT
+  [STATUS_FINAL - not carded]
+
+San Diego State @ Washington State  Sat Nov 28 05:30 PM CT
+  SPREAD  Washington State -3.5 (-102.0)  model: Washington State by 5.5, centered edge 1.7  LEAN (under 2 pts off: 51.9% 2020-22 / 52.7% 2023-26 - not proven)
+  WINNER  Washington State (-170) model chance 64%, value at DK price +1%  LEAN (winner 3%+ value: ROI +19.8% / +0.7%, not proven)
+  TOTAL   Over 46.5 (-118.0)  model 51.6, slate gap +3.2 -> edge +1.9  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
+  DEFENSE San Diego State: pass D 61, run D 61, pass rush 82, takeaways 11, big plays allowed 95, success allowed 104 | composite +0.05 (rank 62 of 138)
+  DEFENSE Washington State: pass D 69, run D 81, pass rush 128, takeaways 111, big plays allowed 103, success allowed 46 | composite -0.61 (rank 108 of 138)
+  DEFENSE-FIRST (live test, no record yet): San Diego State +3.5 (model Washington State by 1.5, edge 2.0); Over 46.5 (model 47.6, edge 1.1)
+  inputs: QB value +0.124/+0.196, Elo 1313/1577, talent 609/630, rest 7/7 days, travel 964 mi (away/home)
+  ** IN PROGRESS (10:52 - 1st): picks are vs the DK line ESPN shows; the model is PREGAME only - if DK's live line has moved with the score, the edge at the live price is unknown
+  ** Washington State QB: Owen Eshelman (most passes in last game: Washington State Cougars at Texas State Bobcats; 5 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** San Diego State QB: Stone Saunders (most passes in last game: San Diego State Aztecs at Boise State Broncos; 4 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** CHANGE: spread (home) moved +3 -> -3.5 since the opener (DK via ESPN)
+  ** weather (ESPN forecast): 42F, gusts 6 mph, precip 0%
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+Tennessee @ Vanderbilt  Sat Nov 28 06:00 PM CT
+  SPREAD  Tennessee -14 (-108.0)  model: Tennessee by 13.9, centered edge 0.1  LEAN (under 2 pts off: 51.9% 2020-22 / 52.7% 2023-26 - not proven)
+  WINNER  Tennessee (-625) model chance 81%, value at DK price -5%  LEAN (winner 3%+ value: ROI +19.8% / +0.7%, not proven)
+  TOTAL   Over 42.5 (-115.0)  model 46.6, slate gap +3.2 -> edge +0.9  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
+  DEFENSE Tennessee: pass D 5, run D 46, pass rush 4, takeaways 19, big plays allowed 31, success allowed 13 | composite +1.64 (rank 8 of 138)
+  DEFENSE Vanderbilt: pass D 98, run D 68, pass rush 95, takeaways 106, big plays allowed 27, success allowed 80 | composite -0.25 (rank 85 of 138)
+  DEFENSE-FIRST (live test, no record yet): Tennessee -14 (model Tennessee by 19.7, edge 5.7); Under 42.5 (model 39.7, edge 2.8)
+  inputs: QB value +0.075/+0.275, Elo 1879/1549, talent 886/727, rest 7/7 days, travel 162 mi (away/home)
+  ** Vanderbilt QB: Jared Curtis (most passes in last game: Vanderbilt Commodores at Florida Gators; 8 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** Tennessee QB: George MacIntyre (most passes in last game: LSU Tigers at Tennessee Volunteers; 5 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** CHANGE: spread (home) moved +3 -> +14 since the opener (DK via ESPN)
+  ** CHANGE: total moved 57.5 -> 42.5 since the opener (DK via ESPN)
+  ** weather (ESPN forecast): 57F, gusts 10 mph, precip 0%
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+Purdue @ Indiana  Sat Nov 28 06:00 PM CT
+  SPREAD  Purdue +23.5 (-108.0)  model: Indiana by 23.7, centered edge 0.0  LEAN (under 2 pts off: 51.9% 2020-22 / 52.7% 2023-26 - not proven)
+  WINNER  Indiana (-2400) model chance 94%, value at DK price -2%  LEAN (winner 3%+ value: ROI +19.8% / +0.7%, not proven)
+  TOTAL   Under 53.5 (-110.0)  model 55.9, slate gap +3.2 -> edge -0.8  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
+  DEFENSE Purdue: pass D 133, run D 136, pass rush 125, takeaways 129, big plays allowed 134, success allowed 133 | composite -2.09 (rank 136 of 138)
+  DEFENSE Indiana: pass D 21, run D 27, pass rush 44, takeaways 8, big plays allowed 41, success allowed 25 | composite +1.23 (rank 17 of 138)
+  RUN-D MISMATCH: Indiana run defense (top 25%) vs Purdue run offense (worst 25%)
+  DEFENSE-FIRST (live test, no record yet): Indiana -23.5 (model Indiana by 33.5, edge 10.0); Over 53.5 (model 55.2, edge 1.7)
+  inputs: QB value +0.072/-0.070, Elo 1408/2061, talent 698/735, rest 7/7 days, travel 89 mi (away/home)
+  ** Indiana QB: Grant Wilson (most passes in last game: Indiana Hoosiers at Washington Huskies; 16 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** Purdue QB: Ryan Browne (most passes in last game: Wisconsin Badgers at Purdue Boilermakers; 18 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** weather (ESPN forecast): 47F, gusts 8 mph, precip 5%
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+Auburn @ Alabama  Sat Nov 28 06:30 PM CT
+  SPREAD  Alabama -12.5 (-112.0)  model: Alabama by 13.4, centered edge 0.7  LEAN (under 2 pts off: 51.9% 2020-22 / 52.7% 2023-26 - not proven)
+  WINNER  Alabama (-535) model chance 81%, value at DK price -4%  LEAN (winner 3%+ value: ROI +19.8% / +0.7%, not proven)
+  TOTAL   Under 52.5 (-110.0)  model 53.2, slate gap +3.2 -> edge -2.4  LEAN (slate-centered, 2+ pts off: 52.0% 2020-22 / 55.7% 2023-26)
+  DEFENSE Auburn: pass D 37, run D 45, pass rush 13, takeaways 20, big plays allowed 54, success allowed 62 | composite +0.86 (rank 26 of 138)
+  DEFENSE Alabama: pass D 23, run D 4, pass rush 6, takeaways 38, big plays allowed 25, success allowed 5 | composite +1.89 (rank 5 of 138)
+  DEFENSE-FIRST (live test, no record yet): Alabama -12.5 (model Alabama by 15.6, edge 3.1); Under 52.5 (model 47.0, edge 5.5)
+  inputs: QB value +0.102/+0.064, Elo 1618/1984, talent 828/974, rest 7/7 days, travel 127 mi (away/home)
+  ** Alabama QB: Austin Mack (most passes in last game: Chattanooga Mocs at Alabama Crimson Tide; 1 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** NOT VERIFIED - BACKUP QB: Austin Mack has 1 starts in the data (needs 4) - spread/total NOT VERIFIED
+  ** Auburn QB: Tristan Ti'a (most passes in last game: Samford Bulldogs at Auburn Tigers; 0 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** NOT VERIFIED - BACKUP QB: Tristan Ti'a has 0 starts in the data (needs 4) - spread/total NOT VERIFIED
+  ** CHANGE: spread (home) moved -10 -> -12.5 since the opener (DK via ESPN)
+  ** weather (ESPN forecast): 57F, gusts 5 mph, precip 0%
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+Washington @ Oregon  Sat Nov 28 06:30 PM CT
+  SPREAD  Washington +13.5 (-108.0)  model: Oregon by 13.6, centered edge 0.1  LEAN (under 2 pts off: 51.9% 2020-22 / 52.7% 2023-26 - not proven)
+  WINNER  Oregon (-575) model chance 81%, value at DK price -4%  LEAN (winner 3%+ value: ROI +19.8% / +0.7%, not proven)
+  TOTAL   Over 51.5 (-108.0)  model 54.8, slate gap +3.2 -> edge +0.1  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
+  DEFENSE Washington: pass D 44, run D 47, pass rush 100, takeaways 16, big plays allowed 107, success allowed 40 | composite +0.21 (rank 52 of 138)
+  DEFENSE Oregon: pass D 15, run D 59, pass rush 71, takeaways 43, big plays allowed 48, success allowed 18 | composite +0.71 (rank 32 of 138)
+  DEFENSE-FIRST (live test, no record yet): Oregon -13.5 (model Oregon by 15.0, edge 1.5); Under 51.5 (model 49.6, edge 1.9)
+  inputs: QB value +0.249/+0.107, Elo 1722/1890, talent 778/984, rest 7/8 days, travel 251 mi (away/home)
+  ** Oregon QB: Dylan Raiola (most passes in last game: Oregon Ducks at Michigan State Spartans; 25 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** Washington QB: Demond Williams Jr. (most passes in last game: Indiana Hoosiers at Washington Huskies; 18 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** CHANGE: spread (home) moved -15.5 -> -13.5 since the opener (DK via ESPN)
+  ** CHANGE: total moved 54.5 -> 51.5 since the opener (DK via ESPN)
+  ** weather (ESPN forecast): 53F, gusts 7 mph, precip 40%
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+Pittsburgh @ California  Sat Nov 28 06:30 PM CT
+  SPREAD  Pittsburgh -9.5 (-115.0)  model: Pittsburgh by 9.7, centered edge 0.4  LEAN (under 2 pts off: 51.9% 2020-22 / 52.7% 2023-26 - not proven)
+  WINNER  Pittsburgh (-355) model chance 73%, value at DK price -5%  LEAN (winner 3%+ value: ROI +19.8% / +0.7%, not proven)
+  TOTAL   Under 47.5 (-110.0)  model 49.1, slate gap +3.2 -> edge -1.6  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
+  DEFENSE Pittsburgh: pass D 75, run D 5, pass rush 22, takeaways 32, big plays allowed 67, success allowed 16 | composite +1.14 (rank 20 of 138)
+  RUN-D MISMATCH: Pittsburgh run defense (top 25%) vs California run offense (worst 25%)
+  DEFENSE California: pass D 85, run D 127, pass rush 121, takeaways 136, big plays allowed 117, success allowed 97 | composite -1.35 (rank 129 of 138)
+  DEFENSE-FIRST (live test, no record yet): Pittsburgh -9.5 (model Pittsburgh by 17.0, edge 7.5); Over 47.5 (model 47.9, edge 0.4)
+  inputs: QB value +0.032/-0.024, Elo 1611/1209, talent 675/752, rest 7/7 days, travel 2248 mi (away/home)
+  ** California QB: Jaron-Keawe Sagapolutele (most passes in last game: Stanford Cardinal at California Golden Bears; 15 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** Pittsburgh QB: Holden Geriner (most passes in last game: Pittsburgh Panthers at Louisville Cardinals; 4 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** CHANGE: spread (home) moved -7.5 -> +9.5 since the opener (DK via ESPN)
+  ** weather (ESPN forecast): 59F, gusts 8 mph, precip 0%
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+Arizona State @ Arizona  Sat Nov 28 08:00 PM CT
+  SPREAD  Arizona -9.5 (-112.0)  model: Arizona by 9.9, centered edge 0.1  LEAN (under 2 pts off: 51.9% 2020-22 / 52.7% 2023-26 - not proven)
+  WINNER  Arizona (-325) model chance 74%, value at DK price -3%  LEAN (winner 3%+ value: ROI +19.8% / +0.7%, not proven)
+  TOTAL   Under 52.5 (-108.0)  model 54.0, slate gap +3.2 -> edge -1.6  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
+  DEFENSE Arizona State: pass D 64, run D 33, pass rush 60, takeaways 101, big plays allowed 13, success allowed 66 | composite +0.31 (rank 44 of 138)
+  DEFENSE Arizona: pass D 60, run D 98, pass rush 38, takeaways 61, big plays allowed 93, success allowed 57 | composite +0.00 (rank 67 of 138)
+  DEFENSE-FIRST (live test, no record yet): Arizona State +9.5 (model Arizona by 8.6, edge 0.9); Under 52.5 (model 51.9, edge 0.6)
+  inputs: QB value -0.003/+0.136, Elo 1477/1800, talent 722/700, rest 7/7 days, travel 101 mi (away/home)
+  ** Arizona QB: Noah Fifita (most passes in last game: Arizona Wildcats at Kansas State Wildcats; 38 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** Arizona State QB: Jake Fette (most passes in last game: Oklahoma State Cowboys at Arizona State Sun Devils; 3 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** NOT VERIFIED - BACKUP QB: Jake Fette has 3 starts in the data (needs 4) - spread/total NOT VERIFIED
+  ** CHANGE: spread (home) moved -4.5 -> -9.5 since the opener (DK via ESPN)
+  ** weather (ESPN forecast): 63F, gusts 5 mph, precip 0%
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+Nevada @ UNLV  Sat Nov 28 08:00 PM CT
+  SPREAD  Nevada +4 (-110.0)  model: UNLV by 4.1, centered edge 0.1  LEAN (under 2 pts off: 51.9% 2020-22 / 52.7% 2023-26 - not proven)
+  WINNER  UNLV (-192) model chance 60%, value at DK price -5%  LEAN (winner 3%+ value: ROI +19.8% / +0.7%, not proven)
+  TOTAL   Over 44.5 (-110.0)  model 48.6, slate gap +3.2 -> edge +1.0  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
+  DEFENSE Nevada: pass D 31, run D 29, pass rush 86, takeaways 133, big plays allowed 4, success allowed 22 | composite +0.50 (rank 36 of 138)
+  DEFENSE UNLV: pass D 32, run D 80, pass rush 65, takeaways 6, big plays allowed 100, success allowed 85 | composite +0.25 (rank 47 of 138)
+  DEFENSE-FIRST (live test, no record yet): Nevada +4 (model UNLV by 3.3, edge 0.7); Under 44.5 (model 43.0, edge 1.5)
+  inputs: QB value -0.034/+0.021, Elo 1362/1482, talent 550/696, rest 7/7 days, travel 348 mi (away/home)
+  ** UNLV QB: Jackson Arnold (most passes in last game: UNLV Rebels at San José State Spartans; 27 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** Nevada QB: AJ Bianco (most passes in last game: Hawai'i Rainbow Warriors at Nevada Wolf Pack; 7 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** weather: Allegiant Stadium is a dome (ESPN/CFBD) - not a factor
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+Baylor @ Houston  Sat Nov 28 08:30 PM CT
+  SPREAD  Baylor +3.5 (-115.0)  model: Houston by 3.2, centered edge 0.6  LEAN (under 2 pts off: 51.9% 2020-22 / 52.7% 2023-26 - not proven)
+  WINNER  Houston (-162) model chance 58%, value at DK price -4%  LEAN (winner 3%+ value: ROI +19.8% / +0.7%, not proven)
+  TOTAL   Under 56.5 (-108.0)  model 58.0, slate gap +3.2 -> edge -1.7  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
+  DEFENSE Baylor: pass D 27, run D 32, pass rush 21, takeaways 25, big plays allowed 65, success allowed 44 | composite +0.99 (rank 23 of 138)
+  DEFENSE Houston: pass D 47, run D 125, pass rush 130, takeaways 72, big plays allowed 85, success allowed 94 | composite -0.68 (rank 113 of 138)
+  DEFENSE-FIRST (live test, no record yet): Baylor +3.5 (model Baylor by 1.5, edge 5.0); Under 56.5 (model 55.9, edge 0.6)
+  inputs: QB value -0.043/+0.080, Elo 1697/1574, talent 723/696, rest 7/7 days, travel 165 mi (away/home)
+  ** Houston QB: Keisean Henderson (most passes in last game: Houston Cougars at West Virginia Mountaineers; 1 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** NOT VERIFIED - BACKUP QB: Keisean Henderson has 1 starts in the data (needs 4) - spread/total NOT VERIFIED
+  ** Baylor QB: DJ Lagway (most passes in last game: Texas Tech Red Raiders at Baylor Bears; 14 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** CHANGE: total moved 54.5 -> 56.5 since the opener (DK via ESPN)
+  ** weather (ESPN forecast): 67F, gusts 17 mph, precip 0% - BAD WEATHER: passing/receiving/receptions Overs NOT VERIFIED
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+Texas State @ Utah State  Sat Nov 28 08:30 PM CT
+  SPREAD  Utah State +7.5 (-115.0)  model: Texas State by 6.9, centered edge 0.4  LEAN (under 2 pts off: 51.9% 2020-22 / 52.7% 2023-26 - not proven)
+  WINNER  Texas State (-290) model chance 67%, value at DK price -7%  LEAN (winner 3%+ value: ROI +19.8% / +0.7%, not proven)
+  TOTAL   Under 53.5 (-110.0)  model 56.7, slate gap +3.2 -> edge +0.0  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
+  DEFENSE Texas State: pass D 109, run D 23, pass rush 112, takeaways 113, big plays allowed 20, success allowed 36 | composite +0.00 (rank 65 of 138)
+  RUN-D MISMATCH: Texas State run defense (top 25%) vs Utah State run offense (worst 25%)
+  DEFENSE Utah State: pass D 52, run D 18, pass rush 102, takeaways 95, big plays allowed 43, success allowed 60 | composite +0.18 (rank 53 of 138)
+  DEFENSE-FIRST (live test, no record yet): Utah State +7.5 (model Texas State by 7.0, edge 0.5); Under 53.5 (model 53.1, edge 0.4)
+  inputs: QB value +0.284/+0.115, Elo 1569/1358, talent 625/544, rest 7/7 days, travel 1127 mi (away/home)
+  ** Utah State QB: McCae Hillstead (most passes in last game: Utah State Aggies at Oregon State Beavers; 9 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** Texas State QB: Brad Jackson (most passes in last game: Washington State Cougars at Texas State Bobcats; 16 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** weather (ESPN forecast): 37F, gusts 5 mph, precip 0%
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+Oregon State @ Fresno State  Sat Nov 28 09:00 PM CT
+  SPREAD  Oregon State +1.5 (-112.0)  model: Fresno State by 1.0, centered edge 0.8  LEAN (under 2 pts off: 51.9% 2020-22 / 52.7% 2023-26 - not proven)
+  WINNER  Fresno State (-120) model chance 52%, value at DK price -2%  LEAN (winner 3%+ value: ROI +19.8% / +0.7%, not proven)
+  TOTAL   Under 59.5 (-115.0)  model 59.4, slate gap +3.2 -> edge -3.3  LEAN (slate-centered, 2+ pts off: 52.0% 2020-22 / 55.7% 2023-26)
+  DEFENSE Oregon State: pass D 101, run D 69, pass rush 67, takeaways 68, big plays allowed 114, success allowed 109 | composite -0.48 (rank 98 of 138)
+  DEFENSE Fresno State: pass D 91, run D 63, pass rush 85, takeaways 67, big plays allowed 88, success allowed 112 | composite -0.36 (rank 88 of 138)
+  DEFENSE-FIRST (live test, no record yet): Fresno State -1.5 (model Fresno State by 1.9, edge 0.4); Over 59.5 (model 61.2, edge 1.7)
+  inputs: QB value +0.056/+0.144, Elo 1523/1634, talent 636/610, rest 7/7 days, travel 566 mi (away/home)
+  ** Fresno State QB: Jayden Mandal (most passes in last game: Colorado State Rams at Fresno State Bulldogs; 12 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** Oregon State QB: Maalik Murphy (most passes in last game: Utah State Aggies at Oregon State Beavers; 23 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** CHANGE: total moved 56.5 -> 59.5 since the opener (DK via ESPN)
+  ** weather (ESPN forecast): 52F, gusts 4 mph, precip 0%
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+Sacramento State @ Hawai'i  Sat Nov 28 10:00 PM CT
+  SPREAD  Hawai'i -13.5 (-112.0)  model: Hawai'i by 15.2, centered edge 1.4  LEAN (under 2 pts off: 51.9% 2020-22 / 52.7% 2023-26 - not proven)
+  WINNER  Hawai'i (-575) model chance 84%, value at DK price -2%  LEAN (winner 3%+ value: ROI +19.8% / +0.7%, not proven)
+  TOTAL   Over 39.5 (-112.0)  model 43.0, slate gap +3.2 -> edge +0.3  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
+  DEFENSE Sacramento State: pass D 43, run D 92, pass rush 77, takeaways 35, big plays allowed 101, success allowed 51 | composite +0.04 (rank 63 of 138)
+  TURNOVER MISMATCH: Sacramento State takeaways (top 25%) vs Hawai'i giveaways (worst 25%)
+  DEFENSE Hawai'i: pass D 99, run D 66, pass rush 81, takeaways 122, big plays allowed 81, success allowed 63 | composite -0.44 (rank 92 of 138)
+  DEFENSE-FIRST (live test, no record yet): Sacramento State +13.5 (model Hawai'i by 12.0, edge 1.5); Over 39.5 (model 40.3, edge 0.8)
+  inputs: QB value +0.000/+0.121, Elo 1063/1401, talent 561/557, rest 14/7 days, travel 2462 mi (away/home)
+  ** Hawai'i QB: Micah Alejado (most passes in last game: Hawai'i Rainbow Warriors at Nevada Wolf Pack; 17 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** Sacramento State QB: Brian Salazar Jr. (most passes in last game: Sacramento State Hornets at Central Michigan Chippewas; 0 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** NOT VERIFIED - BACKUP QB: Brian Salazar Jr. has 0 starts in the data (needs 4) - spread/total NOT VERIFIED
+  ** CHANGE: total moved 44.5 -> 39.5 since the opener (DK via ESPN)
+  ** weather (ESPN forecast): 74F, gusts 15 mph, precip 3% - BAD WEATHER: passing/receiving/receptions Overs NOT VERIFIED
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+BIAS CHECK (rule 7b): Overs 47% of totals, favorites 53% and home teams 53% of spread picks
