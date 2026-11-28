@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 from math import erf, sqrt
 import numpy as np, pandas as pd
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
-import data, nfl, cfb
+import data, nfl, cfb, defense
 
 E = 'https://site.api.espn.com/apis/site/v2/sports/football/nfl'
 LOG = os.path.join(HERE, 'picks', 'log.csv')
@@ -65,6 +65,7 @@ def last_starter(team):
 def main(week=None):
     H, bm, bt, sd, tmed, smed = model()
     R, lastwk = live_ratings(H)
+    DD, DR, DO = defense.build(R, sorted(R['pass_epa'][1].index))   # amendment 28
     T = json.load(open(os.path.join(HERE, 'results', 'nfl_test.json')))['results']
     rec = lambda k: f"tested {T[k]['early'][0] / max(T[k]['early'][1], 1):.1%} of {T[k]['early'][1]} 2011-17 / {T[k]['late'][0] / max(T[k]['late'][1], 1):.1%} of {T[k]['late'][1]} 2018-26"
     D = depth_now()
@@ -165,6 +166,20 @@ def main(week=None):
         r_ = BL['NFL (2021-23 / 2024-26)|CENTERED|' + ('2' if abs(ce) >= 2 else '0')]
         print(f"  TOTAL   {ou} {tot:g} ({ovo if ou == 'Over' else uno})  model {pt:.1f} - drift {tmed:+.1f} = centered edge {ce:+.1f}  "
               f"LEAN (centered: {r_['p1'][0] / max(r_['p1'][1], 1):.1%} 2021-23 / {r_['p2'][0] / max(r_['p2'][1], 1):.1%} 2024-26)")
+        # amendment 28: defense panel + defense-first live test
+        for tm_, op_ in ((an, hn), (hn, an)):
+            if tm_ in DD.index and op_ in DD.index:
+                for ln_ in defense.panel(tm_, op_, DD, DR, DO):
+                    print('  ' + ln_)
+        dm, dt = defense.defense_first(hn, an, -sp, tot, DD)
+        ds_t, ds_l, ds_p = (hn, sp, hsp) if dm > -sp else (an, -sp, asp)
+        dou = 'Over' if dt > tot else 'Under'
+        print(f"  DEFENSE-FIRST (live test, no record yet): {ds_t} {ds_l:+g} (model {hn if dm > 0 else an} by {abs(dm):.1f}, edge {abs(dm + sp):.1f}); "
+              f"{dou} {tot:g} (model {dt:.1f}, edge {abs(dt - tot):.1f})")
+        for mk, sd2, pk, ln, pr_, ex in (('df_spread', 'home' if dm > -sp else 'away', ds_t, ds_l, ds_p, round(dm, 2)),
+                                         ('df_total', dou.lower(), dou, tot, ovo if dou == 'Over' else uno, round(dt, 2))):
+            rows.append(dict(league='nfl', event=e['id'], kickoff=comp['date'], game=f'{an}@{hn}', market=mk, side=sd2, pick=pk, line=ln,
+                             price=pr_, label='DEFENSE-FIRST live test', model=ex, logged_at=now.isoformat(timespec='seconds'), result=None))
         # teaser leg: dog +1.5..+2.5
         dog = (hn, sp) if sp > 0 else (an, -sp)
         tz = json.load(open(os.path.join(HERE, 'results', 'nfl_test.json')))['results']['T']

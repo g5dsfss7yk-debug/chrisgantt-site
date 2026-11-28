@@ -315,3 +315,17 @@ early/late periods, freeze, checks a-k).
 27. (Nov 28, AFTER the amendment-26 result.) NFL card: spreads ROLLING-centered (qualified: 50.8% / 52.9%, home 51% /
     50%). College: no version qualified (balanced but 2023-26 hit 52.7% / 51.9% vs current 53.3%) - card keeps the
     current spreads, home lean shown by the bias check; Chris to decide whether to trade that for balance.
+28. (Nov 28, Chris: "defense has to be considered a variable" -> "Lets do both". Written BEFORE any live pick.)
+    (1) DEFENSE PANEL on every card (college and NFL): each team's opponent-adjusted defense from the card's own
+        ratings, ranked (1 = best): pass defense (pass EPA allowed), run defense (rush EPA allowed), pass rush (sack
+        rate forced), takeaways, big plays allowed, success rate allowed; plus MISMATCH flags: a top-25% pass rush vs
+        an offense in the worst 25% for sacks taken; top-25% takeaways vs worst-25% giveaways; top-25% run defense vs
+        worst-25% run offense (college ranks among FBS teams).
+    (2) DEFENSE-FIRST model, a LIVE test (Chris's view, weights set by judgment - NOT fitted, NOT tuned on results):
+        defense composite = mean of the z-scores of those six defensive ratings, re-scaled so 1 = one standard
+        deviation. Margin = DK line margin + 3.0 pts x (home composite - away composite).
+        Total = DK total - 2.0 pts x (home composite + away composite) (better defenses -> lower total).
+        Picks: the side/total the defense-first number favors; edge = distance from the DK line. Logged as
+        df_spread / df_total, label "DEFENSE-FIRST live test". No backtest record (by Chris's choice it is judged
+        on real games): after 100+ graded picks per league its record is compared with the main card on the same
+        games. The 3.0 / 2.0 weights are not changed before that comparison unless Chris asks.

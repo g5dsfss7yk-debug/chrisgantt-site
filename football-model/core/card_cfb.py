@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 from math import erf, sqrt
 import numpy as np, pandas as pd
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
-import data, cfb
+import data, cfb, defense
 
 E = 'https://site.api.espn.com/apis/site/v2/sports/football/college-football'
 LOG = os.path.join(HERE, 'picks', 'log.csv')
@@ -104,6 +104,7 @@ def main(ids):
     H, bm, bt, sd, corr, ncorr, tmed = model()
     R, lastwk = live_ratings(H)
     tal = data.cfb_talent([2026]).set_index('team').talent
+    DD, DR, DO = defense.build(R, list(tal.index))              # amendment 28: FBS teams
     th = data.cfb_team_home().dropna(subset=['tlat']).drop_duplicates('team').set_index('team')
     T2 = json.load(open(os.path.join(HERE, 'results', 'cfb_test2_firstqb.json')))['results']
     rec = lambda k: f"tested {T2[k]['early'][0] / max(T2[k]['early'][1], 1):.1%} of {T2[k]['early'][1]} 2017-22 / {T2[k]['late'][0] / max(T2[k]['late'][1], 1):.1%} of {T2[k]['late'][1]} 2023-26"
@@ -181,6 +182,21 @@ def main(ids):
         k_ = len(tot_items)                                   # amendment 24/25: total printed after the slate median is known
         tot_items.append(dict(pt=pt, tot=tot, ovo=ovo, uno=uno, eid=eid, kickoff=comp['date'], game=f'{an}@{hn}'))
         print(f"<<TOTAL_{k_}>>")
+        # amendment 28: defense panel + defense-first live test
+        for tm_, op_ in ((an, hn), (hn, an)):
+            if tm_ in DD.index and op_ in DD.index:
+                for ln_ in defense.panel(tm_, op_, DD, DR, DO):
+                    print('  ' + ln_)
+        if hn in DD.index and an in DD.index:
+            dm, dt = defense.defense_first(hn, an, -sp, tot, DD)
+            ds_t, ds_l, ds_p = (hn, sp, hsp) if dm > -sp else (an, -sp, asp)
+            dou = 'Over' if dt > tot else 'Under'
+            print(f"  DEFENSE-FIRST (live test, no record yet): {ds_t} {ds_l:+g} (model {hn if dm > 0 else an} by {abs(dm):.1f}, edge {abs(dm + sp):.1f}); "
+                  f"{dou} {tot:g} (model {dt:.1f}, edge {abs(dt - tot):.1f})")
+            for mk, sd_, pk, ln, pr, ex in (('df_spread', 'home' if dm > -sp else 'away', ds_t, ds_l, ds_p, round(dm, 2)),
+                                            ('df_total', dou.lower(), dou, tot, ovo if dou == 'Over' else uno, round(dt, 2))):
+                rows.append(dict(league='cfb', event=eid, kickoff=comp['date'], game=f'{an}@{hn}', market=mk, side=sd_, pick=pk, line=ln,
+                                 price=pr, label='DEFENSE-FIRST live test', model=ex, logged_at=now.isoformat(timespec='seconds'), result=None))
         print(f"  inputs: QB value {side['away']['qb_value']:+.3f}/{side['home']['qb_value']:+.3f}, Elo {side['away']['elo']:.0f}/{side['home']['elo']:.0f}, "
               f"talent {side['away']['talent']:.0f}/{side['home']['talent']:.0f}, rest {side['away']['rest']:.0f}/{side['home']['rest']:.0f} days, "
               f"travel {side['away']['travel'] * 1000:.0f} mi (away/home)")
