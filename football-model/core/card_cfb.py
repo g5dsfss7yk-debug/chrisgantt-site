@@ -33,7 +33,11 @@ def model():
     c2 = f[(f.season == 2026) & f.home_score.notna() & f.total_dk.notna()].sort_values('date').tail(400)
     c2 = c2[cfb.design(c2, 'total').notna().all(axis=1)]
     tmed = float(np.median(cfb.design(c2, 'total').values @ bt.values - c2.total_dk.values)) if len(c2) >= 200 else 0.0
-    return H, bm, bt, sd, corr, len(err), tmed
+    # amendment 29: rolling-centered spreads - median of (model margin - DK line margin) over the last 400 games
+    c3 = f[(f.season == 2026) & f.home_score.notna() & f.spread_dk.notna()].sort_values('date').tail(400)
+    c3 = c3[cfb.design(c3, 'margin').notna().all(axis=1)]
+    smed = float(np.median(cfb.design(c3, 'margin').values @ bm.values + corr + c3.spread_dk.values)) if len(c3) >= 200 else 0.0
+    return H, bm, bt, sd, corr, len(err), tmed, smed
 
 
 def live_ratings(H):
@@ -101,7 +105,7 @@ def qb_hist(qb):
 
 
 def main(ids):
-    H, bm, bt, sd, corr, ncorr, tmed = model()
+    H, bm, bt, sd, corr, ncorr, tmed, smed = model()
     R, lastwk = live_ratings(H)
     tal = data.cfb_talent([2026]).set_index('team').talent
     DD, DR, DO = defense.build(R, list(tal.index))              # amendment 28: FBS teams
@@ -112,6 +116,7 @@ def main(ids):
     print(f"core COLLEGE card - {now:%Y-%m-%d %H:%M} UTC. DK lines from ESPN (DraftKings). No college pick passed with corrected data (amendment 23): every pick is a LEAN.")
     print(f"** Ratings use play-by-play through 2026 week {lastwk} only (the free data has not added later weeks).")
     print(f"** In-season recalibration: margin {corr:+.2f} pts (from {ncorr} games this season), amendment 19.")
+    print(f"** Spreads are CENTERED (amendment 29, Chris's call): the model's recent home lean of {smed:+.1f} pts vs DK is removed.")
     print("** No college injury list exists (ESPN: none) - injuries and starting lineups are NOT checked by any tool: check by hand.\n")
     rows, tot_items = [], []
     bias = dict(over=0, total=0, fav=0, spread=0, home=0)
@@ -173,14 +178,15 @@ def main(ids):
         fr = pd.DataFrame([row])
         pm = float(cfb.predict(fr, bm, 'margin').iloc[0]) + corr; pt = float(cfb.predict(fr, bt, 'total').iloc[0])
         ph = 0.5 * (1 + erf(pm / (sd * sqrt(2))))
-        exp = -sp; edge = pm - exp
+        exp = -sp; edge = pm - exp - smed                 # amendment 29: rolling-centered (home lean removed)
         sp_team, sp_line, sp_price = (hn, sp, hsp) if edge > 0 else (an, -sp, asp)
         e2 = abs(edge) >= 2
         AP = json.load(open(os.path.join(HERE, 'results', 'approaches.json')))
-        r_ = AP['COLLEGE|1b|spread|2' if e2 else 'COLLEGE|1b|spread|0']
+        BS = json.load(open(os.path.join(HERE, 'results', 'balance_spread.json')))
+        r_ = BS['COLLEGE (2020-22 / 2023-26 DK)|R rolling|' + ('2' if e2 else '0')]
         lab = (f"LEAN ({'2+ pts off the line' if e2 else 'under 2 pts off'}: {r_['p1'][0] / r_['p1'][1]:.1%} 2020-22 / "
                f"{r_['p2'][0] / r_['p2'][1]:.1%} 2023-26 - not proven)")
-        print(f"  SPREAD  {sp_team} {sp_line:+g} ({sp_price})  model: {hn if pm > 0 else an} by {abs(pm):.1f}, edge {abs(edge):.1f}  {lab}")
+        print(f"  SPREAD  {sp_team} {sp_line:+g} ({sp_price})  model: {hn if pm > 0 else an} by {abs(pm):.1f}, centered edge {abs(edge):.1f}  {lab}")
         wt = hn if ph >= 0.5 else an; wp_ = max(ph, 1 - ph); wml = hml if ph >= 0.5 else aml
         val = wp_ - be(float(wml)) if wml else float('nan')
         print(f"  WINNER  {wt} ({wml}) model chance {wp_:.0%}, value at DK price {val:+.0%}  LEAN ({rec('winner 3%+ value') if False else 'winner 3%+ value: ROI +19.8% / +0.7%, not proven'})")

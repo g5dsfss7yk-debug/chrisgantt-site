@@ -329,3 +329,7 @@ early/late periods, freeze, checks a-k).
         df_spread / df_total, label "DEFENSE-FIRST live test". No backtest record (by Chris's choice it is judged
         on real games): after 100+ graded picks per league its record is compared with the main card on the same
         games. The 3.0 / 2.0 weights are not changed before that comparison unless Chris asks.
+29. (Nov 28 ~4 PM CT, Chris: "yes balance the college spreads" - his decision over the amendment-26 rule, which
+    kept the current spreads.) College card spreads: ROLLING-centered (amendment-26 tie-break: higher combined hit,
+    51.9% / 52.7%, home 47% / 48%; slate version 51.8% / 51.9%). Center = median of (model margin - line margin) over
+    the last 400 games of this season (DK lines), with the current in-season recalibration.
