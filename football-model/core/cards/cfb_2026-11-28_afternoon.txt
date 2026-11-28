@@ -1,23 +1,11 @@
-core COLLEGE card - 2026-11-28 20:22 UTC. DK lines from ESPN (DraftKings). No college pick passed with corrected data (amendment 23): every pick is a LEAN.
+core COLLEGE card - 2026-11-28 20:28 UTC. DK lines from ESPN (DraftKings). No college pick passed with corrected data (amendment 23): every pick is a LEAN.
 ** Ratings use play-by-play through 2026 week 12 only (the free data has not added later weeks).
 ** In-season recalibration: margin +0.37 pts (from 1470 games this season), amendment 19.
 ** No college injury list exists (ESPN: none) - injuries and starting lineups are NOT checked by any tool: check by hand.
 
 ** Totals are SLATE-CENTERED (amendment 24/25): median model-vs-DK gap across these 27 games = +3.2 pts, removed so Overs/Unders are balanced. Run the card on the WHOLE day's slate.
 
-Notre Dame @ Syracuse  Sat Nov 28 11:00 AM CT
-  [started - not carded]
-
-Boston College @ Miami  Sat Nov 28 11:00 AM CT
-  [started - not carded]
-
-Louisville @ Kentucky  Sat Nov 28 11:00 AM CT
-  [started - not carded]
-
 Michigan @ Ohio State  Sat Nov 28 11:00 AM CT
-  [started - not carded]
-
-Louisiana Tech @ Georgia Southern  Sat Nov 28 11:00 AM CT
   [started - not carded]
 
 Illinois @ Northwestern  Sat Nov 28 11:30 AM CT
@@ -71,6 +59,15 @@ Troy @ Arkansas State  Sat Nov 28 02:00 PM CT
 South Carolina @ Clemson  Sat Nov 28 02:10 PM CT
   [started - not carded]
 
+Notre Dame @ Syracuse  Sat Nov 28 11:00 AM CT
+  [started - not carded]
+
+Boston College @ Miami  Sat Nov 28 11:00 AM CT
+  [started - not carded]
+
+Louisville @ Kentucky  Sat Nov 28 11:00 AM CT
+  [started - not carded]
+
 NC State @ North Carolina  Sat Nov 28 11:00 AM CT
   [started - not carded]
 
@@ -81,6 +78,9 @@ Navy @ Charlotte  Sat Nov 28 11:00 AM CT
   [started - not carded]
 
 Central Michigan @ Ball State  Sat Nov 28 11:00 AM CT
+  [started - not carded]
+
+Louisiana Tech @ Georgia Southern  Sat Nov 28 11:00 AM CT
   [started - not carded]
 
 Georgia Tech @ Georgia  Sat Nov 28 02:30 PM CT
@@ -116,7 +116,7 @@ Duke @ Wake Forest  Sat Nov 28 02:30 PM CT
 USC @ UCLA  Sat Nov 28 02:30 PM CT
   SPREAD  UCLA +4.5 (-110.0)  model: USC by 4.2, edge 0.3  LEAN (under 2 pts off: 50.7% 2020-22 / 53.3% 2023-26 - not proven)
   WINNER  USC (-198) model chance 61%, value at DK price -6%  LEAN (winner 3%+ value: ROI +19.8% / +0.7%, not proven)
-  TOTAL   Over 45.5 (-112.0)  model 49.2, slate gap +3.2 -> edge +0.5  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
+  TOTAL   Over 45.5 (-110.0)  model 49.2, slate gap +3.2 -> edge +0.5  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
   DEFENSE USC: pass D 82, run D 78, pass rush 92, takeaways 47, big plays allowed 59, success allowed 87 | composite -0.12 (rank 75 of 138)
   DEFENSE UCLA: pass D 4, run D 12, pass rush 33, takeaways 1, big plays allowed 39, success allowed 8 | composite +1.89 (rank 6 of 138)
   DEFENSE-FIRST (live test, no record yet): UCLA +4.5 (model UCLA by 1.5, edge 6.0); Under 45.5 (model 42.0, edge 3.5)
@@ -188,14 +188,15 @@ Tulane @ South Florida  Sat Nov 28 02:30 PM CT
 UTEP @ Northern Illinois  Sat Nov 28 02:30 PM CT
   SPREAD  UTEP +5.5 (-108.0)  model: Northern Illinois by 5.2, edge 0.3  LEAN (under 2 pts off: 50.7% 2020-22 / 53.3% 2023-26 - not proven)
   WINNER  Northern Illinois (-218) model chance 63%, value at DK price -5%  LEAN (winner 3%+ value: ROI +19.8% / +0.7%, not proven)
-  TOTAL   Over 50.5 (-118.0)  model 55.4, slate gap +3.2 -> edge +1.8  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
+  TOTAL   Over 51.5 (-102.0)  model 56.3, slate gap +3.2 -> edge +1.6  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
   DEFENSE UTEP: pass D 138, run D 123, pass rush 137, takeaways 112, big plays allowed 131, success allowed 136 | composite -2.53 (rank 137 of 138)
   DEFENSE Northern Illinois: pass D 126, run D 137, pass rush 9, takeaways 135, big plays allowed 137, success allowed 137 | composite -2.00 (rank 135 of 138)
   PASS-RUSH MISMATCH: Northern Illinois pass rush (top 25%) vs UTEP line that gives up sacks (worst 25%)
-  DEFENSE-FIRST (live test, no record yet): Northern Illinois -5.5 (model Northern Illinois by 7.1, edge 1.6); Over 50.5 (model 59.6, edge 9.1)
+  DEFENSE-FIRST (live test, no record yet): Northern Illinois -5.5 (model Northern Illinois by 7.1, edge 1.6); Over 51.5 (model 60.6, edge 9.1)
   inputs: QB value +0.001/+0.275, Elo 1020/1055, talent 586/537, rest 8/7 days, travel 1202 mi (away/home)
   ** Northern Illinois QB: Taron Dickens (most passes in last game: Northern Illinois Huskies at North Dakota State Bison; 17 starts in the data) - starter NOT confirmed (no college injury/lineup data)
   ** UTEP QB: Raymond Moore III (most passes in last game: UTEP Miners at Air Force Falcons; 5 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** CHANGE: total moved 49.5 -> 51.5 since the opener (DK via ESPN)
   ** weather (ESPN forecast): 51F, gusts 22 mph, precip 0% - BAD WEATHER: passing/receiving/receptions Overs NOT VERIFIED
   ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
 
@@ -265,16 +266,16 @@ Oklahoma @ Missouri  Sat Nov 28 03:15 PM CT
 Michigan State @ Rutgers  Sat Nov 28 03:15 PM CT
   SPREAD  Rutgers +2.5 (-108.0)  model: Michigan State by 1.4, edge 1.1  LEAN (under 2 pts off: 50.7% 2020-22 / 53.3% 2023-26 - not proven)
   WINNER  Michigan State (-135) model chance 54%, value at DK price -4%  LEAN (winner 3%+ value: ROI +19.8% / +0.7%, not proven)
-  TOTAL   Over 45.5 (-112.0)  model 50.5, slate gap +3.2 -> edge +1.8  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
+  TOTAL   Over 46.5 (-108.0)  model 51.3, slate gap +3.2 -> edge +1.7  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
   DEFENSE Michigan State: pass D 97, run D 90, pass rush 35, takeaways 126, big plays allowed 14, success allowed 92 | composite -0.15 (rank 77 of 138)
   PASS-RUSH MISMATCH: Michigan State pass rush (top 25%) vs Rutgers line that gives up sacks (worst 25%)
   DEFENSE Rutgers: pass D 135, run D 113, pass rush 132, takeaways 90, big plays allowed 109, success allowed 126 | composite -1.52 (rank 131 of 138)
-  DEFENSE-FIRST (live test, no record yet): Michigan State -2.5 (model Michigan State by 6.6, edge 4.1); Over 45.5 (model 48.8, edge 3.3)
+  DEFENSE-FIRST (live test, no record yet): Michigan State -2.5 (model Michigan State by 6.6, edge 4.1); Over 46.5 (model 49.8, edge 3.3)
   inputs: QB value -0.066/+0.217, Elo 1444/1304, talent 685/709, rest 8/7 days, travel 539 mi (away/home)
   ** Rutgers QB: AJ Surace (most passes in last game: Rutgers Scarlet Knights at Penn State Nittany Lions; 5 starts in the data) - starter NOT confirmed (no college injury/lineup data)
   ** Michigan State QB: Kayd Coffman (most passes in last game: Oregon Ducks at Michigan State Spartans; 2 starts in the data) - starter NOT confirmed (no college injury/lineup data)
   ** NOT VERIFIED - BACKUP QB: Kayd Coffman has 2 starts in the data (needs 4) - spread/total NOT VERIFIED
-  ** CHANGE: total moved 48.5 -> 45.5 since the opener (DK via ESPN)
+  ** CHANGE: total moved 48.5 -> 46.5 since the opener (DK via ESPN)
   ** weather (ESPN forecast): 51F, gusts 28 mph, precip 0% - BAD WEATHER: passing/receiving/receptions Overs NOT VERIFIED
   ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
 
@@ -397,7 +398,7 @@ Pittsburgh @ California  Sat Nov 28 06:30 PM CT
 
 Arizona State @ Arizona  Sat Nov 28 08:00 PM CT
   SPREAD  Arizona -9.5 (-108.0)  model: Arizona by 9.9, edge 0.4  LEAN (under 2 pts off: 50.7% 2020-22 / 53.3% 2023-26 - not proven)
-  WINNER  Arizona (-310) model chance 74%, value at DK price -2%  LEAN (winner 3%+ value: ROI +19.8% / +0.7%, not proven)
+  WINNER  Arizona (-325) model chance 74%, value at DK price -3%  LEAN (winner 3%+ value: ROI +19.8% / +0.7%, not proven)
   TOTAL   Under 53.5 (-108.0)  model 54.9, slate gap +3.2 -> edge -1.8  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
   DEFENSE Arizona State: pass D 64, run D 33, pass rush 60, takeaways 101, big plays allowed 13, success allowed 66 | composite +0.31 (rank 44 of 138)
   DEFENSE Arizona: pass D 60, run D 98, pass rush 38, takeaways 61, big plays allowed 93, success allowed 57 | composite +0.00 (rank 67 of 138)
