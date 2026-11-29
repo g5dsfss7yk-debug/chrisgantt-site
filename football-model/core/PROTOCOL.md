@@ -338,3 +338,10 @@ early/late periods, freeze, checks a-k).
     allowed, sack rate forced, takeaways per game, big plays allowed; ranked among the same teams, a last-3 composite
     rank, and a TREND tag when the last-3 composite rank is far from the season composite rank (college 25+ ranks,
     NFL 6+): IMPROVING / SLIPPING. The defense-first model still uses the season ratings (amendment 28 unchanged).
+31. (Nov 28 night, Chris: "test it" - betting every model winner. Written BEFORE any result.) Today's card winners
+    went 34-8, +$10.26 on $84 at DK moneylines. TEST: $1 on the model's winner (chance > 50%) in EVERY game at the
+    moneyline (college: median listed ML 2020-22, DraftKings ML 2023-26; NFL: nflverse closing ML 2021-23 / 2024-26),
+    using the card's margin model (college: all-seasons fit + in-season recalibration; NFL: all-seasons fit) and its
+    normal win chance. Also split (information): heavy favorites (-300 or shorter), -299 to +100, underdogs; and only
+    when the model chance beats the moneyline break-even (value 0+ and 3+ pts). Season by season ROI. Pass = positive
+    ROI in BOTH periods, one-sided t-test p < 0.05 on profit per $1, 100+ bets each period. Else LEAN.
