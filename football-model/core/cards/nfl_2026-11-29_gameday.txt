@@ -1,29 +1,29 @@
-core NFL card - 2026-11-29 16:50 UTC. DK lines/injuries/weather from ESPN.
+core NFL card - 2026-11-29 17:13 UTC. DK lines/injuries/weather from ESPN.
 PROVEN TO MAKE MONEY: only the 6-pt teaser leg on dogs +1.5..+2.5 (76.5% / 77.1%, needs 73.9%). Everything else on this card is a LEAN - a pick, not a proven edge.
 STRAIGHT-UP PICKS: the model picks the winner right about 2 of 3 times, but betting every one at the moneyline lost (-3.5% / -1.9%).
 ** Ratings use play-by-play through 2026 week 12. Totals CENTERED (amendment 22/23): recent drift +0.5 pts removed - Overs/Unders balanced.
 
 NO @ CIN  Sun Nov 29 12:00 PM CT
   SPREAD  CIN -9.5 (-113.0)  model: CIN by 10.8, centered edge 1.1 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
-  STRAIGHT-UP PICK  CIN (-519) model chance 80%: NOT a good bet at this price (DK needs 84%, model says 80%)
-  TOTAL   Under 48.5 (-114.0)  model 42.1 - drift +0.5 = centered edge -6.9  LEAN (centered: 55.4% 2021-23 / 50.6% 2024-26)
+  STRAIGHT-UP PICK  CIN (-516) model chance 80%: NOT a good bet at this price (DK needs 84%, model says 80%)
+  TOTAL   Under 47.5 (-107.0)  model 41.2 - drift +0.5 = centered edge -6.8  LEAN (centered: 55.4% 2021-23 / 50.6% 2024-26)
   DEFENSE NO: pass D 20, run D 8, pass rush 9, takeaways 25, big plays allowed 19, success allowed 17 | composite +0.04 (rank 16 of 32)
     last 3 games: pass EPA allowed -0.02 (rank 17), rush EPA allowed -0.15 (rank 4), sacks on 10% of dropbacks (rank 11), takeaways 0.7/game (rank 19), big plays 5% (rank 12) | last-3 rank 8 of 32
     TREND: NO defense IMPROVING (season rank 16 -> last 3 rank 8)
   DEFENSE CIN: pass D 18, run D 23, pass rush 11, takeaways 29, big plays allowed 25, success allowed 14 | composite -0.45 (rank 22 of 32)
     last 3 games: pass EPA allowed -0.02 (rank 16), rush EPA allowed +0.02 (rank 23), sacks on 7% of dropbacks (rank 17), takeaways 0.0/game (rank 32), big plays 5% (rank 16) | last-3 rank 22 of 32
-  DEFENSE-FIRST (live test, no record yet): NO +9.5 (model CIN by 8.0, edge 1.5); Over 48.5 (model 49.3, edge 0.8)
-  >> PLAY: SPREAD CIN -9.5 (-113.0) edge 1.1 | TOTAL Under 48.5 (-114.0) edge 6.9  [LEAN unless it says PROVEN]
+  DEFENSE-FIRST (live test, no record yet): NO +9.5 (model CIN by 8.0, edge 1.5); Over 47.5 (model 48.3, edge 0.8)
+  >> PLAY: SPREAD CIN -9.5 (-113.0) edge 1.1 | TOTAL Under 47.5 (-107.0) edge 6.8  [LEAN unless it says PROVEN]
   ** NO starter NT Nathan Shepherd: Out
   ** NO starter TE Juwan Johnson: Out
-  ** weather (ESPN forecast): 50F, gusts 38 mph, precip 71% (forecast gusts used as wind - not tested) - BAD WEATHER: passing/receiving/receptions Overs NOT VERIFIED
+  ** weather (ESPN forecast): 48F, gusts 38 mph, precip 71% (forecast gusts used as wind - not tested) - BAD WEATHER: passing/receiving/receptions Overs NOT VERIFIED
   ** CHANGE: spread (home) moved -6.5 -> -9.5 since the opener (DK via ESPN)
   ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team. Re-run ~90 min before kickoff (inactives).
 
 NYG @ IND  Sun Nov 29 12:00 PM CT
-  SPREAD  IND +4.5 (-102.0)  model: NYG by 3.6, centered edge 0.7 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
-  STRAIGHT-UP PICK  NYG (-252) model chance 61%: NOT a good bet at this price (DK needs 72%, model says 61%)
-  TOTAL   Over 41.5 (-114.0)  model 43.9 - drift +0.5 = centered edge +1.9  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
+  SPREAD  IND +4.5 (-105.0)  model: NYG by 3.8, centered edge 0.5 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
+  STRAIGHT-UP PICK  NYG (-247) model chance 62%: NOT a good bet at this price (DK needs 71%, model says 62%)
+  TOTAL   Over 41.5 (-114.0)  model 43.6 - drift +0.5 = centered edge +1.5  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
   DEFENSE NYG: pass D 10, run D 20, pass rush 22, takeaways 6, big plays allowed 18, success allowed 13 | composite +0.23 (rank 12 of 32)
   TURNOVER MISMATCH: NYG takeaways (top 25%) vs IND giveaways (worst 25%)
     last 3 games: pass EPA allowed -0.15 (rank 10), rush EPA allowed -0.09 (rank 11), sacks on 8% of dropbacks (rank 14), takeaways 1.7/game (rank 5), big plays 6% (rank 17) | last-3 rank 7 of 32
@@ -31,10 +31,9 @@ NYG @ IND  Sun Nov 29 12:00 PM CT
     last 3 games: pass EPA allowed +0.01 (rank 19), rush EPA allowed +0.03 (rank 25), sacks on 7% of dropbacks (rank 20), takeaways 1.3/game (rank 10), big plays 7% (rank 24) | last-3 rank 21 of 32
     TREND: IND defense IMPROVING (season rank 27 -> last 3 rank 21)
   DEFENSE-FIRST (live test, no record yet): NYG -4.5 (model NYG by 8.2, edge 3.7); Over 41.5 (model 43.0, edge 1.5)
-  >> PLAY: SPREAD IND +4.5 (-102.0) edge 0.7 | TOTAL Over 41.5 (-114.0) edge 1.9  [LEAN unless it says PROVEN]
+  >> PLAY: SPREAD IND +4.5 (-105.0) edge 0.5 | TOTAL Over 41.5 (-114.0) edge 1.5  [LEAN unless it says PROVEN]
   ** IND starter RCB Charvarius Ward: Out
   ** QB CHANGE: IND starter Anthony Richardson Sr. did not start the last game - NOT VERIFIED
-  ** NYG starter LDE Shelby Harris: Out
   ** NYG starter NB Dru Phillips: Out
   ** weather: dome/closed roof
   ** CHANGE: spread (home) moved -2.5 -> +4.5 since the opener (DK via ESPN)
@@ -60,15 +59,16 @@ NYJ @ MIA  Sun Nov 29 12:00 PM CT
   ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team. Re-run ~90 min before kickoff (inactives).
 
 ATL @ MIN  Sun Nov 29 12:00 PM CT
-  SPREAD  MIN -6.5 (-116.0)  model: MIN by 7.1, centered edge 0.4 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
-  STRAIGHT-UP PICK  MIN (-313) model chance 71%: NOT a good bet at this price (DK needs 76%, model says 71%)
-  TOTAL   Over 41.5 (-104.0)  model 44.6 - drift +0.5 = centered edge +2.6  LEAN (centered: 55.4% 2021-23 / 50.6% 2024-26)
+  SPREAD  MIN -6.5 (-116.0)  model: MIN by 6.8, centered edge 0.1 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
+  STRAIGHT-UP PICK  MIN (-316) model chance 70%: NOT a good bet at this price (DK needs 76%, model says 70%)
+  TOTAL   Over 41.5 (-104.0)  model 44.9 - drift +0.5 = centered edge +2.9  LEAN (centered: 55.4% 2021-23 / 50.6% 2024-26)
   DEFENSE ATL: pass D 14, run D 18, pass rush 14, takeaways 24, big plays allowed 30, success allowed 19 | composite -0.50 (rank 24 of 32)
     last 3 games: pass EPA allowed -0.04 (rank 15), rush EPA allowed +0.04 (rank 27), sacks on 8% of dropbacks (rank 15), takeaways 0.3/game (rank 26), big plays 9% (rank 30) | last-3 rank 28 of 32
   DEFENSE MIN: pass D 13, run D 4, pass rush 1, takeaways 14, big plays allowed 4, success allowed 9 | composite +1.78 (rank 1 of 32)
     last 3 games: pass EPA allowed +0.16 (rank 24), rush EPA allowed -0.12 (rank 6), sacks on 14% of dropbacks (rank 2), takeaways 1.3/game (rank 10), big plays 5% (rank 14) | last-3 rank 6 of 32
   DEFENSE-FIRST (live test, no record yet): MIN -6.5 (model MIN by 13.3, edge 6.8); Under 41.5 (model 38.9, edge 2.6)
-  >> PLAY: SPREAD MIN -6.5 (-116.0) edge 0.4 | TOTAL Over 41.5 (-104.0) edge 2.6  [LEAN unless it says PROVEN]
+  >> PLAY: SPREAD MIN -6.5 (-116.0) edge 0.1 | TOTAL Over 41.5 (-104.0) edge 2.9  [LEAN unless it says PROVEN]
+  ** MIN starter RILB Blake Cashman: Out
   ** MIN starter LCB Isaiah Rodgers: Out
   ** ATL starter SS DeMarcco Hellams: Out
   ** weather: dome/closed roof
@@ -78,15 +78,15 @@ ATL @ MIN  Sun Nov 29 12:00 PM CT
 
 TEN @ JAX  Sun Nov 29 12:00 PM CT
   SPREAD  TEN +13.5 (-104.0)  model: JAX by 12.9, centered edge 0.8 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
-  STRAIGHT-UP PICK  JAX (-980) model chance 84%: NOT a good bet at this price (DK needs 91%, model says 84%)
-  TOTAL   Under 47.5 (-111.0)  model 46.6 - drift +0.5 = centered edge -1.4  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
+  STRAIGHT-UP PICK  JAX (-990) model chance 84%: NOT a good bet at this price (DK needs 91%, model says 84%)
+  TOTAL   Under 47.5 (-116.0)  model 46.6 - drift +0.5 = centered edge -1.4  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
   DEFENSE TEN: pass D 31, run D 21, pass rush 27, takeaways 10, big plays allowed 31, success allowed 31 | composite -1.78 (rank 31 of 32)
     last 3 games: pass EPA allowed +0.50 (rank 32), rush EPA allowed -0.10 (rank 7), sacks on 3% of dropbacks (rank 29), takeaways 1.7/game (rank 5), big plays 10% (rank 31) | last-3 rank 30 of 32
   DEFENSE JAX: pass D 4, run D 3, pass rush 28, takeaways 18, big plays allowed 3, success allowed 3 | composite +1.06 (rank 5 of 32)
     last 3 games: pass EPA allowed -0.16 (rank 9), rush EPA allowed -0.03 (rank 17), sacks on 4% of dropbacks (rank 27), takeaways 0.7/game (rank 19), big plays 3% (rank 2) | last-3 rank 15 of 32
     TREND: JAX defense SLIPPING (season rank 5 -> last 3 rank 15)
   DEFENSE-FIRST (live test, no record yet): JAX -13.5 (model JAX by 22.0, edge 8.5); Over 47.5 (model 48.9, edge 1.4)
-  >> PLAY: SPREAD TEN +13.5 (-104.0) edge 0.8 | TOTAL Under 47.5 (-111.0) edge 1.4  [LEAN unless it says PROVEN]
+  >> PLAY: SPREAD TEN +13.5 (-104.0) edge 0.8 | TOTAL Under 47.5 (-116.0) edge 1.4  [LEAN unless it says PROVEN]
   ** JAX starter WR Parker Washington: Out
   ** JAX starter RB Bhayshul Tuten: Out
   ** weather (ESPN forecast): 66F, gusts 10 mph, precip 34% (forecast gusts used as wind - not tested)
@@ -96,7 +96,7 @@ TEN @ JAX  Sun Nov 29 12:00 PM CT
 
 BAL @ HOU  Sun Nov 29 12:00 PM CT
   SPREAD  HOU -6.5 (-112.0)  model: HOU by 7.2, centered edge 0.5 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
-  STRAIGHT-UP PICK  HOU (-300) model chance 71%: NOT a good bet at this price (DK needs 75%, model says 71%)
+  STRAIGHT-UP PICK  HOU (-301) model chance 71%: NOT a good bet at this price (DK needs 75%, model says 71%)
   TOTAL   Over 47.5 (-110.0)  model 49.8 - drift +0.5 = centered edge +1.8  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
   DEFENSE BAL: pass D 24, run D 17, pass rush 26, takeaways 30, big plays allowed 22, success allowed 23 | composite -0.85 (rank 26 of 32)
     last 3 games: pass EPA allowed +0.17 (rank 25), rush EPA allowed -0.05 (rank 13), sacks on 5% of dropbacks (rank 23), takeaways 0.3/game (rank 26), big plays 6% (rank 21) | last-3 rank 25 of 32
@@ -213,7 +213,7 @@ DEN @ PIT  Fri Nov 27 02:00 PM CT
 
 CAR @ TB  Mon Nov 30 07:15 PM CT
   SPREAD  TB -3 (-112.0)  model: TB by 4.0, centered edge 0.8 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
-  STRAIGHT-UP PICK  TB (-168) model chance 62%: NOT a good bet at this price (DK needs 63%, model says 62%)
+  STRAIGHT-UP PICK  TB (-170) model chance 62%: NOT a good bet at this price (DK needs 63%, model says 62%)
   TOTAL   Over 43.5 (-110.0)  model 44.3 - drift +0.5 = centered edge +0.2  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
   DEFENSE CAR: pass D 23, run D 12, pass rush 32, takeaways 9, big plays allowed 7, success allowed 26 | composite -0.12 (rank 20 of 32)
     last 3 games: pass EPA allowed +0.04 (rank 20), rush EPA allowed -0.19 (rank 1), sacks on 5% of dropbacks (rank 24), takeaways 2.0/game (rank 3), big plays 5% (rank 4) | last-3 rank 4 of 32

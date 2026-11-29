@@ -1,342 +1,342 @@
 game,team,player,stat,line,side,chance,fair,proj,nv,flags,out,logged_at,result,play
-NO@CIN,CIN,Joe Burrow,passing_yards,278.5,Under,0.6164102564102564,-161,273.01831296566456,False,CHANGE: DK line moved 295.5 -> 278.5,False,2026-11-29T16:55:51+00:00,,True
-NO@CIN,NO,Tyler Shough,passing_yards,223.5,Over,0.5364102564102564,-116,202.7124298428302,True,CHANGE: DK line moved 245.5 -> 223.5; bad weather - Over NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Samaje Perine,rushing_yards,28.5,Under,0.6157622034360513,-160,26.267832647241846,False,,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Joe Burrow,rushing_yards,6.5,Under,0.6163076083992365,-161,7.39335981278401,False,,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,NO,Travis Etienne Jr.,rushing_yards,42.5,Over,0.5489500954458686,-122,51.769472467452346,False,CHANGE: DK line moved 47.5 -> 42.5,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,NO,Tyler Shough,rushing_yards,22.5,Over,0.5014998636487592,-101,30.121833665555954,False,CHANGE: DK line moved 19.5 -> 22.5,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Chase Brown,rushing_yards,45.5,Under,0.5331333515134987,-114,47.98847012509778,False,,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,NO,Alvin Kamara,receiving_yards,8.5,Over,0.5640614256245702,-129,14.80599040002256,True,bad weather - Over NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Mike Gesicki,receiving_yards,38.5,Under,0.622779878537871,-165,34.601346125650615,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 23.5 -> 38.5",False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Samaje Perine,receiving_yards,9.5,Over,0.6085262434104974,-155,19.886044691792513,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 7.5 -> 9.5; bad weather - Over NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,NO,Noah Fant,receiving_yards,18.5,Under,0.731377492550997,-272,10.643808555112601,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,NO,Travis Etienne Jr.,receiving_yards,12.5,Under,0.5768966307586523,-136,13.215083962541742,False,,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,NO,Chris Olave,receiving_yards,61.5,Under,0.5152973530422825,-106,67.47930232226562,False,CHANGE: DK line moved 69.5 -> 61.5,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Chase Brown,receiving_yards,26.5,Under,0.5527160210864084,-124,30.201929075369407,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Ja'Marr Chase,receiving_yards,100.5,Under,0.5661739429357168,-131,100.21038965463228,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 92.5 -> 100.5",False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Andrei Iosivas,receiving_yards,16.5,Under,0.5402246160898464,-117,19.59501739376453,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Dohnte Meyers,receiving_yards,24.5,Under,0.6288104515241806,-169,22.492345394616837,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,NO,Devaughn Vele,receiving_yards,25.5,Over,0.6049043199266644,-153,36.064693714201994,True,CHANGE: DK line moved 31.5 -> 25.5; bad weather - Over NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,NO,Jordyn Tyson,receiving_yards,45.5,Under,0.7637217829723846,-323,31.548212029405434,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Jack Endries,receiving_yards,10.5,Under,0.6445106578042631,-181,9.872360419087613,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED; ROLE CHECK: projection 9.9 vs 7.0/game this season - NOT VERIFIED; ROLE CHECK: no target in 33% of games - NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,NO,Alvin Kamara,receptions,1.5,Over,0.6660818713450292,-199,2.7087924500366625,True,bad weather - Over NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Mike Gesicki,receptions,3.5,Under,0.7065789473684211,-241,2.572446398099684,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Samaje Perine,receptions,1.5,Under,0.5056278321882766,-102,1.8517392878174364,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,NO,Noah Fant,receptions,2.5,Under,0.8067533986259319,-417,1.253608734584933,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,NO,Travis Etienne Jr.,receptions,2.5,Under,0.6394736842105263,-177,2.063142037090985,False,,False,2026-11-29T16:55:51+00:00,,True
-NO@CIN,NO,Chris Olave,receptions,5.5,Under,0.5141061248355504,-106,5.751796039227582,False,,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Chase Brown,receptions,4.5,Over,0.5595673147200702,-127,5.253957434981756,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED; bad weather - Over NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Ja'Marr Chase,receptions,7.5,Under,0.5522584417482824,-123,7.411419058439335,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Andrei Iosivas,receptions,1.5,Under,0.5016810407835112,-101,1.8722374524701082,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Dohnte Meyers,receptions,2.5,Under,0.6675438596491228,-201,1.9536375190294188,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,NO,Devaughn Vele,receptions,2.5,Over,0.6820640257272328,-215,3.5964179489042807,True,bad weather - Over NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,NO,Jordyn Tyson,receptions,4.5,Under,0.5307703552112264,-113,4.572143010139399,False,,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Jack Endries,receptions,1.5,Under,0.5649758807191931,-130,1.511115580630019,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED; ROLE CHECK: no target in 33% of games - NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,NO,Alvin Kamara,anytime_td,0.5,Yes,0.27463638239583293,+264,,False,,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Mike Gesicki,anytime_td,0.5,Yes,0.3774989117234601,+165,,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Samaje Perine,anytime_td,0.5,Yes,0.34158043611772176,+193,,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Drew Sample,anytime_td,0.5,Yes,0.304464156168214,+228,,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Joe Burrow,anytime_td,0.5,Yes,0.29361948734874754,+241,,False,,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,NO,Noah Fant,anytime_td,0.5,Yes,0.1632024589347888,+513,,False,,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,NO,Travis Etienne Jr.,anytime_td,0.5,Yes,0.2034825284079516,+391,,False,,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,NO,Tyler Shough,anytime_td,0.5,Yes,0.18506406120844307,+440,,False,,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,NO,Chris Olave,anytime_td,0.5,Yes,0.21346835275834977,+368,,False,,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Chase Brown,anytime_td,0.5,Yes,0.3146115689485547,+218,,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Ja'Marr Chase,anytime_td,0.5,Yes,0.37517953986110714,+167,,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Andrei Iosivas,anytime_td,0.5,Yes,0.1937130226462558,+416,,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Dohnte Meyers,anytime_td,0.5,Yes,0.2530729297029646,+295,,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Tahj Brooks,anytime_td,0.5,Yes,0.07746939848472073,+1191,,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,NO,Treyton Welch,anytime_td,0.5,Yes,0.05005883948421731,+1898,,False,,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,NO,Devaughn Vele,anytime_td,0.5,Yes,0.20802813167533965,+381,,False,,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,NO,Audric Estime,anytime_td,0.5,Yes,0.26633997994587255,+275,,False,,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Mitchell Tinsley,anytime_td,0.5,Yes,0.12913815140934407,+674,,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,NO,Barion Brown,anytime_td,0.5,Yes,0.05069924587167538,+1872,,False,,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Cam Grandy,anytime_td,0.5,Yes,0.08078553622856027,+1138,,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,NO,Oscar Delp,anytime_td,0.5,Yes,0.05005883948421731,+1898,,False,,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,NO,Bryce Lance,anytime_td,0.5,Yes,0.15262009282874756,+555,,False,,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,NO,Jordyn Tyson,anytime_td,0.5,Yes,0.05069924587167538,+1872,,False,,False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Jack Endries,anytime_td,0.5,Yes,0.2651108162575262,+277,,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-NO@CIN,CIN,Colbie Young,anytime_td,0.5,Yes,0.27839141220676694,+259,,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,IND,Anthony Richardson Sr.,passing_yards,163.5,Under,0.9917948717948718,-9900,4.167483234830201,True,IND QB change - NOT VERIFIED; CHANGE: DK line moved 172.5 -> 163.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,NYG,J.J. McCarthy,passing_yards,219.5,Under,0.5241025641025641,-110,187.24645734606275,False,CHANGE: DK line moved 222.5 -> 219.5,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,NYG,Devin Singletary,rushing_yards,10.5,Over,0.5953095173166076,-147,19.99902459654863,False,CHANGE: DK line moved 12.5 -> 10.5,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,IND,Jonathan Taylor,rushing_yards,70.5,Under,0.7128442868830106,-248,54.873221457219195,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,IND,Anthony Richardson Sr.,rushing_yards,38.5,Under,0.9937278429233706,-9900,1.5721819750440784,True,CHANGE: DK line moved 36.5 -> 38.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,NYG,J.J. McCarthy,rushing_yards,16.5,Under,0.5456776656667576,-120,18.879401526558077,False,CHANGE: DK line moved 18.5 -> 16.5,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,NYG,Cam Skattebo,rushing_yards,79.5,Under,0.7687482956094901,-332,55.294969995153856,True,CHANGE: DK line moved 72.5 -> 79.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,IND,Laquon Treadwell,receiving_yards,20.5,Under,0.718198487279395,-255,14.300753337408716,True,IND QB change - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,NYG,Darnell Mooney,receiving_yards,17.5,Under,0.6135686454274581,-159,16.63306998695491,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,IND,Ashton Dulin,receiving_yards,18.5,Under,0.5850332340132937,-141,19.03081556292856,True,IND QB change - NOT VERIFIED; CHANGE: DK line moved 15.5 -> 18.5; ROLE CHECK: no target in 29% of games - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,IND,Jonathan Taylor,receiving_yards,14.5,Under,0.5198258079303232,-108,18.46508718412118,True,IND QB change - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,NYG,Isaiah Likely,receiving_yards,51.5,Under,0.5400481265039533,-117,53.91989974845072,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,IND,Anthony Gould,receiving_yards,18.5,Under,0.7114370845748338,-247,13.200151123650162,True,IND QB change - NOT VERIFIED; ROLE CHECK: no target in 62% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,IND,Tyler Warren,receiving_yards,28.5,Under,0.581022232408893,-139,29.738649447305228,True,IND QB change - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,NYG,Malik Nabers,receiving_yards,65.5,Under,0.5237767846911883,-110,71.00495942097668,False,CHANGE: DK line moved 63.5 -> 65.5,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,NYG,Malachi Fields,receiving_yards,27.5,Over,0.6110920132920821,-157,39.433925057815095,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,IND,Deion Burks,receiving_yards,15.5,Under,0.8597295438918175,-613,4.7265494786322595,True,IND QB change - NOT VERIFIED; CHANGE: DK line moved 17.5 -> 15.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,NYG,Cam Skattebo,receiving_yards,17.5,Under,0.6042860417144167,-153,17.030920021370413,False,CHANGE: DK line moved 15.5 -> 17.5,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,IND,Laquon Treadwell,receptions,1.5,Under,0.6306095600058471,-171,1.2747726314333059,True,IND QB change - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,NYG,Darnell Mooney,receptions,1.5,Under,0.5842713053647127,-141,1.4083102249338355,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,IND,Ashton Dulin,receptions,1.5,Under,0.7598304341470545,-316,0.8615644201488749,True,IND QB change - NOT VERIFIED; ROLE CHECK: no target in 29% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,IND,Jonathan Taylor,receptions,2.5,Over,0.527485380116959,-112,2.8603219974478367,True,IND QB change - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,NYG,Isaiah Likely,receptions,4.5,Under,0.5475807630463383,-121,4.472152737810298,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,IND,Anthony Gould,receptions,1.5,Under,0.8026604297617307,-407,0.7606846445102585,True,IND QB change - NOT VERIFIED; ROLE CHECK: no target in 62% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,IND,Tyler Warren,receptions,3.5,Over,0.508405203917556,-103,3.8170382080384995,True,IND QB change - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,NYG,Malik Nabers,receptions,5.5,Over,0.5370559859669639,-116,6.225614102669987,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,NYG,Malachi Fields,receptions,2.5,Under,0.5697368421052632,-132,2.4416078177303775,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,IND,Deion Burks,receptions,1.5,Under,0.9011840374214296,-912,0.5490490026009004,True,IND QB change - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,NYG,Cam Skattebo,receptions,2.5,Under,0.6374269005847953,-176,2.0773737013803686,False,,False,2026-11-29T16:55:51+00:00,,True
-NYG@IND,NYG,Chris Manhertz,anytime_td,0.5,Yes,0.061720353636333276,+1520,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,NYG,Jameis Winston,anytime_td,0.5,Yes,0.2865949317420207,+249,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,IND,Pharaoh Brown,anytime_td,0.5,Yes,0.04599130153746622,+2074,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,NYG,Patrick Ricard,anytime_td,0.5,Yes,0.05572132756677338,+1695,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,IND,Laquon Treadwell,anytime_td,0.5,Yes,0.17530221001871085,+470,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,IND,Nick Westbrook-Ikhine,anytime_td,0.5,Yes,0.050553276541477475,+1878,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,NYG,Darnell Mooney,anytime_td,0.5,Yes,0.08311558319935904,+1103,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,NYG,Devin Singletary,anytime_td,0.5,Yes,0.2505301440285787,+299,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,IND,Ashton Dulin,anytime_td,0.5,Yes,0.16409199879675182,+509,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,IND,Jonathan Taylor,anytime_td,0.5,Yes,0.23165561390723996,+332,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,NYG,Isaiah Likely,anytime_td,0.5,Yes,0.3190569081134435,+213,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,NYG,Xavier Gipson,anytime_td,0.5,Yes,0.059596504796857026,+1578,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,IND,Anthony Richardson Sr.,anytime_td,0.5,Yes,0.04928949583557602,+1929,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,IND,Anthony Gould,anytime_td,0.5,Yes,0.050553276541477475,+1878,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,IND,Tyler Warren,anytime_td,0.5,Yes,0.18772271573007346,+433,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,NYG,J.J. McCarthy,anytime_td,0.5,Yes,0.1945263737263829,+414,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,NYG,Thomas Fidone II,anytime_td,0.5,Yes,0.061720353636333276,+1520,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,NYG,Malik Nabers,anytime_td,0.5,Yes,0.27981334748637987,+257,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,NYG,Malachi Fields,anytime_td,0.5,Yes,0.1542662461205655,+548,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,IND,Deion Burks,anytime_td,0.5,Yes,0.050553276541477475,+1878,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,NYG,Jalin Hyatt,anytime_td,0.5,Yes,0.059596504796857026,+1578,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,NYG,Cam Skattebo,anytime_td,0.5,Yes,0.28921106952197706,+246,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYG@IND,IND,DJ Giddens,anytime_td,0.5,Yes,0.04677691714831475,+2038,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Geno Smith,passing_yards,207.5,Over,0.5856410256410256,-141,198.8082988817319,True,CHANGE: DK line moved 214.5 -> 207.5; bad weather - Over NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Geno Smith,rushing_yards,3.5,Under,0.6383965094082357,-177,3.545172633479528,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Breece Hall,rushing_yards,65.5,Under,0.6122170711753477,-158,60.484994593674855,False,CHANGE: DK line moved 56.5 -> 65.5,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,MIA,Jaylen Wright,rushing_yards,11.5,Under,0.5737660212707936,-135,12.132953232360299,True,ROLE CHECK: projection 12.1 vs 6.1/game this season - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Braelon Allen,rushing_yards,46.5,Over,0.6187619307335697,-162,65.15254193023283,False,CHANGE: DK line moved 40.5 -> 46.5,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,MIA,Ollie Gordon II,rushing_yards,71.5,Under,0.6782110717207527,-211,59.32373484747213,True,CHANGE: DK line moved 73.5 -> 71.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,MIA,Greg Dulcich,receiving_yards,22.5,Under,0.569103827641531,-132,24.31498001839122,True,MIA backup QB - NOT VERIFIED; CHANGE: DK line moved 26.5 -> 22.5,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Breece Hall,receiving_yards,19.5,Over,0.5084804033921614,-103,27.44643942606622,True,bad weather - Over NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Isaiah Williams,receiving_yards,9.5,Over,0.549851019940408,-122,15.778981232806087,True,CHANGE: DK line moved 13.5 -> 9.5; ROLE CHECK: no target in 30% of games - NOT VERIFIED; bad weather - Over NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,MIA,Malik Washington,receiving_yards,27.5,Under,0.5716250286500114,-133,29.541190569063552,True,MIA backup QB - NOT VERIFIED; CHANGE: DK line moved 35.5 -> 27.5,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Garrett Wilson,receiving_yards,59.5,Under,0.5776326343531568,-137,58.17516813586488,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Adonai Mitchell,receiving_yards,39.5,Under,0.5675489859058096,-131,39.30439717046954,False,CHANGE: DK line moved 37.5 -> 39.5,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Braelon Allen,receiving_yards,1.5,Under,0.519023607609443,-108,10.574055621233994,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,MIA,Ollie Gordon II,receiving_yards,9.5,Under,0.7202612881045153,-257,5.7881017674829005,True,MIA backup QB - NOT VERIFIED; CHANGE: DK line moved 11.5 -> 9.5; ROLE CHECK: no target in 30% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Mason Taylor,receiving_yards,16.5,Under,0.5006876002750401,-100,22.424651078203397,False,CHANGE: DK line moved 18.5 -> 16.5,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,MIA,Caleb Douglas,receiving_yards,42.5,Under,0.5321416294259196,-114,45.226228874931195,True,MIA backup QB - NOT VERIFIED; CHANGE: DK line moved 49.5 -> 42.5,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,MIA,Chris Bell,receiving_yards,14.5,Under,0.6598670639468256,-194,12.477009462283869,True,MIA backup QB - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Kenyon Sadiq,receiving_yards,20.5,Under,0.5822828329131332,-139,21.293949637943296,False,CHANGE: DK line moved 18.5 -> 20.5,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,MIA,Greg Dulcich,receptions,2.5,Under,0.622953216374269,-165,2.1742849992987434,True,MIA backup QB - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Breece Hall,receptions,2.5,Over,0.5192982456140351,-108,2.8009046421885904,True,bad weather - Over NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Isaiah Williams,receptions,1.5,Under,0.5440725040198802,-119,1.6356752207505567,True,ROLE CHECK: no target in 30% of games - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,MIA,Malik Washington,receptions,3.5,Under,0.6359649122807017,-175,2.926037316140115,True,MIA backup QB - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Garrett Wilson,receptions,5.5,Under,0.6819178482677971,-214,4.599022505123209,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Adonai Mitchell,receptions,2.5,Under,0.5514619883040935,-123,2.5031566456326955,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Braelon Allen,receptions,0.5,Over,0.6583832772986405,-193,1.7424344942506247,True,bad weather - Over NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,MIA,Ollie Gordon II,receptions,2.5,Under,0.8374506651074405,-515,1.1457723824004518,True,MIA backup QB - NOT VERIFIED; ROLE CHECK: no target in 30% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Mason Taylor,receptions,2.5,Over,0.5083333333333333,-103,2.732375472981133,True,bad weather - Over NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,MIA,Caleb Douglas,receptions,3.5,Under,0.6431286549707602,-180,2.85291501449114,True,MIA backup QB - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,MIA,Chris Bell,receptions,1.5,Under,0.6401110948691712,-178,1.2520179152730677,True,MIA backup QB - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Kenyon Sadiq,receptions,2.5,Under,0.6402046783625731,-178,2.0578217065844924,False,,False,2026-11-29T16:55:51+00:00,,True
-NYJ@MIA,NYJ,Geno Smith,anytime_td,0.5,Yes,0.05657714021728027,+1667,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Andrew Beck,anytime_td,0.5,Yes,0.11406313941976894,+777,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Tim Patrick,anytime_td,0.5,Yes,0.15906652898900206,+529,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Kene Nwangwu,anytime_td,0.5,Yes,0.058074039866444285,+1622,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,MIA,Jalen Tolbert,anytime_td,0.5,Yes,0.16476948709507608,+507,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Jeremy Ruckert,anytime_td,0.5,Yes,0.12284829193599547,+714,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,MIA,Greg Dulcich,anytime_td,0.5,Yes,0.07671104075231398,+1204,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Breece Hall,anytime_td,0.5,Yes,0.27942836561282697,+258,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Isaiah Williams,anytime_td,0.5,Yes,0.2131110586616238,+369,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,MIA,Malik Washington,anytime_td,0.5,Yes,0.1626491895696964,+515,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Garrett Wilson,anytime_td,0.5,Yes,0.23704935632267132,+322,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Adonai Mitchell,anytime_td,0.5,Yes,0.20022745681366316,+399,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Malik McClain,anytime_td,0.5,Yes,0.05766883032451403,+1634,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,MIA,Jaylen Wright,anytime_td,0.5,Yes,0.10200068279756112,+880,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,MIA,DJ Herman,anytime_td,0.5,Yes,0.043212643225740165,+2214,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,MIA,Kaytron Allen,anytime_td,0.5,Yes,0.043212643225740165,+2214,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Braelon Allen,anytime_td,0.5,Yes,0.23349147651399535,+328,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,MIA,Kevin Coleman Jr.,anytime_td,0.5,Yes,0.17732428051114646,+464,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Isaiah Davis,anytime_td,0.5,Yes,0.09796257543667043,+921,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,MIA,Ollie Gordon II,anytime_td,0.5,Yes,0.2043855654159326,+389,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,MIA,Seydou Traore,anytime_td,0.5,Yes,0.042182567544086454,+2271,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Mason Taylor,anytime_td,0.5,Yes,0.16799924052960813,+495,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,MIA,Caleb Douglas,anytime_td,0.5,Yes,0.1419707997435885,+604,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,MIA,Chris Bell,anytime_td,0.5,Yes,0.04357005289578784,+2195,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,MIA,Will Kacmarek,anytime_td,0.5,Yes,0.042182567544086454,+2271,,False,,False,2026-11-29T16:55:51+00:00,,False
-NYJ@MIA,NYJ,Kenyon Sadiq,anytime_td,0.5,Yes,0.15656788410586547,+539,,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,MIN,Kirk Cousins,passing_yards,251.5,Under,0.5010266940451745,-100,250.4438123272378,False,CHANGE: DK line moved 248.5 -> 251.5,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,ATL,Michael Penix Jr.,passing_yards,187.5,Over,0.7107692307692308,-246,208.4135072162542,True,CHANGE: DK line moved 198.5 -> 187.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,MIN,Kirk Cousins,rushing_yards,0.5,Over,0.5023179710935369,-101,1.980962764888239,True,ROLE CHECK: no carry in 27% of games - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,MIN,Aaron Jones Sr.,rushing_yards,36.5,Over,0.560403599672757,-127,45.7821141440608,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,ATL,Khalil Herbert,rushing_yards,7.5,Under,0.6247613853286065,-166,8.085838329707183,True,CHANGE: DK line moved 9.5 -> 7.5; ROLE CHECK: no carry in 25% of games - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,ATL,Michael Penix Jr.,rushing_yards,7.5,Over,0.5527679301881647,-124,12.066389154737015,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,MIN,Jordan Mason,rushing_yards,55.5,Under,0.7022088901008999,-236,43.99842634147166,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,ATL,Bijan Robinson,rushing_yards,78.5,Under,0.5530406326697573,-124,80.23996482066538,False,CHANGE: DK line moved 75.5 -> 78.5,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,MIN,Aaron Jones Sr.,receiving_yards,7.5,Under,0.5823974329589732,-139,11.715521542685705,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,MIN,Jauan Jennings,receiving_yards,25.5,Under,0.6542516617006647,-189,21.6744735370419,True,CHANGE: DK line moved 30.5 -> 25.5; ROLE CHECK: projection 21.7 vs 10.6/game this season - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,ATL,Olamide Zaccheaus,receiving_yards,14.5,Under,0.7647261058904423,-325,7.058147419578273,True,ROLE CHECK: projection 7.1 vs 4.8/game this season - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,MIN,T.J. Hockenson,receiving_yards,46.5,Under,0.6483327603987624,-184,39.916563547696576,False,CHANGE: DK line moved 43.5 -> 46.5,False,2026-11-29T16:55:51+00:00,,True
-ATL@MIN,MIN,Justin Jefferson,receiving_yards,87.5,Under,0.7605133493755013,-318,61.03818862686222,True,CHANGE: DK line moved 85.5 -> 87.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,ATL,Kyle Pitts Sr.,receiving_yards,28.5,Under,0.5008594018563081,-100,32.2580825655603,False,CHANGE: DK line moved 25.5 -> 28.5,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,ATL,Drake London,receiving_yards,69.5,Under,0.5493296665520797,-122,71.43483631811777,False,CHANGE: DK line moved 67.5 -> 69.5,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,ATL,Bijan Robinson,receiving_yards,23.5,Under,0.5916800366720146,-145,23.776640753090835,False,CHANGE: DK line moved 20.5 -> 23.5,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,ATL,Beaux Collins,receiving_yards,9.5,Under,0.8975475590190236,-876,2.2947473139148302,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,MIN,Tai Felton,receiving_yards,21.5,Under,0.737451294980518,-281,14.189438850431083,True,ROLE CHECK: no target in 33% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,MIN,Aaron Jones Sr.,receptions,1.5,Under,0.5253617892121035,-111,1.74282168246495,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,MIN,Jauan Jennings,receptions,2.5,Under,0.6201754385964913,-163,2.186854534284882,True,ROLE CHECK: projection 2.2 vs 1.3/game this season - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,ATL,Olamide Zaccheaus,receptions,1.5,Under,0.6924426253471715,-225,1.0483751252174067,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,MIN,T.J. Hockenson,receptions,4.5,Under,0.5850021926618916,-141,4.26012401895721,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,MIN,Justin Jefferson,receptions,7.5,Under,0.7775179067387809,-349,5.397256685801345,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,ATL,Kyle Pitts Sr.,receptions,3.5,Under,0.5662914778541149,-131,3.3930470960016903,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,ATL,Drake London,receptions,5.5,Under,0.6535594211372606,-189,4.7529755524774915,False,,False,2026-11-29T16:55:51+00:00,,True
-ATL@MIN,ATL,Bijan Robinson,receptions,3.5,Under,0.5569361204502266,-126,3.4349601074166403,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,ATL,Beaux Collins,receptions,0.5,Under,0.9234030112556644,-1206,0.16880395329419084,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,MIN,Tai Felton,receptions,2.5,Under,0.7133460020464845,-249,1.6163140789482726,True,ROLE CHECK: no target in 33% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,MIN,Kirk Cousins,anytime_td,0.5,Yes,0.26027086868148247,+284,,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,MIN,Aaron Jones Sr.,anytime_td,0.5,Yes,0.3223740430978349,+210,,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,ATL,Austin Hooper,anytime_td,0.5,Yes,0.12529908585140348,+698,,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,MIN,Jauan Jennings,anytime_td,0.5,Yes,0.2352844566773778,+325,,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,ATL,Olamide Zaccheaus,anytime_td,0.5,Yes,0.08498557753945767,+1077,,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,ATL,Charlie Woerner,anytime_td,0.5,Yes,0.15644573351213412,+539,,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,ATL,Khalil Herbert,anytime_td,0.5,Yes,0.04600159922753191,+2074,,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,MIN,T.J. Hockenson,anytime_td,0.5,Yes,0.25484796324425474,+292,,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,MIN,DeeJay Dallas,anytime_td,0.5,Yes,0.06284199474193132,+1491,,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,ATL,Nick Muse,anytime_td,0.5,Yes,0.14658548342628355,+582,,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,MIN,Justin Jefferson,anytime_td,0.5,Yes,0.2504374317052177,+299,,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,ATL,Kyle Pitts Sr.,anytime_td,0.5,Yes,0.2102626623136744,+376,,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,ATL,Michael Penix Jr.,anytime_td,0.5,Yes,0.05933202202988991,+1585,,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,MIN,Jordan Mason,anytime_td,0.5,Yes,0.21659821724279946,+362,,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,MIN,Jeshaun Jones,anytime_td,0.5,Yes,0.06355199946197343,+1474,,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,ATL,Chris Blair,anytime_td,0.5,Yes,0.04433997568264846,+2155,,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,ATL,Drake London,anytime_td,0.5,Yes,0.16902471417721024,+492,,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,MIN,Myles Price,anytime_td,0.5,Yes,0.21152341523064855,+373,,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,ATL,Bijan Robinson,anytime_td,0.5,Yes,0.27181219132180146,+268,,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,ATL,Beaux Collins,anytime_td,0.5,Yes,0.04433997568264846,+2155,,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,MIN,Ben Yurosek,anytime_td,0.5,Yes,0.05633847232436353,+1675,,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,MIN,Tai Felton,anytime_td,0.5,Yes,0.06355199946197343,+1474,,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,MIN,Gavin Bartholomew,anytime_td,0.5,Yes,0.21240560924468072,+371,,False,,False,2026-11-29T16:55:51+00:00,,False
-ATL@MIN,MIN,Max Bredeson,anytime_td,0.5,Yes,0.06284199474193132,+1491,,False,,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Trevor Lawrence,passing_yards,250.5,Over,0.6051282051282052,-153,283.14709666811063,False,CHANGE: DK line moved 263.5 -> 250.5,False,2026-11-29T16:55:51+00:00,,True
-TEN@JAX,TEN,Cam Ward,passing_yards,210.5,Over,0.5846153846153845,-141,200.98055543235688,False,CHANGE: DK line moved 205.5 -> 210.5,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Ameer Abdullah,rushing_yards,17.5,Under,0.730842650668121,-272,10.597930333101035,True,"teammate out (bhayshul tuten) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 19.5 -> 17.5; ROLE CHECK: no carry in 44% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Tony Pollard,rushing_yards,52.5,Over,0.5814016907553858,-139,68.0443014201235,False,CHANGE: DK line moved 54.5 -> 52.5,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Trevor Lawrence,rushing_yards,9.5,Over,0.5920370875374965,-145,17.86433963819609,True,ROLE CHECK: projection 17.9 vs 11.3/game this season - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Chris Rodriguez Jr.,rushing_yards,76.5,Under,0.9135533133351513,-1057,37.37371272435598,True,"teammate out (bhayshul tuten) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 82.5 -> 76.5; ROLE CHECK: projection 37.4 vs 26.1/game this season - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Cam Ward,rushing_yards,9.5,Over,0.5497682028906463,-122,15.088197324259573,False,,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Tony Pollard,receiving_yards,16.5,Under,0.6284666513866606,-169,15.16478599679825,False,CHANGE: DK line moved 14.5 -> 16.5,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Jakobi Meyers,receiving_yards,63.5,Under,0.5834765669760513,-140,61.54756765378769,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 48.5 -> 63.5",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Calvin Ridley,receiving_yards,11.5,Over,0.593513637405455,-146,22.64188734556987,False,CHANGE: DK line moved 13.5 -> 11.5,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Daniel Bellinger,receiving_yards,6.5,Under,0.5912216364886546,-145,9.262750513859144,False,,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Chris Rodriguez Jr.,receiving_yards,7.5,Under,0.6461150584460233,-183,7.003967255550621,True,"teammate out (parker washington, bhayshul tuten) - may inherit targets/carries, NOT VERIFIED; ROLE CHECK: projection 7.0 vs 4.9/game this season - NOT VERIFIED; ROLE CHECK: no target in 50% of games - NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Brenton Strange,receiving_yards,38.5,Under,0.56365303082388,-129,38.54543682837193,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 29.5 -> 38.5",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Chimere Dike,receiving_yards,28.5,Under,0.6152876461150585,-160,26.99071306148136,True,CHANGE: DK line moved 26.5 -> 28.5; ROLE CHECK: no target in 30% of games - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Xavier Restrepo,receiving_yards,1.5,Over,0.7550997020398809,-308,13.250433436376875,True,CHANGE: DK line moved 9.5 -> 1.5; ROLE CHECK: no target in 33% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Brian Thomas Jr.,receiving_yards,29.5,Under,0.6745358698143479,-207,23.67219914086634,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 19.5 -> 29.5; ROLE CHECK: projection 23.7 vs 16.4/game this season - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Travis Hunter,receiving_yards,11.5,Under,0.9978225991290397,-9900,0.0,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 7.5 -> 11.5; ROLE CHECK: no target in 100% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Nate Boerkircher,receiving_yards,9.5,Over,0.5985560394224158,-149,19.127028429694768,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Gunnar Helm,receiving_yards,19.5,Under,0.5948888379555352,-147,19.532499929562317,False,CHANGE: DK line moved 23.5 -> 19.5,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Carnell Tate,receiving_yards,54.5,Under,0.5571215767159391,-126,55.42388269774273,False,CHANGE: DK line moved 51.5 -> 54.5,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Josh Cameron,receiving_yards,45.5,Under,0.7476796149879684,-296,32.633659794806526,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 24.5 -> 45.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Elic Ayomanor,receiving_yards,28.5,Under,0.5039532485390168,-102,32.00608327020301,False,CHANGE: DK line moved 25.5 -> 28.5,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,LeQuint Allen Jr.,receiving_yards,4.5,Under,0.9565665826266331,-2202,0.6886591292980154,True,"teammate out (parker washington, bhayshul tuten) - may inherit targets/carries, NOT VERIFIED; ROLE CHECK: no target in 40% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Tony Pollard,receptions,3.5,Under,0.7640350877192983,-324,2.30168003799905,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Jakobi Meyers,receptions,4.5,Under,0.5968425668761876,-148,4.192986669330906,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Calvin Ridley,receptions,1.5,Under,0.5547434585586902,-125,1.5698530982947612,False,,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Daniel Bellinger,receptions,1.5,Under,0.6478585002192662,-184,1.227067009874279,False,,False,2026-11-29T16:55:51+00:00,,True
-TEN@JAX,JAX,Chris Rodriguez Jr.,receptions,1.5,Under,0.8453442479169712,-547,0.6720719967203294,True,"teammate out (parker washington, bhayshul tuten) - may inherit targets/carries, NOT VERIFIED; ROLE CHECK: no target in 50% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Brenton Strange,receptions,3.5,Under,0.5139599473761146,-106,3.662334732599416,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Chimere Dike,receptions,2.5,Under,0.5362573099415204,-116,2.5534332575203464,True,ROLE CHECK: no target in 30% of games - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Xavier Restrepo,receptions,0.5,Over,0.6583832772986405,-193,1.330099306923522,True,ROLE CHECK: no target in 33% of games - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Brian Thomas Jr.,receptions,2.5,Under,0.6798713638356966,-212,1.835589685741011,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Travis Hunter,receptions,1.5,Under,0.9998538225405642,-9900,0.0,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; ROLE CHECK: no target in 100% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Nate Boerkircher,receptions,1.5,Under,0.6807484285923111,-213,1.099389081812887,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Gunnar Helm,receptions,2.5,Under,0.5989766081871345,-149,2.3414794179343263,False,,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Carnell Tate,receptions,4.5,Under,0.6168688788188861,-161,4.0801514606545775,False,,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Josh Cameron,receptions,3.5,Under,0.8340643274853801,-503,1.981817648584904,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Elic Ayomanor,receptions,2.5,Under,0.5687134502923976,-132,2.4441917887781566,False,,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Ameer Abdullah,anytime_td,0.5,Yes,0.1000488113606981,+900,,True,"teammate out (parker washington, bhayshul tuten) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Tony Pollard,anytime_td,0.5,Yes,0.2429225608151237,+312,,False,,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Jakobi Meyers,anytime_td,0.5,Yes,0.2723206625339119,+267,,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Calvin Ridley,anytime_td,0.5,Yes,0.1648219831427123,+507,,False,,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Kylen Granson,anytime_td,0.5,Yes,0.044201782211306995,+2162,,False,,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Quintin Morris,anytime_td,0.5,Yes,0.17463296139746365,+473,,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Austin Trammell,anytime_td,0.5,Yes,0.09180201786677189,+989,,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Trevor Lawrence,anytime_td,0.5,Yes,0.2675465419566792,+274,,False,,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,David Martin-Robinson,anytime_td,0.5,Yes,0.05564062840712803,+1697,,False,,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Daniel Bellinger,anytime_td,0.5,Yes,0.16936795491950674,+490,,False,,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Chris Rodriguez Jr.,anytime_td,0.5,Yes,0.38867107262190176,+157,,True,"teammate out (parker washington, bhayshul tuten) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Julius Chestnut,anytime_td,0.5,Yes,0.04353947906241263,+2197,,False,,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Brenton Strange,anytime_td,0.5,Yes,0.35190962968155604,+184,,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Chimere Dike,anytime_td,0.5,Yes,0.16210194689259091,+517,,False,,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Xavier Restrepo,anytime_td,0.5,Yes,0.0428412304516674,+2234,,False,,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Brian Thomas Jr.,anytime_td,0.5,Yes,0.3863151790369467,+159,,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Travis Hunter,anytime_td,0.5,Yes,0.09180201786677189,+989,,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Nate Boerkircher,anytime_td,0.5,Yes,0.34154094197880747,+193,,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Gunnar Helm,anytime_td,0.5,Yes,0.08326687703556256,+1101,,False,,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Cam Ward,anytime_td,0.5,Yes,0.21228096994991666,+371,,False,,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Carnell Tate,anytime_td,0.5,Yes,0.22288905518565041,+349,,False,,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Josh Cameron,anytime_td,0.5,Yes,0.35482285190944696,+182,,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,TEN,Elic Ayomanor,anytime_td,0.5,Yes,0.11997520833949044,+734,,False,,False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,LeQuint Allen Jr.,anytime_td,0.5,Yes,0.08474916604940813,+1080,,True,"teammate out (parker washington, bhayshul tuten) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-TEN@JAX,JAX,Tanner Koziol,anytime_td,0.5,Yes,0.09555411596405088,+947,,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Jacoby Brissett,passing_yards,235.5,Over,0.5882956878850103,-143,251.91421806496567,False,CHANGE: DK line moved 238.5 -> 235.5,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,C.J. Stroud,passing_yards,259.5,Under,0.5143737166324436,-106,256.3758727315246,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Jacoby Brissett,rushing_yards,3.5,Under,0.5353149713662394,-115,8.104406785657222,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Derrick Henry,rushing_yards,53.5,Over,0.5235887646577584,-110,62.189219549720555,False,CHANGE: DK line moved 55.5 -> 53.5,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,David Montgomery,rushing_yards,44.5,Under,0.644668666484865,-181,39.025609781792994,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Justice Hill,rushing_yards,13.5,Over,0.6103081538041997,-157,27.21497446766842,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,Woody Marks,rushing_yards,27.5,Over,0.7000272702481593,-233,46.8724958797608,True,CHANGE: DK line moved 30.5 -> 27.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,C.J. Stroud,rushing_yards,11.5,Under,0.523861467139351,-110,14.281125895714808,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Derrick Henry,receiving_yards,9.5,Under,0.6556268622507448,-190,8.348921171154876,False,CHANGE: DK line moved 7.5 -> 9.5,False,2026-11-29T16:55:51+00:00,,True
-BAL@HOU,BAL,Mark Andrews,receiving_yards,23.5,Under,0.5458400183360074,-120,27.35432629933411,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,Dalton Schultz,receiving_yards,24.5,Over,0.592528933195829,-145,33.74468096957074,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,David Montgomery,receiving_yards,7.5,Under,0.5834288333715334,-140,11.541153832971247,True,ROLE CHECK: no target in 33% of games - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Justice Hill,receiving_yards,18.5,Under,0.6143708457483383,-159,17.55273535196853,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,Nico Collins,receiving_yards,62.5,Under,0.52824567434399,-112,67.10552836520412,False,CHANGE: DK line moved 57.5 -> 62.5,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Rashod Bateman,receiving_yards,32.5,Under,0.5581528589435086,-126,32.92111750356317,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,Tank Dell,receiving_yards,34.5,Over,0.5747679614987968,-135,45.68803507312375,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,Woody Marks,receiving_yards,7.5,Under,0.5869814347925739,-142,11.180355043668646,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Zay Flowers,receiving_yards,74.5,Under,0.605362667583362,-153,69.36811318392701,False,CHANGE: DK line moved 76.5 -> 74.5,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,Marvin Harrison Jr.,receiving_yards,25.5,Under,0.5905340362136144,-144,25.862927394317982,False,CHANGE: DK line moved 19.5 -> 25.5,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,Xavier Hutchinson,receiving_yards,31.5,Under,0.5504755356938238,-122,32.346010027779684,False,CHANGE: DK line moved 28.5 -> 31.5,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Ja'Kobi Lane,receiving_yards,22.5,Under,0.6360302544121018,-175,20.210645869217192,True,CHANGE: DK line moved 24.5 -> 22.5; ROLE CHECK: no target in 29% of games - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Josh Cuevas,receiving_yards,9.5,Over,0.5728856291542517,-134,17.08980045490478,True,ROLE CHECK: no target in 36% of games - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Derrick Henry,receptions,2.5,Under,0.6396198830409356,-177,2.06143550820851,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Mark Andrews,receptions,3.5,Under,0.5816401110948691,-139,3.330118405374295,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,Dalton Schultz,receptions,2.5,Over,0.5716374269005848,-133,3.1715424861150847,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,David Montgomery,receptions,1.5,Under,0.5828095307703552,-140,1.4140760163040462,True,ROLE CHECK: no target in 33% of games - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Justice Hill,receptions,3.5,Under,0.6226608187134502,-165,3.047806600602649,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,Nico Collins,receptions,4.5,Under,0.5183452711591873,-108,4.659751818911195,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Rashod Bateman,receptions,2.5,Under,0.6746089752960094,-207,1.87527365495868,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,Tank Dell,receptions,2.5,Over,0.5206140350877193,-109,2.8132353782476596,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,Woody Marks,receptions,1.5,Under,0.5662914778541149,-131,1.5061463264008166,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Zay Flowers,receptions,6.5,Under,0.7067680163718755,-241,5.261490487962881,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,Marvin Harrison Jr.,receptions,2.5,Under,0.6508771929824562,-186,2.003124433882208,False,,False,2026-11-29T16:55:51+00:00,,True
-BAL@HOU,HOU,Xavier Hutchinson,receptions,2.5,Over,0.5163742690058479,-107,2.776551500049249,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Ja'Kobi Lane,receptions,2.5,Under,0.7574915947960824,-312,1.44315121682094,True,ROLE CHECK: no target in 29% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Josh Cuevas,receptions,1.5,Under,0.5943575500657798,-147,1.384282734417312,True,ROLE CHECK: no target in 36% of games - NOT VERIFIED,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Nick Vannett,anytime_td,0.5,Yes,0.048458150996474075,+1964,,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Jacoby Brissett,anytime_td,0.5,Yes,0.13818619594125087,+624,,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Derrick Henry,anytime_td,0.5,Yes,0.32324948657777786,+209,,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Mark Andrews,anytime_td,0.5,Yes,0.1274789718409463,+684,,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,Dalton Schultz,anytime_td,0.5,Yes,0.2578243204640561,+288,,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,Foster Moreau,anytime_td,0.5,Yes,0.22957882135585625,+336,,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,David Montgomery,anytime_td,0.5,Yes,0.26021283945166884,+284,,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Justice Hill,anytime_td,0.5,Yes,0.24424540329975286,+309,,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,Nico Collins,anytime_td,0.5,Yes,0.37277744300293886,+168,,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Rashod Bateman,anytime_td,0.5,Yes,0.20857901107192373,+379,,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,Emari Demercado,anytime_td,0.5,Yes,0.10890832162299553,+818,,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,Tank Dell,anytime_td,0.5,Yes,0.26721221848718524,+274,,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,Nikko Remigio,anytime_td,0.5,Yes,0.06721453808732353,+1388,,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,Cade Stover,anytime_td,0.5,Yes,0.071283056973651,+1303,,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,Woody Marks,anytime_td,0.5,Yes,0.2505151678189637,+299,,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Zay Flowers,anytime_td,0.5,Yes,0.2240677359115916,+346,,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,C.J. Stroud,anytime_td,0.5,Yes,0.2157251745635877,+364,,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,Marvin Harrison Jr.,anytime_td,0.5,Yes,0.2995698889981568,+234,,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,Xavier Hutchinson,anytime_td,0.5,Yes,0.31303202912260897,+219,,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Rasheen Ali,anytime_td,0.5,Yes,0.09311000652810576,+974,,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,HOU,Marlin Klein,anytime_td,0.5,Yes,0.2887454377029319,+246,,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Devontez Walker,anytime_td,0.5,Yes,0.15066388069644315,+564,,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Ja'Kobi Lane,anytime_td,0.5,Yes,0.05112552738037489,+1856,,False,,False,2026-11-29T16:55:51+00:00,,False
-BAL@HOU,BAL,Josh Cuevas,anytime_td,0.5,Yes,0.13504502668029073,+640,,False,,False,2026-11-29T16:55:51+00:00,,False
+NO@CIN,CIN,Joe Burrow,passing_yards,277.5,Under,0.6133333333333333,-159,272.86171140238736,False,CHANGE: DK line moved 295.5 -> 277.5,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,NO,Tyler Shough,passing_yards,220.5,Over,0.5446153846153846,-120,202.5975406419032,True,CHANGE: DK line moved 245.5 -> 220.5; bad weather - Over NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Samaje Perine,rushing_yards,28.5,Under,0.6160349059176439,-160,26.2174242273689,False,,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Joe Burrow,rushing_yards,6.5,Under,0.616580310880829,-161,7.378901734009121,False,,False,2026-11-29T17:13:13+00:00,,True
+NO@CIN,NO,Travis Etienne Jr.,rushing_yards,42.5,Over,0.5473138805563131,-121,51.66670938213923,False,CHANGE: DK line moved 47.5 -> 42.5,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,NO,Tyler Shough,rushing_yards,22.5,Over,0.5012271611671666,-100,30.07114286360997,False,CHANGE: DK line moved 19.5 -> 22.5,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Chase Brown,rushing_yards,44.5,Under,0.5208617398418326,-109,47.89637943061179,False,,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,NO,Alvin Kamara,receiving_yards,7.5,Over,0.593628237451295,-146,14.775325417220614,True,bad weather - Over NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Mike Gesicki,receiving_yards,37.5,Under,0.61051907872121,-157,34.539878854906505,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 23.5 -> 37.5",False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Samaje Perine,receiving_yards,9.5,Over,0.6080678432271374,-155,19.851039375099166,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 7.5 -> 9.5; bad weather - Over NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,NO,Noah Fant,receiving_yards,18.5,Under,0.731492092596837,-272,10.62289800680544,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,NO,Travis Etienne Jr.,receiving_yards,12.5,Under,0.5772404308961724,-137,13.187713937876794,False,,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,NO,Chris Olave,receiving_yards,61.5,Under,0.517130743669073,-107,67.33725077222736,False,CHANGE: DK line moved 69.5 -> 61.5,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Chase Brown,receiving_yards,26.5,Under,0.5534036213614485,-124,30.148764752930283,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Ja'Marr Chase,receiving_yards,99.5,Under,0.5621634009396127,-128,100.02731891189403,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 92.5 -> 99.5",False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Andrei Iosivas,receiving_yards,16.5,Under,0.5406830162732065,-118,19.559219963970985,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Dohnte Meyers,receiving_yards,24.5,Under,0.6290396516158606,-170,22.451254940907305,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,NO,Devaughn Vele,receiving_yards,25.5,Over,0.6041022115274436,-153,35.9887734621032,True,CHANGE: DK line moved 31.5 -> 25.5; bad weather - Over NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,NO,Jordyn Tyson,receiving_yards,45.5,Under,0.7646384782857798,-325,31.481799481179756,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Jack Endries,receiving_yards,11.5,Under,0.6604400641760256,-194,9.854822747328836,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 9.5 -> 11.5; ROLE CHECK: projection 9.9 vs 7.0/game this season - NOT VERIFIED; ROLE CHECK: no target in 33% of games - NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,NO,Alvin Kamara,receptions,1.5,Over,0.6660818713450292,-199,2.7042863364620757,True,bad weather - Over NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Mike Gesicki,receptions,3.5,Under,0.7080409356725146,-243,2.568525271006909,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Samaje Perine,receptions,1.5,Under,0.5062125420260196,-103,1.8489221694092401,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,NO,Noah Fant,receptions,2.5,Under,0.8071919310042391,-419,1.2515127689163663,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,NO,Travis Etienne Jr.,receptions,2.5,Under,0.639766081871345,-178,2.0597099718770147,False,,False,2026-11-29T17:13:13+00:00,,True
+NO@CIN,NO,Chris Olave,receptions,5.5,Under,0.5143984797544219,-106,5.741958265214175,False,,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Chase Brown,receptions,4.5,Over,0.5591287823417629,-127,5.245964398217163,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED; bad weather - Over NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Ja'Marr Chase,receptions,7.5,Under,0.5535740388832042,-124,7.399915746904632,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Andrei Iosivas,receptions,1.5,Under,0.5019733957023826,-101,1.869331540591036,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Dohnte Meyers,receptions,2.5,Under,0.6682748538011696,-201,1.9506052655796984,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,NO,Devaughn Vele,receptions,2.5,Over,0.6814793158894898,-214,3.590266696878343,True,bad weather - Over NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,NO,Jordyn Tyson,receptions,4.5,Under,0.5323783072650198,-114,4.56432289458176,False,,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Jack Endries,receptions,1.5,Under,0.5658529454758077,-130,1.5088122182556272,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED; ROLE CHECK: no target in 33% of games - NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,NO,Alvin Kamara,anytime_td,0.5,Yes,0.27044999328090263,+270,,False,,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Mike Gesicki,anytime_td,0.5,Yes,0.37254986702136744,+168,,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Samaje Perine,anytime_td,0.5,Yes,0.33684747569653567,+197,,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Drew Sample,anytime_td,0.5,Yes,0.30001114531471773,+233,,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Joe Burrow,anytime_td,0.5,Yes,0.2892591245482173,+246,,False,,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,NO,Noah Fant,anytime_td,0.5,Yes,0.16033922375853052,+524,,False,,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,NO,Travis Etienne Jr.,anytime_td,0.5,Yes,0.20008158600749493,+400,,False,,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,NO,Tyler Shough,anytime_td,0.5,Yes,0.18190065772204234,+450,,False,,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,NO,Chris Olave,anytime_td,0.5,Yes,0.20994450160456296,+376,,False,,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Chase Brown,anytime_td,0.5,Yes,0.3100763087995907,+223,,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Ja'Marr Chase,anytime_td,0.5,Yes,0.3702428171633339,+170,,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Andrei Iosivas,anytime_td,0.5,Yes,0.19043632561537915,+425,,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Dohnte Meyers,anytime_td,0.5,Yes,0.2491023594058985,+301,,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Tahj Brooks,anytime_td,0.5,Yes,0.07597371062596699,+1216,,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,NO,Treyton Welch,anytime_td,0.5,Yes,0.04906421665294926,+1938,,False,,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,NO,Devaughn Vele,anytime_td,0.5,Yes,0.20457072795723893,+389,,False,,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,NO,Audric Estime,anytime_td,0.5,Yes,0.26223433623372655,+281,,False,,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Mitchell Tinsley,anytime_td,0.5,Yes,0.12678199724582945,+689,,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,NO,Barion Brown,anytime_td,0.5,Yes,0.049692564380443685,+1912,,False,,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Cam Grandy,anytime_td,0.5,Yes,0.07923132298286258,+1162,,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,NO,Oscar Delp,anytime_td,0.5,Yes,0.04906421665294926,+1938,,False,,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,NO,Bryce Lance,anytime_td,0.5,Yes,0.1499092554953587,+567,,False,,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,NO,Jordyn Tyson,anytime_td,0.5,Yes,0.049692564380443685,+1912,,False,,False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Jack Endries,anytime_td,0.5,Yes,0.2610173790878027,+283,,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+NO@CIN,CIN,Colbie Young,anytime_td,0.5,Yes,0.274169418775551,+265,,True,"teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,IND,Anthony Richardson Sr.,passing_yards,163.5,Under,0.9917948717948718,-9900,4.167483234830201,True,IND QB change - NOT VERIFIED; CHANGE: DK line moved 172.5 -> 163.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,NYG,J.J. McCarthy,passing_yards,219.5,Under,0.5241025641025641,-110,187.24645734606275,False,CHANGE: DK line moved 222.5 -> 219.5,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,NYG,Devin Singletary,rushing_yards,10.5,Over,0.5953095173166076,-147,19.99902459654863,False,CHANGE: DK line moved 12.5 -> 10.5,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,IND,Jonathan Taylor,rushing_yards,70.5,Under,0.7128442868830106,-248,54.873221457219195,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,IND,Anthony Richardson Sr.,rushing_yards,38.5,Under,0.9937278429233706,-9900,1.5721819750440784,True,CHANGE: DK line moved 36.5 -> 38.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,NYG,J.J. McCarthy,rushing_yards,16.5,Under,0.5456776656667576,-120,18.879401526558077,False,CHANGE: DK line moved 18.5 -> 16.5,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,NYG,Cam Skattebo,rushing_yards,79.5,Under,0.7687482956094901,-332,55.294969995153856,True,CHANGE: DK line moved 72.5 -> 79.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,IND,Laquon Treadwell,receiving_yards,20.5,Under,0.718198487279395,-255,14.300753337408716,True,IND QB change - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,NYG,Darnell Mooney,receiving_yards,16.5,Under,0.5928260371304148,-146,16.63306998695491,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,IND,Ashton Dulin,receiving_yards,17.5,Under,0.5671556268622507,-131,19.03081556292856,True,IND QB change - NOT VERIFIED; CHANGE: DK line moved 15.5 -> 17.5; ROLE CHECK: no target in 29% of games - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,IND,Jonathan Taylor,receiving_yards,14.5,Under,0.5198258079303232,-108,18.46508718412118,True,IND QB change - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,NYG,Isaiah Likely,receiving_yards,50.5,Under,0.5304228257133036,-113,53.91989974845072,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,IND,Anthony Gould,receiving_yards,19.5,Under,0.7281686912674765,-268,13.200151123650162,True,IND QB change - NOT VERIFIED; CHANGE: DK line moved 17.5 -> 19.5; ROLE CHECK: no target in 62% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,IND,Tyler Warren,receiving_yards,29.5,Under,0.5928260371304148,-146,29.738649447305228,True,IND QB change - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,NYG,Malik Nabers,receiving_yards,66.5,Under,0.5304228257133036,-113,71.00495942097668,False,CHANGE: DK line moved 63.5 -> 66.5,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,NYG,Malachi Fields,receiving_yards,28.5,Over,0.5945914976509683,-147,39.433925057815095,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,IND,Deion Burks,receiving_yards,15.5,Under,0.8597295438918175,-613,4.7265494786322595,True,IND QB change - NOT VERIFIED; CHANGE: DK line moved 17.5 -> 15.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,NYG,Cam Skattebo,receiving_yards,16.5,Under,0.5845748338299336,-141,17.030920021370413,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,IND,Laquon Treadwell,receptions,1.5,Under,0.6306095600058471,-171,1.2747726314333059,True,IND QB change - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,NYG,Darnell Mooney,receptions,1.5,Under,0.5842713053647127,-141,1.4083102249338355,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,IND,Ashton Dulin,receptions,1.5,Under,0.7598304341470545,-316,0.8615644201488749,True,IND QB change - NOT VERIFIED; ROLE CHECK: no target in 29% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,IND,Jonathan Taylor,receptions,2.5,Over,0.527485380116959,-112,2.8603219974478367,True,IND QB change - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,NYG,Isaiah Likely,receptions,4.5,Under,0.5475807630463383,-121,4.472152737810298,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,IND,Anthony Gould,receptions,1.5,Under,0.8026604297617307,-407,0.7606846445102585,True,IND QB change - NOT VERIFIED; ROLE CHECK: no target in 62% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,IND,Tyler Warren,receptions,3.5,Over,0.508405203917556,-103,3.8170382080384995,True,IND QB change - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,NYG,Malik Nabers,receptions,5.5,Over,0.5370559859669639,-116,6.225614102669987,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,NYG,Malachi Fields,receptions,2.5,Under,0.5697368421052632,-132,2.4416078177303775,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,IND,Deion Burks,receptions,1.5,Under,0.9011840374214296,-912,0.5490490026009004,True,IND QB change - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,NYG,Cam Skattebo,receptions,2.5,Under,0.6374269005847953,-176,2.0773737013803686,False,,False,2026-11-29T17:13:13+00:00,,True
+NYG@IND,NYG,Chris Manhertz,anytime_td,0.5,Yes,0.061720353636333276,+1520,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,NYG,Jameis Winston,anytime_td,0.5,Yes,0.2865949317420207,+249,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,IND,Pharaoh Brown,anytime_td,0.5,Yes,0.04599130153746622,+2074,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,NYG,Patrick Ricard,anytime_td,0.5,Yes,0.05572132756677338,+1695,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,IND,Laquon Treadwell,anytime_td,0.5,Yes,0.17530221001871085,+470,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,IND,Nick Westbrook-Ikhine,anytime_td,0.5,Yes,0.050553276541477475,+1878,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,NYG,Darnell Mooney,anytime_td,0.5,Yes,0.08311558319935904,+1103,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,NYG,Devin Singletary,anytime_td,0.5,Yes,0.2505301440285787,+299,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,IND,Ashton Dulin,anytime_td,0.5,Yes,0.16409199879675182,+509,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,IND,Jonathan Taylor,anytime_td,0.5,Yes,0.23165561390723996,+332,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,NYG,Isaiah Likely,anytime_td,0.5,Yes,0.3190569081134435,+213,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,NYG,Xavier Gipson,anytime_td,0.5,Yes,0.059596504796857026,+1578,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,IND,Anthony Richardson Sr.,anytime_td,0.5,Yes,0.04928949583557602,+1929,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,IND,Anthony Gould,anytime_td,0.5,Yes,0.050553276541477475,+1878,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,IND,Tyler Warren,anytime_td,0.5,Yes,0.18772271573007346,+433,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,NYG,J.J. McCarthy,anytime_td,0.5,Yes,0.1945263737263829,+414,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,NYG,Thomas Fidone II,anytime_td,0.5,Yes,0.061720353636333276,+1520,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,NYG,Malik Nabers,anytime_td,0.5,Yes,0.27981334748637987,+257,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,NYG,Malachi Fields,anytime_td,0.5,Yes,0.1542662461205655,+548,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,IND,Deion Burks,anytime_td,0.5,Yes,0.050553276541477475,+1878,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,NYG,Jalin Hyatt,anytime_td,0.5,Yes,0.059596504796857026,+1578,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,NYG,Cam Skattebo,anytime_td,0.5,Yes,0.28921106952197706,+246,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYG@IND,IND,DJ Giddens,anytime_td,0.5,Yes,0.04677691714831475,+2038,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Geno Smith,passing_yards,207.5,Over,0.5856410256410256,-141,198.8082988817319,True,CHANGE: DK line moved 214.5 -> 207.5; bad weather - Over NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Geno Smith,rushing_yards,3.5,Under,0.6383965094082357,-177,3.545172633479528,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Breece Hall,rushing_yards,65.5,Under,0.6122170711753477,-158,60.484994593674855,False,CHANGE: DK line moved 56.5 -> 65.5,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,MIA,Jaylen Wright,rushing_yards,11.5,Under,0.5737660212707936,-135,12.132953232360299,True,ROLE CHECK: projection 12.1 vs 6.1/game this season - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Braelon Allen,rushing_yards,46.5,Over,0.6187619307335697,-162,65.15254193023283,False,CHANGE: DK line moved 40.5 -> 46.5,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,MIA,Ollie Gordon II,rushing_yards,71.5,Under,0.6782110717207527,-211,59.32373484747213,True,CHANGE: DK line moved 73.5 -> 71.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,MIA,Greg Dulcich,receiving_yards,22.5,Under,0.569103827641531,-132,24.31498001839122,True,MIA backup QB - NOT VERIFIED; CHANGE: DK line moved 26.5 -> 22.5,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Breece Hall,receiving_yards,19.5,Over,0.5084804033921614,-103,27.44643942606622,True,bad weather - Over NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Isaiah Williams,receiving_yards,9.5,Over,0.549851019940408,-122,15.778981232806087,True,CHANGE: DK line moved 13.5 -> 9.5; ROLE CHECK: no target in 30% of games - NOT VERIFIED; bad weather - Over NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,MIA,Malik Washington,receiving_yards,27.5,Under,0.5716250286500114,-133,29.541190569063552,True,MIA backup QB - NOT VERIFIED; CHANGE: DK line moved 35.5 -> 27.5,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Garrett Wilson,receiving_yards,59.5,Under,0.5776326343531568,-137,58.17516813586488,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Adonai Mitchell,receiving_yards,39.5,Under,0.5675489859058096,-131,39.30439717046954,False,CHANGE: DK line moved 37.5 -> 39.5,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Braelon Allen,receiving_yards,1.5,Under,0.519023607609443,-108,10.574055621233994,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,MIA,Ollie Gordon II,receiving_yards,9.5,Under,0.7202612881045153,-257,5.7881017674829005,True,MIA backup QB - NOT VERIFIED; CHANGE: DK line moved 11.5 -> 9.5; ROLE CHECK: no target in 30% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Mason Taylor,receiving_yards,16.5,Under,0.5006876002750401,-100,22.424651078203397,False,CHANGE: DK line moved 18.5 -> 16.5,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,MIA,Caleb Douglas,receiving_yards,42.5,Under,0.5321416294259196,-114,45.226228874931195,True,MIA backup QB - NOT VERIFIED; CHANGE: DK line moved 49.5 -> 42.5,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,MIA,Chris Bell,receiving_yards,14.5,Under,0.6598670639468256,-194,12.477009462283869,True,MIA backup QB - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Kenyon Sadiq,receiving_yards,20.5,Under,0.5822828329131332,-139,21.293949637943296,False,CHANGE: DK line moved 18.5 -> 20.5,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,MIA,Greg Dulcich,receptions,2.5,Under,0.622953216374269,-165,2.1742849992987434,True,MIA backup QB - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Breece Hall,receptions,2.5,Over,0.5192982456140351,-108,2.8009046421885904,True,bad weather - Over NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Isaiah Williams,receptions,1.5,Under,0.5440725040198802,-119,1.6356752207505567,True,ROLE CHECK: no target in 30% of games - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,MIA,Malik Washington,receptions,3.5,Under,0.6359649122807017,-175,2.926037316140115,True,MIA backup QB - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Garrett Wilson,receptions,5.5,Under,0.6819178482677971,-214,4.599022505123209,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Adonai Mitchell,receptions,2.5,Under,0.5514619883040935,-123,2.5031566456326955,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Braelon Allen,receptions,0.5,Over,0.6583832772986405,-193,1.7424344942506247,True,bad weather - Over NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,MIA,Ollie Gordon II,receptions,2.5,Under,0.8374506651074405,-515,1.1457723824004518,True,MIA backup QB - NOT VERIFIED; ROLE CHECK: no target in 30% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Mason Taylor,receptions,2.5,Over,0.5083333333333333,-103,2.732375472981133,True,bad weather - Over NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,MIA,Caleb Douglas,receptions,3.5,Under,0.6431286549707602,-180,2.85291501449114,True,MIA backup QB - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,MIA,Chris Bell,receptions,1.5,Under,0.6401110948691712,-178,1.2520179152730677,True,MIA backup QB - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Kenyon Sadiq,receptions,2.5,Under,0.6402046783625731,-178,2.0578217065844924,False,,False,2026-11-29T17:13:13+00:00,,True
+NYJ@MIA,NYJ,Geno Smith,anytime_td,0.5,Yes,0.05657714021728027,+1667,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Andrew Beck,anytime_td,0.5,Yes,0.11406313941976894,+777,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Tim Patrick,anytime_td,0.5,Yes,0.15906652898900206,+529,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Kene Nwangwu,anytime_td,0.5,Yes,0.058074039866444285,+1622,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,MIA,Jalen Tolbert,anytime_td,0.5,Yes,0.16476948709507608,+507,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Jeremy Ruckert,anytime_td,0.5,Yes,0.12284829193599547,+714,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,MIA,Greg Dulcich,anytime_td,0.5,Yes,0.07671104075231398,+1204,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Breece Hall,anytime_td,0.5,Yes,0.27942836561282697,+258,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Isaiah Williams,anytime_td,0.5,Yes,0.2131110586616238,+369,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,MIA,Malik Washington,anytime_td,0.5,Yes,0.1626491895696964,+515,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Garrett Wilson,anytime_td,0.5,Yes,0.23704935632267132,+322,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Adonai Mitchell,anytime_td,0.5,Yes,0.20022745681366316,+399,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Malik McClain,anytime_td,0.5,Yes,0.05766883032451403,+1634,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,MIA,Jaylen Wright,anytime_td,0.5,Yes,0.10200068279756112,+880,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,MIA,DJ Herman,anytime_td,0.5,Yes,0.043212643225740165,+2214,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,MIA,Kaytron Allen,anytime_td,0.5,Yes,0.043212643225740165,+2214,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Braelon Allen,anytime_td,0.5,Yes,0.23349147651399535,+328,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,MIA,Kevin Coleman Jr.,anytime_td,0.5,Yes,0.17732428051114646,+464,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Isaiah Davis,anytime_td,0.5,Yes,0.09796257543667043,+921,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,MIA,Ollie Gordon II,anytime_td,0.5,Yes,0.2043855654159326,+389,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,MIA,Seydou Traore,anytime_td,0.5,Yes,0.042182567544086454,+2271,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Mason Taylor,anytime_td,0.5,Yes,0.16799924052960813,+495,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,MIA,Caleb Douglas,anytime_td,0.5,Yes,0.1419707997435885,+604,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,MIA,Chris Bell,anytime_td,0.5,Yes,0.04357005289578784,+2195,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,MIA,Will Kacmarek,anytime_td,0.5,Yes,0.042182567544086454,+2271,,False,,False,2026-11-29T17:13:13+00:00,,False
+NYJ@MIA,NYJ,Kenyon Sadiq,anytime_td,0.5,Yes,0.15656788410586547,+539,,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,MIN,Kirk Cousins,passing_yards,251.5,Under,0.5010266940451745,-100,250.4438123272378,False,CHANGE: DK line moved 248.5 -> 251.5,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,ATL,Michael Penix Jr.,passing_yards,187.5,Over,0.7107692307692308,-246,208.4135072162542,True,CHANGE: DK line moved 198.5 -> 187.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,MIN,Kirk Cousins,rushing_yards,0.5,Over,0.5023179710935369,-101,1.980962764888239,True,ROLE CHECK: no carry in 27% of games - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,MIN,Aaron Jones Sr.,rushing_yards,36.5,Over,0.560403599672757,-127,45.7821141440608,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,ATL,Khalil Herbert,rushing_yards,7.5,Under,0.6247613853286065,-166,8.085838329707183,True,CHANGE: DK line moved 9.5 -> 7.5; ROLE CHECK: no carry in 25% of games - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,ATL,Michael Penix Jr.,rushing_yards,7.5,Over,0.5527679301881647,-124,12.066389154737015,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,MIN,Jordan Mason,rushing_yards,55.5,Under,0.7022088901008999,-236,43.99842634147166,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,ATL,Bijan Robinson,rushing_yards,78.5,Under,0.5530406326697573,-124,80.23996482066538,False,CHANGE: DK line moved 75.5 -> 78.5,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,MIN,Aaron Jones Sr.,receiving_yards,7.5,Under,0.5823974329589732,-139,11.715521542685705,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,MIN,Jauan Jennings,receiving_yards,25.5,Under,0.6542516617006647,-189,21.6744735370419,True,CHANGE: DK line moved 30.5 -> 25.5; ROLE CHECK: projection 21.7 vs 10.6/game this season - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,ATL,Olamide Zaccheaus,receiving_yards,14.5,Under,0.7647261058904423,-325,7.058147419578273,True,ROLE CHECK: projection 7.1 vs 4.8/game this season - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,MIN,T.J. Hockenson,receiving_yards,46.5,Under,0.6483327603987624,-184,39.916563547696576,False,CHANGE: DK line moved 43.5 -> 46.5,False,2026-11-29T17:13:13+00:00,,True
+ATL@MIN,MIN,Justin Jefferson,receiving_yards,87.5,Under,0.7605133493755013,-318,61.03818862686222,True,CHANGE: DK line moved 85.5 -> 87.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,ATL,Kyle Pitts Sr.,receiving_yards,27.5,Over,0.5156411137848058,-106,32.2580825655603,False,CHANGE: DK line moved 25.5 -> 27.5,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,ATL,Drake London,receiving_yards,70.5,Under,0.5578090982009855,-126,71.43483631811777,False,CHANGE: DK line moved 67.5 -> 70.5,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,ATL,Bijan Robinson,receiving_yards,22.5,Under,0.5770112308044923,-136,23.776640753090835,False,CHANGE: DK line moved 20.5 -> 22.5,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,ATL,Beaux Collins,receiving_yards,9.5,Under,0.8975475590190236,-876,2.2947473139148302,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,MIN,Tai Felton,receiving_yards,21.5,Under,0.737451294980518,-281,14.189438850431083,True,ROLE CHECK: no target in 33% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,MIN,Aaron Jones Sr.,receptions,1.5,Under,0.5253617892121035,-111,1.74282168246495,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,MIN,Jauan Jennings,receptions,2.5,Under,0.6201754385964913,-163,2.186854534284882,True,ROLE CHECK: projection 2.2 vs 1.3/game this season - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,ATL,Olamide Zaccheaus,receptions,1.5,Under,0.6924426253471715,-225,1.0483751252174067,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,MIN,T.J. Hockenson,receptions,4.5,Under,0.5850021926618916,-141,4.26012401895721,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,MIN,Justin Jefferson,receptions,7.5,Under,0.7775179067387809,-349,5.397256685801345,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,ATL,Kyle Pitts Sr.,receptions,3.5,Under,0.5662914778541149,-131,3.3930470960016903,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,ATL,Drake London,receptions,5.5,Under,0.6535594211372606,-189,4.7529755524774915,False,,False,2026-11-29T17:13:13+00:00,,True
+ATL@MIN,ATL,Bijan Robinson,receptions,3.5,Under,0.5569361204502266,-126,3.4349601074166403,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,ATL,Beaux Collins,receptions,0.5,Under,0.9234030112556644,-1206,0.16880395329419084,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,MIN,Tai Felton,receptions,2.5,Under,0.7133460020464845,-249,1.6163140789482726,True,ROLE CHECK: no target in 33% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,MIN,Kirk Cousins,anytime_td,0.5,Yes,0.26027086868148247,+284,,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,MIN,Aaron Jones Sr.,anytime_td,0.5,Yes,0.3223740430978349,+210,,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,ATL,Austin Hooper,anytime_td,0.5,Yes,0.12529908585140348,+698,,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,MIN,Jauan Jennings,anytime_td,0.5,Yes,0.2352844566773778,+325,,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,ATL,Olamide Zaccheaus,anytime_td,0.5,Yes,0.08498557753945767,+1077,,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,ATL,Charlie Woerner,anytime_td,0.5,Yes,0.15644573351213412,+539,,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,ATL,Khalil Herbert,anytime_td,0.5,Yes,0.04600159922753191,+2074,,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,MIN,T.J. Hockenson,anytime_td,0.5,Yes,0.25484796324425474,+292,,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,MIN,DeeJay Dallas,anytime_td,0.5,Yes,0.06284199474193132,+1491,,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,ATL,Nick Muse,anytime_td,0.5,Yes,0.14658548342628355,+582,,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,MIN,Justin Jefferson,anytime_td,0.5,Yes,0.2504374317052177,+299,,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,ATL,Kyle Pitts Sr.,anytime_td,0.5,Yes,0.2102626623136744,+376,,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,ATL,Michael Penix Jr.,anytime_td,0.5,Yes,0.05933202202988991,+1585,,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,MIN,Jordan Mason,anytime_td,0.5,Yes,0.21659821724279946,+362,,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,MIN,Jeshaun Jones,anytime_td,0.5,Yes,0.06355199946197343,+1474,,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,ATL,Chris Blair,anytime_td,0.5,Yes,0.04433997568264846,+2155,,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,ATL,Drake London,anytime_td,0.5,Yes,0.16902471417721024,+492,,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,MIN,Myles Price,anytime_td,0.5,Yes,0.21152341523064855,+373,,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,ATL,Bijan Robinson,anytime_td,0.5,Yes,0.27181219132180146,+268,,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,ATL,Beaux Collins,anytime_td,0.5,Yes,0.04433997568264846,+2155,,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,MIN,Ben Yurosek,anytime_td,0.5,Yes,0.05633847232436353,+1675,,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,MIN,Tai Felton,anytime_td,0.5,Yes,0.06355199946197343,+1474,,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,MIN,Gavin Bartholomew,anytime_td,0.5,Yes,0.21240560924468072,+371,,False,,False,2026-11-29T17:13:13+00:00,,False
+ATL@MIN,MIN,Max Bredeson,anytime_td,0.5,Yes,0.06284199474193132,+1491,,False,,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Trevor Lawrence,passing_yards,250.5,Over,0.6051282051282052,-153,283.14709666811063,False,CHANGE: DK line moved 263.5 -> 250.5,False,2026-11-29T17:13:13+00:00,,True
+TEN@JAX,TEN,Cam Ward,passing_yards,210.5,Over,0.5846153846153845,-141,200.98055543235688,False,CHANGE: DK line moved 205.5 -> 210.5,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Ameer Abdullah,rushing_yards,17.5,Under,0.730842650668121,-272,10.597930333101035,True,"teammate out (bhayshul tuten) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 19.5 -> 17.5; ROLE CHECK: no carry in 44% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Tony Pollard,rushing_yards,52.5,Over,0.5814016907553858,-139,68.0443014201235,False,CHANGE: DK line moved 54.5 -> 52.5,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Trevor Lawrence,rushing_yards,9.5,Over,0.5920370875374965,-145,17.86433963819609,True,ROLE CHECK: projection 17.9 vs 11.3/game this season - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Chris Rodriguez Jr.,rushing_yards,76.5,Under,0.9135533133351513,-1057,37.37371272435598,True,"teammate out (bhayshul tuten) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 82.5 -> 76.5; ROLE CHECK: projection 37.4 vs 26.1/game this season - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Cam Ward,rushing_yards,9.5,Over,0.5497682028906463,-122,15.088197324259573,False,,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Tony Pollard,receiving_yards,16.5,Under,0.6284666513866606,-169,15.16478599679825,False,CHANGE: DK line moved 14.5 -> 16.5,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Jakobi Meyers,receiving_yards,69.5,Under,0.6312593101867767,-171,61.54756765378769,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 48.5 -> 69.5",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Calvin Ridley,receiving_yards,11.5,Over,0.593513637405455,-146,22.64188734556987,False,CHANGE: DK line moved 13.5 -> 11.5,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Daniel Bellinger,receiving_yards,6.5,Under,0.5912216364886546,-145,9.262750513859144,False,,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Chris Rodriguez Jr.,receiving_yards,7.5,Under,0.6461150584460233,-183,7.003967255550621,True,"teammate out (parker washington, bhayshul tuten) - may inherit targets/carries, NOT VERIFIED; ROLE CHECK: projection 7.0 vs 4.9/game this season - NOT VERIFIED; ROLE CHECK: no target in 50% of games - NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Brenton Strange,receiving_yards,37.5,Under,0.5493296665520797,-122,38.54543682837193,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 29.5 -> 37.5",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Chimere Dike,receiving_yards,27.5,Under,0.6016502406600963,-151,26.99071306148136,True,ROLE CHECK: no target in 30% of games - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Xavier Restrepo,receiving_yards,1.5,Over,0.7550997020398809,-308,13.250433436376875,True,CHANGE: DK line moved 9.5 -> 1.5; ROLE CHECK: no target in 33% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Brian Thomas Jr.,receiving_yards,29.5,Under,0.6745358698143479,-207,23.67219914086634,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 19.5 -> 29.5; ROLE CHECK: projection 23.7 vs 16.4/game this season - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Travis Hunter,receiving_yards,11.5,Under,0.9978225991290397,-9900,0.0,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 7.5 -> 11.5; ROLE CHECK: no target in 100% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Nate Boerkircher,receiving_yards,9.5,Over,0.5985560394224158,-149,19.127028429694768,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Gunnar Helm,receiving_yards,19.5,Under,0.5948888379555352,-147,19.532499929562317,False,CHANGE: DK line moved 23.5 -> 19.5,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Carnell Tate,receiving_yards,54.5,Under,0.5571215767159391,-126,55.42388269774273,False,CHANGE: DK line moved 51.5 -> 54.5,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Josh Cameron,receiving_yards,44.5,Under,0.7363355104847027,-279,32.633659794806526,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 24.5 -> 44.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Elic Ayomanor,receiving_yards,28.5,Under,0.5039532485390168,-102,32.00608327020301,False,CHANGE: DK line moved 25.5 -> 28.5,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,LeQuint Allen Jr.,receiving_yards,4.5,Under,0.9565665826266331,-2202,0.6886591292980154,True,"teammate out (parker washington, bhayshul tuten) - may inherit targets/carries, NOT VERIFIED; ROLE CHECK: no target in 40% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Tony Pollard,receptions,3.5,Under,0.7640350877192983,-324,2.30168003799905,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Jakobi Meyers,receptions,4.5,Under,0.5968425668761876,-148,4.192986669330906,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Calvin Ridley,receptions,1.5,Under,0.5547434585586902,-125,1.5698530982947612,False,,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Daniel Bellinger,receptions,1.5,Under,0.6478585002192662,-184,1.227067009874279,False,,False,2026-11-29T17:13:13+00:00,,True
+TEN@JAX,JAX,Chris Rodriguez Jr.,receptions,1.5,Under,0.8453442479169712,-547,0.6720719967203294,True,"teammate out (parker washington, bhayshul tuten) - may inherit targets/carries, NOT VERIFIED; ROLE CHECK: no target in 50% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Brenton Strange,receptions,3.5,Under,0.5139599473761146,-106,3.662334732599416,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Chimere Dike,receptions,2.5,Under,0.5362573099415204,-116,2.5534332575203464,True,ROLE CHECK: no target in 30% of games - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Xavier Restrepo,receptions,0.5,Over,0.6583832772986405,-193,1.330099306923522,True,ROLE CHECK: no target in 33% of games - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Brian Thomas Jr.,receptions,2.5,Under,0.6798713638356966,-212,1.835589685741011,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Travis Hunter,receptions,1.5,Under,0.9998538225405642,-9900,0.0,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; ROLE CHECK: no target in 100% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Nate Boerkircher,receptions,1.5,Under,0.6807484285923111,-213,1.099389081812887,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Gunnar Helm,receptions,2.5,Under,0.5989766081871345,-149,2.3414794179343263,False,,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Carnell Tate,receptions,4.5,Under,0.6168688788188861,-161,4.0801514606545775,False,,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Josh Cameron,receptions,3.5,Under,0.8340643274853801,-503,1.981817648584904,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Elic Ayomanor,receptions,2.5,Under,0.5687134502923976,-132,2.4441917887781566,False,,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Ameer Abdullah,anytime_td,0.5,Yes,0.1000488113606981,+900,,True,"teammate out (parker washington, bhayshul tuten) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Tony Pollard,anytime_td,0.5,Yes,0.2429225608151237,+312,,False,,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Jakobi Meyers,anytime_td,0.5,Yes,0.2723206625339119,+267,,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Calvin Ridley,anytime_td,0.5,Yes,0.1648219831427123,+507,,False,,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Kylen Granson,anytime_td,0.5,Yes,0.044201782211306995,+2162,,False,,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Quintin Morris,anytime_td,0.5,Yes,0.17463296139746365,+473,,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Austin Trammell,anytime_td,0.5,Yes,0.09180201786677189,+989,,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Trevor Lawrence,anytime_td,0.5,Yes,0.2675465419566792,+274,,False,,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,David Martin-Robinson,anytime_td,0.5,Yes,0.05564062840712803,+1697,,False,,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Daniel Bellinger,anytime_td,0.5,Yes,0.16936795491950674,+490,,False,,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Chris Rodriguez Jr.,anytime_td,0.5,Yes,0.38867107262190176,+157,,True,"teammate out (parker washington, bhayshul tuten) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Julius Chestnut,anytime_td,0.5,Yes,0.04353947906241263,+2197,,False,,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Brenton Strange,anytime_td,0.5,Yes,0.35190962968155604,+184,,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Chimere Dike,anytime_td,0.5,Yes,0.16210194689259091,+517,,False,,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Xavier Restrepo,anytime_td,0.5,Yes,0.0428412304516674,+2234,,False,,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Brian Thomas Jr.,anytime_td,0.5,Yes,0.3863151790369467,+159,,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Travis Hunter,anytime_td,0.5,Yes,0.09180201786677189,+989,,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Nate Boerkircher,anytime_td,0.5,Yes,0.34154094197880747,+193,,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Gunnar Helm,anytime_td,0.5,Yes,0.08326687703556256,+1101,,False,,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Cam Ward,anytime_td,0.5,Yes,0.21228096994991666,+371,,False,,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Carnell Tate,anytime_td,0.5,Yes,0.22288905518565041,+349,,False,,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Josh Cameron,anytime_td,0.5,Yes,0.35482285190944696,+182,,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,TEN,Elic Ayomanor,anytime_td,0.5,Yes,0.11997520833949044,+734,,False,,False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,LeQuint Allen Jr.,anytime_td,0.5,Yes,0.08474916604940813,+1080,,True,"teammate out (parker washington, bhayshul tuten) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+TEN@JAX,JAX,Tanner Koziol,anytime_td,0.5,Yes,0.09555411596405088,+947,,True,"teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Jacoby Brissett,passing_yards,235.5,Over,0.5882956878850103,-143,251.91421806496567,False,CHANGE: DK line moved 238.5 -> 235.5,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,C.J. Stroud,passing_yards,259.5,Under,0.5143737166324436,-106,256.3758727315246,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Jacoby Brissett,rushing_yards,3.5,Under,0.5353149713662394,-115,8.104406785657222,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Derrick Henry,rushing_yards,53.5,Over,0.5235887646577584,-110,62.189219549720555,False,CHANGE: DK line moved 55.5 -> 53.5,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,David Montgomery,rushing_yards,44.5,Under,0.644668666484865,-181,39.025609781792994,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Justice Hill,rushing_yards,13.5,Over,0.6103081538041997,-157,27.21497446766842,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,Woody Marks,rushing_yards,27.5,Over,0.7000272702481593,-233,46.8724958797608,True,CHANGE: DK line moved 30.5 -> 27.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,C.J. Stroud,rushing_yards,11.5,Under,0.523861467139351,-110,14.281125895714808,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Derrick Henry,receiving_yards,9.5,Under,0.6556268622507448,-190,8.348921171154876,False,CHANGE: DK line moved 7.5 -> 9.5,False,2026-11-29T17:13:13+00:00,,True
+BAL@HOU,BAL,Mark Andrews,receiving_yards,23.5,Under,0.5458400183360074,-120,27.35432629933411,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,Dalton Schultz,receiving_yards,24.5,Over,0.592528933195829,-145,33.74468096957074,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,David Montgomery,receiving_yards,7.5,Under,0.5834288333715334,-140,11.541153832971247,True,ROLE CHECK: no target in 33% of games - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Justice Hill,receiving_yards,19.5,Under,0.6351134540453817,-174,17.55273535196853,False,CHANGE: DK line moved 17.5 -> 19.5,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,Nico Collins,receiving_yards,62.5,Under,0.52824567434399,-112,67.10552836520412,False,CHANGE: DK line moved 57.5 -> 62.5,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Rashod Bateman,receiving_yards,32.5,Under,0.5581528589435086,-126,32.92111750356317,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,Tank Dell,receiving_yards,34.5,Over,0.5747679614987968,-135,45.68803507312375,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,Woody Marks,receiving_yards,7.5,Under,0.5869814347925739,-142,11.180355043668646,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Zay Flowers,receiving_yards,74.5,Under,0.605362667583362,-153,69.36811318392701,False,CHANGE: DK line moved 76.5 -> 74.5,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,Marvin Harrison Jr.,receiving_yards,25.5,Under,0.5905340362136144,-144,25.862927394317982,False,CHANGE: DK line moved 19.5 -> 25.5,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,Xavier Hutchinson,receiving_yards,31.5,Under,0.5504755356938238,-122,32.346010027779684,False,CHANGE: DK line moved 28.5 -> 31.5,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Ja'Kobi Lane,receiving_yards,22.5,Under,0.6360302544121018,-175,20.210645869217192,True,CHANGE: DK line moved 24.5 -> 22.5; ROLE CHECK: no target in 29% of games - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Josh Cuevas,receiving_yards,9.5,Over,0.5728856291542517,-134,17.08980045490478,True,ROLE CHECK: no target in 36% of games - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Derrick Henry,receptions,2.5,Under,0.6396198830409356,-177,2.06143550820851,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Mark Andrews,receptions,3.5,Under,0.5816401110948691,-139,3.330118405374295,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,Dalton Schultz,receptions,2.5,Over,0.5716374269005848,-133,3.1715424861150847,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,David Montgomery,receptions,1.5,Under,0.5828095307703552,-140,1.4140760163040462,True,ROLE CHECK: no target in 33% of games - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Justice Hill,receptions,3.5,Under,0.6226608187134502,-165,3.047806600602649,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,Nico Collins,receptions,4.5,Under,0.5183452711591873,-108,4.659751818911195,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Rashod Bateman,receptions,2.5,Under,0.6746089752960094,-207,1.87527365495868,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,Tank Dell,receptions,2.5,Over,0.5206140350877193,-109,2.8132353782476596,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,Woody Marks,receptions,1.5,Under,0.5662914778541149,-131,1.5061463264008166,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Zay Flowers,receptions,6.5,Under,0.7067680163718755,-241,5.261490487962881,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,Marvin Harrison Jr.,receptions,2.5,Under,0.6508771929824562,-186,2.003124433882208,False,,False,2026-11-29T17:13:13+00:00,,True
+BAL@HOU,HOU,Xavier Hutchinson,receptions,2.5,Over,0.5163742690058479,-107,2.776551500049249,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Ja'Kobi Lane,receptions,2.5,Under,0.7574915947960824,-312,1.44315121682094,True,ROLE CHECK: no target in 29% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Josh Cuevas,receptions,1.5,Under,0.5943575500657798,-147,1.384282734417312,True,ROLE CHECK: no target in 36% of games - NOT VERIFIED,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Nick Vannett,anytime_td,0.5,Yes,0.048458150996474075,+1964,,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Jacoby Brissett,anytime_td,0.5,Yes,0.13818619594125087,+624,,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Derrick Henry,anytime_td,0.5,Yes,0.32324948657777786,+209,,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Mark Andrews,anytime_td,0.5,Yes,0.1274789718409463,+684,,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,Dalton Schultz,anytime_td,0.5,Yes,0.2578243204640561,+288,,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,Foster Moreau,anytime_td,0.5,Yes,0.22957882135585625,+336,,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,David Montgomery,anytime_td,0.5,Yes,0.26021283945166884,+284,,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Justice Hill,anytime_td,0.5,Yes,0.24424540329975286,+309,,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,Nico Collins,anytime_td,0.5,Yes,0.37277744300293886,+168,,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Rashod Bateman,anytime_td,0.5,Yes,0.20857901107192373,+379,,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,Emari Demercado,anytime_td,0.5,Yes,0.10890832162299553,+818,,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,Tank Dell,anytime_td,0.5,Yes,0.26721221848718524,+274,,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,Nikko Remigio,anytime_td,0.5,Yes,0.06721453808732353,+1388,,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,Cade Stover,anytime_td,0.5,Yes,0.071283056973651,+1303,,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,Woody Marks,anytime_td,0.5,Yes,0.2505151678189637,+299,,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Zay Flowers,anytime_td,0.5,Yes,0.2240677359115916,+346,,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,C.J. Stroud,anytime_td,0.5,Yes,0.2157251745635877,+364,,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,Marvin Harrison Jr.,anytime_td,0.5,Yes,0.2995698889981568,+234,,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,Xavier Hutchinson,anytime_td,0.5,Yes,0.31303202912260897,+219,,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Rasheen Ali,anytime_td,0.5,Yes,0.09311000652810576,+974,,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,HOU,Marlin Klein,anytime_td,0.5,Yes,0.2887454377029319,+246,,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Devontez Walker,anytime_td,0.5,Yes,0.15066388069644315,+564,,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Ja'Kobi Lane,anytime_td,0.5,Yes,0.05112552738037489,+1856,,False,,False,2026-11-29T17:13:13+00:00,,False
+BAL@HOU,BAL,Josh Cuevas,anytime_td,0.5,Yes,0.13504502668029073,+640,,False,,False,2026-11-29T17:13:13+00:00,,False
