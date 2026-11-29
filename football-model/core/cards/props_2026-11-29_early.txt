@@ -1,0 +1,374 @@
+core NFL PROPS card - 2026-11-29 16:55 UTC. Lines = DK main lines via ESPN. Every prop is a LEAN (DK's prices beat this model on 125 logged prices: Brier 0.2284 vs DK 0.2154).
+ESPN does not show DK's prop PRICES: bet a prop only if DK's price on your slip is BETTER than the fair price shown.
+
+NO@CIN  Sun 12:00 PM CT   [game flags: BAD WEATHER - pass/rec/receptions Overs NOT VERIFIED]
+  >> PROP PLAY  Travis Etienne Jr. (NO) Under 2.5 receptions: model 64%, fair price -177, projection 2.1  LEAN
+  >> PROP PLAY  Joe Burrow (CIN) Under 278.5 pass yds: model 62%, fair price -161, projection 273.0  LEAN  [CHANGE: DK line moved 295.5 -> 278.5]
+  all DK lines (model side, chance, fair price; * = NOT VERIFIED):
+   * Mike Gesicki             CIN anytime TD Yes     0.5   38%  fair  +165  proj   nan  teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED
+   * Ja'Marr Chase            CIN anytime TD Yes     0.5   38%  fair  +167  proj   nan  teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED
+   * Samaje Perine            CIN anytime TD Yes     0.5   34%  fair  +193  proj   nan  teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED
+   * Chase Brown              CIN anytime TD Yes     0.5   31%  fair  +218  proj   nan  teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED
+   * Drew Sample              CIN anytime TD Yes     0.5   30%  fair  +228  proj   nan  teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED
+     Joe Burrow               CIN anytime TD Yes     0.5   29%  fair  +241  proj   nan
+   * Colbie Young             CIN anytime TD Yes     0.5   28%  fair  +259  proj   nan  teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED
+     Alvin Kamara             NO  anytime TD Yes     0.5   27%  fair  +264  proj   nan
+     Audric Estime            NO  anytime TD Yes     0.5   27%  fair  +275  proj   nan
+   * Jack Endries             CIN anytime TD Yes     0.5   27%  fair  +277  proj   nan  teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED
+   * Dohnte Meyers            CIN anytime TD Yes     0.5   25%  fair  +295  proj   nan  teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED
+     Chris Olave              NO  anytime TD Yes     0.5   21%  fair  +368  proj   nan
+     Devaughn Vele            NO  anytime TD Yes     0.5   21%  fair  +381  proj   nan
+     Travis Etienne Jr.       NO  anytime TD Yes     0.5   20%  fair  +391  proj   nan
+   * Andrei Iosivas           CIN anytime TD Yes     0.5   19%  fair  +416  proj   nan  teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED
+     Tyler Shough             NO  anytime TD Yes     0.5   19%  fair  +440  proj   nan
+     Noah Fant                NO  anytime TD Yes     0.5   16%  fair  +513  proj   nan
+     Bryce Lance              NO  anytime TD Yes     0.5   15%  fair  +555  proj   nan
+   * Mitchell Tinsley         CIN anytime TD Yes     0.5   13%  fair  +674  proj   nan  teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED
+   * Cam Grandy               CIN anytime TD Yes     0.5    8%  fair +1138  proj   nan  teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED
+   * Tahj Brooks              CIN anytime TD Yes     0.5    8%  fair +1191  proj   nan  teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED
+     Barion Brown             NO  anytime TD Yes     0.5    5%  fair +1872  proj   nan
+     Jordyn Tyson             NO  anytime TD Yes     0.5    5%  fair +1872  proj   nan
+     Treyton Welch            NO  anytime TD Yes     0.5    5%  fair +1898  proj   nan
+     Oscar Delp               NO  anytime TD Yes     0.5    5%  fair +1898  proj   nan
+     Joe Burrow               CIN pass yds   Under 278.5   62%  fair  -161  proj 273.0  CHANGE: DK line moved 295.5 -> 278.5
+   * Tyler Shough             NO  pass yds   Over  223.5   54%  fair  -116  proj 202.7  CHANGE: DK line moved 245.5 -> 223.5; bad weather - Over NOT VERIFIED
+   * Jordyn Tyson             NO  rec yds    Under  45.5   76%  fair  -323  proj  31.5  TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Noah Fant                NO  rec yds    Under  18.5   73%  fair  -272  proj  10.6  TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Jack Endries             CIN rec yds    Under  10.5   64%  fair  -181  proj   9.9  teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED; ROLE CHECK: projection 9.9 vs 7.0/game this season - NOT VERIFIED; ROLE CHECK: no target in 33% of games - NOT VERIFIED
+   * Dohnte Meyers            CIN rec yds    Under  24.5   63%  fair  -169  proj  22.5  teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED
+   * Mike Gesicki             CIN rec yds    Under  38.5   62%  fair  -165  proj  34.6  teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 23.5 -> 38.5
+   * Samaje Perine            CIN rec yds    Over    9.5   61%  fair  -155  proj  19.9  teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 7.5 -> 9.5; bad weather - Over NOT VERIFIED
+   * Devaughn Vele            NO  rec yds    Over   25.5   60%  fair  -153  proj  36.1  CHANGE: DK line moved 31.5 -> 25.5; bad weather - Over NOT VERIFIED
+     Travis Etienne Jr.       NO  rec yds    Under  12.5   58%  fair  -136  proj  13.2
+   * Ja'Marr Chase            CIN rec yds    Under 100.5   57%  fair  -131  proj 100.2  teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 92.5 -> 100.5
+   * Alvin Kamara             NO  rec yds    Over    8.5   56%  fair  -129  proj  14.8  bad weather - Over NOT VERIFIED
+   * Chase Brown              CIN rec yds    Under  26.5   55%  fair  -124  proj  30.2  teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED
+   * Andrei Iosivas           CIN rec yds    Under  16.5   54%  fair  -117  proj  19.6  teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED
+     Chris Olave              NO  rec yds    Under  61.5   52%  fair  -106  proj  67.5  CHANGE: DK line moved 69.5 -> 61.5
+   * Noah Fant                NO  receptions Under   2.5   81%  fair  -417  proj   1.3  TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Mike Gesicki             CIN receptions Under   3.5   71%  fair  -241  proj   2.6  teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Devaughn Vele            NO  receptions Over    2.5   68%  fair  -215  proj   3.6  bad weather - Over NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Dohnte Meyers            CIN receptions Under   2.5   67%  fair  -201  proj   2.0  teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED
+   * Alvin Kamara             NO  receptions Over    1.5   67%  fair  -199  proj   2.7  bad weather - Over NOT VERIFIED
+     Travis Etienne Jr.       NO  receptions Under   2.5   64%  fair  -177  proj   2.1
+   * Jack Endries             CIN receptions Under   1.5   56%  fair  -130  proj   1.5  teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED; ROLE CHECK: no target in 33% of games - NOT VERIFIED
+   * Chase Brown              CIN receptions Over    4.5   56%  fair  -127  proj   5.3  teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED; bad weather - Over NOT VERIFIED
+   * Ja'Marr Chase            CIN receptions Under   7.5   55%  fair  -123  proj   7.4  teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED
+     Jordyn Tyson             NO  receptions Under   4.5   53%  fair  -113  proj   4.6
+     Chris Olave              NO  receptions Under   5.5   51%  fair  -106  proj   5.8
+   * Samaje Perine            CIN receptions Under   1.5   51%  fair  -102  proj   1.9  teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED
+   * Andrei Iosivas           CIN receptions Under   1.5   50%  fair  -101  proj   1.9  teammate out (tee higgins) - may inherit targets/carries, NOT VERIFIED
+     Joe Burrow               CIN rush yds   Under   6.5   62%  fair  -161  proj   7.4
+     Samaje Perine            CIN rush yds   Under  28.5   62%  fair  -160  proj  26.3
+     Travis Etienne Jr.       NO  rush yds   Over   42.5   55%  fair  -122  proj  51.8  CHANGE: DK line moved 47.5 -> 42.5
+     Chase Brown              CIN rush yds   Under  45.5   53%  fair  -114  proj  48.0
+     Tyler Shough             NO  rush yds   Over   22.5   50%  fair  -101  proj  30.1  CHANGE: DK line moved 19.5 -> 22.5
+
+NYG@IND  Sun 12:00 PM CT   [game flags: IND QB change]
+  >> PROP PLAY  Cam Skattebo (NYG) Under 2.5 receptions: model 64%, fair price -176, projection 2.1  LEAN
+  all DK lines (model side, chance, fair price; * = NOT VERIFIED):
+     Isaiah Likely            NYG anytime TD Yes     0.5   32%  fair  +213  proj   nan
+     Cam Skattebo             NYG anytime TD Yes     0.5   29%  fair  +246  proj   nan
+     Jameis Winston           NYG anytime TD Yes     0.5   29%  fair  +249  proj   nan
+     Malik Nabers             NYG anytime TD Yes     0.5   28%  fair  +257  proj   nan
+     Devin Singletary         NYG anytime TD Yes     0.5   25%  fair  +299  proj   nan
+     Jonathan Taylor          IND anytime TD Yes     0.5   23%  fair  +332  proj   nan
+     J.J. McCarthy            NYG anytime TD Yes     0.5   19%  fair  +414  proj   nan
+     Tyler Warren             IND anytime TD Yes     0.5   19%  fair  +433  proj   nan
+     Laquon Treadwell         IND anytime TD Yes     0.5   18%  fair  +470  proj   nan
+     Ashton Dulin             IND anytime TD Yes     0.5   16%  fair  +509  proj   nan
+     Malachi Fields           NYG anytime TD Yes     0.5   15%  fair  +548  proj   nan
+     Darnell Mooney           NYG anytime TD Yes     0.5    8%  fair +1103  proj   nan
+     Chris Manhertz           NYG anytime TD Yes     0.5    6%  fair +1520  proj   nan
+     Thomas Fidone II         NYG anytime TD Yes     0.5    6%  fair +1520  proj   nan
+     Xavier Gipson            NYG anytime TD Yes     0.5    6%  fair +1578  proj   nan
+     Jalin Hyatt              NYG anytime TD Yes     0.5    6%  fair +1578  proj   nan
+     Patrick Ricard           NYG anytime TD Yes     0.5    6%  fair +1695  proj   nan
+     Nick Westbrook-Ikhine    IND anytime TD Yes     0.5    5%  fair +1878  proj   nan
+     Anthony Gould            IND anytime TD Yes     0.5    5%  fair +1878  proj   nan
+     Deion Burks              IND anytime TD Yes     0.5    5%  fair +1878  proj   nan
+     Anthony Richardson Sr.   IND anytime TD Yes     0.5    5%  fair +1929  proj   nan
+     DJ Giddens               IND anytime TD Yes     0.5    5%  fair +2038  proj   nan
+     Pharaoh Brown            IND anytime TD Yes     0.5    5%  fair +2074  proj   nan
+   * Anthony Richardson Sr.   IND pass yds   Under 163.5   99%  fair -9900  proj   4.2  IND QB change - NOT VERIFIED; CHANGE: DK line moved 172.5 -> 163.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+     J.J. McCarthy            NYG pass yds   Under 219.5   52%  fair  -110  proj 187.2  CHANGE: DK line moved 222.5 -> 219.5
+   * Deion Burks              IND rec yds    Under  15.5   86%  fair  -613  proj   4.7  IND QB change - NOT VERIFIED; CHANGE: DK line moved 17.5 -> 15.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Laquon Treadwell         IND rec yds    Under  20.5   72%  fair  -255  proj  14.3  IND QB change - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Anthony Gould            IND rec yds    Under  18.5   71%  fair  -247  proj  13.2  IND QB change - NOT VERIFIED; ROLE CHECK: no target in 62% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+     Darnell Mooney           NYG rec yds    Under  17.5   61%  fair  -159  proj  16.6
+     Malachi Fields           NYG rec yds    Over   27.5   61%  fair  -157  proj  39.4
+     Cam Skattebo             NYG rec yds    Under  17.5   60%  fair  -153  proj  17.0  CHANGE: DK line moved 15.5 -> 17.5
+   * Ashton Dulin             IND rec yds    Under  18.5   59%  fair  -141  proj  19.0  IND QB change - NOT VERIFIED; CHANGE: DK line moved 15.5 -> 18.5; ROLE CHECK: no target in 29% of games - NOT VERIFIED
+   * Tyler Warren             IND rec yds    Under  28.5   58%  fair  -139  proj  29.7  IND QB change - NOT VERIFIED
+     Isaiah Likely            NYG rec yds    Under  51.5   54%  fair  -117  proj  53.9
+     Malik Nabers             NYG rec yds    Under  65.5   52%  fair  -110  proj  71.0  CHANGE: DK line moved 63.5 -> 65.5
+   * Jonathan Taylor          IND rec yds    Under  14.5   52%  fair  -108  proj  18.5  IND QB change - NOT VERIFIED
+   * Deion Burks              IND receptions Under   1.5   90%  fair  -912  proj   0.5  IND QB change - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Anthony Gould            IND receptions Under   1.5   80%  fair  -407  proj   0.8  IND QB change - NOT VERIFIED; ROLE CHECK: no target in 62% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Ashton Dulin             IND receptions Under   1.5   76%  fair  -316  proj   0.9  IND QB change - NOT VERIFIED; ROLE CHECK: no target in 29% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+     Cam Skattebo             NYG receptions Under   2.5   64%  fair  -176  proj   2.1
+   * Laquon Treadwell         IND receptions Under   1.5   63%  fair  -171  proj   1.3  IND QB change - NOT VERIFIED
+     Darnell Mooney           NYG receptions Under   1.5   58%  fair  -141  proj   1.4
+     Malachi Fields           NYG receptions Under   2.5   57%  fair  -132  proj   2.4
+     Isaiah Likely            NYG receptions Under   4.5   55%  fair  -121  proj   4.5
+     Malik Nabers             NYG receptions Over    5.5   54%  fair  -116  proj   6.2
+   * Jonathan Taylor          IND receptions Over    2.5   53%  fair  -112  proj   2.9  IND QB change - NOT VERIFIED
+   * Tyler Warren             IND receptions Over    3.5   51%  fair  -103  proj   3.8  IND QB change - NOT VERIFIED
+   * Anthony Richardson Sr.   IND rush yds   Under  38.5   99%  fair -9900  proj   1.6  CHANGE: DK line moved 36.5 -> 38.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Cam Skattebo             NYG rush yds   Under  79.5   77%  fair  -332  proj  55.3  CHANGE: DK line moved 72.5 -> 79.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Jonathan Taylor          IND rush yds   Under  70.5   71%  fair  -248  proj  54.9  TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+     Devin Singletary         NYG rush yds   Over   10.5   60%  fair  -147  proj  20.0  CHANGE: DK line moved 12.5 -> 10.5
+     J.J. McCarthy            NYG rush yds   Under  16.5   55%  fair  -120  proj  18.9  CHANGE: DK line moved 18.5 -> 16.5
+
+NYJ@MIA  Sun 12:00 PM CT   [game flags: BAD WEATHER - pass/rec/receptions Overs NOT VERIFIED; MIA backup QB]
+  >> PROP PLAY  Kenyon Sadiq (NYJ) Under 2.5 receptions: model 64%, fair price -178, projection 2.1  LEAN
+  all DK lines (model side, chance, fair price; * = NOT VERIFIED):
+     Breece Hall              NYJ anytime TD Yes     0.5   28%  fair  +258  proj   nan
+     Garrett Wilson           NYJ anytime TD Yes     0.5   24%  fair  +322  proj   nan
+     Braelon Allen            NYJ anytime TD Yes     0.5   23%  fair  +328  proj   nan
+     Isaiah Williams          NYJ anytime TD Yes     0.5   21%  fair  +369  proj   nan
+     Ollie Gordon II          MIA anytime TD Yes     0.5   20%  fair  +389  proj   nan
+     Adonai Mitchell          NYJ anytime TD Yes     0.5   20%  fair  +399  proj   nan
+     Kevin Coleman Jr.        MIA anytime TD Yes     0.5   18%  fair  +464  proj   nan
+     Mason Taylor             NYJ anytime TD Yes     0.5   17%  fair  +495  proj   nan
+     Jalen Tolbert            MIA anytime TD Yes     0.5   16%  fair  +507  proj   nan
+     Malik Washington         MIA anytime TD Yes     0.5   16%  fair  +515  proj   nan
+     Tim Patrick              NYJ anytime TD Yes     0.5   16%  fair  +529  proj   nan
+     Kenyon Sadiq             NYJ anytime TD Yes     0.5   16%  fair  +539  proj   nan
+     Caleb Douglas            MIA anytime TD Yes     0.5   14%  fair  +604  proj   nan
+     Jeremy Ruckert           NYJ anytime TD Yes     0.5   12%  fair  +714  proj   nan
+     Andrew Beck              NYJ anytime TD Yes     0.5   11%  fair  +777  proj   nan
+     Jaylen Wright            MIA anytime TD Yes     0.5   10%  fair  +880  proj   nan
+     Isaiah Davis             NYJ anytime TD Yes     0.5   10%  fair  +921  proj   nan
+     Greg Dulcich             MIA anytime TD Yes     0.5    8%  fair +1204  proj   nan
+     Kene Nwangwu             NYJ anytime TD Yes     0.5    6%  fair +1622  proj   nan
+     Malik McClain            NYJ anytime TD Yes     0.5    6%  fair +1634  proj   nan
+     Geno Smith               NYJ anytime TD Yes     0.5    6%  fair +1667  proj   nan
+     Chris Bell               MIA anytime TD Yes     0.5    4%  fair +2195  proj   nan
+     DJ Herman                MIA anytime TD Yes     0.5    4%  fair +2214  proj   nan
+     Kaytron Allen            MIA anytime TD Yes     0.5    4%  fair +2214  proj   nan
+     Seydou Traore            MIA anytime TD Yes     0.5    4%  fair +2271  proj   nan
+     Will Kacmarek            MIA anytime TD Yes     0.5    4%  fair +2271  proj   nan
+   * Geno Smith               NYJ pass yds   Over  207.5   59%  fair  -141  proj 198.8  CHANGE: DK line moved 214.5 -> 207.5; bad weather - Over NOT VERIFIED
+   * Ollie Gordon II          MIA rec yds    Under   9.5   72%  fair  -257  proj   5.8  MIA backup QB - NOT VERIFIED; CHANGE: DK line moved 11.5 -> 9.5; ROLE CHECK: no target in 30% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Chris Bell               MIA rec yds    Under  14.5   66%  fair  -194  proj  12.5  MIA backup QB - NOT VERIFIED
+     Kenyon Sadiq             NYJ rec yds    Under  20.5   58%  fair  -139  proj  21.3  CHANGE: DK line moved 18.5 -> 20.5
+     Garrett Wilson           NYJ rec yds    Under  59.5   58%  fair  -137  proj  58.2
+   * Malik Washington         MIA rec yds    Under  27.5   57%  fair  -133  proj  29.5  MIA backup QB - NOT VERIFIED; CHANGE: DK line moved 35.5 -> 27.5
+   * Greg Dulcich             MIA rec yds    Under  22.5   57%  fair  -132  proj  24.3  MIA backup QB - NOT VERIFIED; CHANGE: DK line moved 26.5 -> 22.5
+     Adonai Mitchell          NYJ rec yds    Under  39.5   57%  fair  -131  proj  39.3  CHANGE: DK line moved 37.5 -> 39.5
+   * Isaiah Williams          NYJ rec yds    Over    9.5   55%  fair  -122  proj  15.8  CHANGE: DK line moved 13.5 -> 9.5; ROLE CHECK: no target in 30% of games - NOT VERIFIED; bad weather - Over NOT VERIFIED
+   * Caleb Douglas            MIA rec yds    Under  42.5   53%  fair  -114  proj  45.2  MIA backup QB - NOT VERIFIED; CHANGE: DK line moved 49.5 -> 42.5
+     Braelon Allen            NYJ rec yds    Under   1.5   52%  fair  -108  proj  10.6
+   * Breece Hall              NYJ rec yds    Over   19.5   51%  fair  -103  proj  27.4  bad weather - Over NOT VERIFIED
+     Mason Taylor             NYJ rec yds    Under  16.5   50%  fair  -100  proj  22.4  CHANGE: DK line moved 18.5 -> 16.5
+   * Ollie Gordon II          MIA receptions Under   2.5   84%  fair  -515  proj   1.1  MIA backup QB - NOT VERIFIED; ROLE CHECK: no target in 30% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Garrett Wilson           NYJ receptions Under   5.5   68%  fair  -214  proj   4.6  TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Braelon Allen            NYJ receptions Over    0.5   66%  fair  -193  proj   1.7  bad weather - Over NOT VERIFIED
+   * Caleb Douglas            MIA receptions Under   3.5   64%  fair  -180  proj   2.9  MIA backup QB - NOT VERIFIED
+     Kenyon Sadiq             NYJ receptions Under   2.5   64%  fair  -178  proj   2.1
+   * Chris Bell               MIA receptions Under   1.5   64%  fair  -178  proj   1.3  MIA backup QB - NOT VERIFIED
+   * Malik Washington         MIA receptions Under   3.5   64%  fair  -175  proj   2.9  MIA backup QB - NOT VERIFIED
+   * Greg Dulcich             MIA receptions Under   2.5   62%  fair  -165  proj   2.2  MIA backup QB - NOT VERIFIED
+     Adonai Mitchell          NYJ receptions Under   2.5   55%  fair  -123  proj   2.5
+   * Isaiah Williams          NYJ receptions Under   1.5   54%  fair  -119  proj   1.6  ROLE CHECK: no target in 30% of games - NOT VERIFIED
+   * Breece Hall              NYJ receptions Over    2.5   52%  fair  -108  proj   2.8  bad weather - Over NOT VERIFIED
+   * Mason Taylor             NYJ receptions Over    2.5   51%  fair  -103  proj   2.7  bad weather - Over NOT VERIFIED
+   * Ollie Gordon II          MIA rush yds   Under  71.5   68%  fair  -211  proj  59.3  CHANGE: DK line moved 73.5 -> 71.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+     Geno Smith               NYJ rush yds   Under   3.5   64%  fair  -177  proj   3.5
+     Braelon Allen            NYJ rush yds   Over   46.5   62%  fair  -162  proj  65.2  CHANGE: DK line moved 40.5 -> 46.5
+     Breece Hall              NYJ rush yds   Under  65.5   61%  fair  -158  proj  60.5  CHANGE: DK line moved 56.5 -> 65.5
+   * Jaylen Wright            MIA rush yds   Under  11.5   57%  fair  -135  proj  12.1  ROLE CHECK: projection 12.1 vs 6.1/game this season - NOT VERIFIED
+
+ATL@MIN  Sun 12:00 PM CT
+  >> PROP PLAY  Drake London (ATL) Under 5.5 receptions: model 65%, fair price -189, projection 4.8  LEAN
+  >> PROP PLAY  T.J. Hockenson (MIN) Under 46.5 rec yds: model 65%, fair price -184, projection 39.9  LEAN  [CHANGE: DK line moved 43.5 -> 46.5]
+  all DK lines (model side, chance, fair price; * = NOT VERIFIED):
+     Aaron Jones Sr.          MIN anytime TD Yes     0.5   32%  fair  +210  proj   nan
+     Bijan Robinson           ATL anytime TD Yes     0.5   27%  fair  +268  proj   nan
+     Kirk Cousins             MIN anytime TD Yes     0.5   26%  fair  +284  proj   nan
+     T.J. Hockenson           MIN anytime TD Yes     0.5   25%  fair  +292  proj   nan
+     Justin Jefferson         MIN anytime TD Yes     0.5   25%  fair  +299  proj   nan
+     Jauan Jennings           MIN anytime TD Yes     0.5   24%  fair  +325  proj   nan
+     Jordan Mason             MIN anytime TD Yes     0.5   22%  fair  +362  proj   nan
+     Gavin Bartholomew        MIN anytime TD Yes     0.5   21%  fair  +371  proj   nan
+     Myles Price              MIN anytime TD Yes     0.5   21%  fair  +373  proj   nan
+     Kyle Pitts Sr.           ATL anytime TD Yes     0.5   21%  fair  +376  proj   nan
+     Drake London             ATL anytime TD Yes     0.5   17%  fair  +492  proj   nan
+     Charlie Woerner          ATL anytime TD Yes     0.5   16%  fair  +539  proj   nan
+     Nick Muse                ATL anytime TD Yes     0.5   15%  fair  +582  proj   nan
+     Austin Hooper            ATL anytime TD Yes     0.5   13%  fair  +698  proj   nan
+     Olamide Zaccheaus        ATL anytime TD Yes     0.5    8%  fair +1077  proj   nan
+     Jeshaun Jones            MIN anytime TD Yes     0.5    6%  fair +1474  proj   nan
+     Tai Felton               MIN anytime TD Yes     0.5    6%  fair +1474  proj   nan
+     DeeJay Dallas            MIN anytime TD Yes     0.5    6%  fair +1491  proj   nan
+     Max Bredeson             MIN anytime TD Yes     0.5    6%  fair +1491  proj   nan
+     Michael Penix Jr.        ATL anytime TD Yes     0.5    6%  fair +1585  proj   nan
+     Ben Yurosek              MIN anytime TD Yes     0.5    6%  fair +1675  proj   nan
+     Khalil Herbert           ATL anytime TD Yes     0.5    5%  fair +2074  proj   nan
+     Chris Blair              ATL anytime TD Yes     0.5    4%  fair +2155  proj   nan
+     Beaux Collins            ATL anytime TD Yes     0.5    4%  fair +2155  proj   nan
+   * Michael Penix Jr.        ATL pass yds   Over  187.5   71%  fair  -246  proj 208.4  CHANGE: DK line moved 198.5 -> 187.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+     Kirk Cousins             MIN pass yds   Under 251.5   50%  fair  -100  proj 250.4  CHANGE: DK line moved 248.5 -> 251.5
+   * Beaux Collins            ATL rec yds    Under   9.5   90%  fair  -876  proj   2.3  TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Olamide Zaccheaus        ATL rec yds    Under  14.5   76%  fair  -325  proj   7.1  ROLE CHECK: projection 7.1 vs 4.8/game this season - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Justin Jefferson         MIN rec yds    Under  87.5   76%  fair  -318  proj  61.0  CHANGE: DK line moved 85.5 -> 87.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Tai Felton               MIN rec yds    Under  21.5   74%  fair  -281  proj  14.2  ROLE CHECK: no target in 33% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Jauan Jennings           MIN rec yds    Under  25.5   65%  fair  -189  proj  21.7  CHANGE: DK line moved 30.5 -> 25.5; ROLE CHECK: projection 21.7 vs 10.6/game this season - NOT VERIFIED
+     T.J. Hockenson           MIN rec yds    Under  46.5   65%  fair  -184  proj  39.9  CHANGE: DK line moved 43.5 -> 46.5
+     Bijan Robinson           ATL rec yds    Under  23.5   59%  fair  -145  proj  23.8  CHANGE: DK line moved 20.5 -> 23.5
+     Aaron Jones Sr.          MIN rec yds    Under   7.5   58%  fair  -139  proj  11.7
+     Drake London             ATL rec yds    Under  69.5   55%  fair  -122  proj  71.4  CHANGE: DK line moved 67.5 -> 69.5
+     Kyle Pitts Sr.           ATL rec yds    Under  28.5   50%  fair  -100  proj  32.3  CHANGE: DK line moved 25.5 -> 28.5
+   * Beaux Collins            ATL receptions Under   0.5   92%  fair -1206  proj   0.2  TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Justin Jefferson         MIN receptions Under   7.5   78%  fair  -349  proj   5.4  TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Tai Felton               MIN receptions Under   2.5   71%  fair  -249  proj   1.6  ROLE CHECK: no target in 33% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Olamide Zaccheaus        ATL receptions Under   1.5   69%  fair  -225  proj   1.0  TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+     Drake London             ATL receptions Under   5.5   65%  fair  -189  proj   4.8
+   * Jauan Jennings           MIN receptions Under   2.5   62%  fair  -163  proj   2.2  ROLE CHECK: projection 2.2 vs 1.3/game this season - NOT VERIFIED
+     T.J. Hockenson           MIN receptions Under   4.5   59%  fair  -141  proj   4.3
+     Kyle Pitts Sr.           ATL receptions Under   3.5   57%  fair  -131  proj   3.4
+     Bijan Robinson           ATL receptions Under   3.5   56%  fair  -126  proj   3.4
+     Aaron Jones Sr.          MIN receptions Under   1.5   53%  fair  -111  proj   1.7
+   * Jordan Mason             MIN rush yds   Under  55.5   70%  fair  -236  proj  44.0  TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Khalil Herbert           ATL rush yds   Under   7.5   62%  fair  -166  proj   8.1  CHANGE: DK line moved 9.5 -> 7.5; ROLE CHECK: no carry in 25% of games - NOT VERIFIED
+     Aaron Jones Sr.          MIN rush yds   Over   36.5   56%  fair  -127  proj  45.8
+     Bijan Robinson           ATL rush yds   Under  78.5   55%  fair  -124  proj  80.2  CHANGE: DK line moved 75.5 -> 78.5
+     Michael Penix Jr.        ATL rush yds   Over    7.5   55%  fair  -124  proj  12.1
+   * Kirk Cousins             MIN rush yds   Over    0.5   50%  fair  -101  proj   2.0  ROLE CHECK: no carry in 27% of games - NOT VERIFIED
+
+TEN@JAX  Sun 12:00 PM CT
+  >> PROP PLAY  Daniel Bellinger (TEN) Under 1.5 receptions: model 65%, fair price -184, projection 1.2  LEAN
+  >> PROP PLAY  Trevor Lawrence (JAX) Over 250.5 pass yds: model 61%, fair price -153, projection 283.1  LEAN  [CHANGE: DK line moved 263.5 -> 250.5]
+  all DK lines (model side, chance, fair price; * = NOT VERIFIED):
+   * Chris Rodriguez Jr.      JAX anytime TD Yes     0.5   39%  fair  +157  proj   nan  teammate out (parker washington, bhayshul tuten) - may inherit targets/carries, NOT VERIFIED
+   * Brian Thomas Jr.         JAX anytime TD Yes     0.5   39%  fair  +159  proj   nan  teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED
+   * Josh Cameron             JAX anytime TD Yes     0.5   35%  fair  +182  proj   nan  teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED
+   * Brenton Strange          JAX anytime TD Yes     0.5   35%  fair  +184  proj   nan  teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED
+   * Nate Boerkircher         JAX anytime TD Yes     0.5   34%  fair  +193  proj   nan  teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED
+   * Jakobi Meyers            JAX anytime TD Yes     0.5   27%  fair  +267  proj   nan  teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED
+     Trevor Lawrence          JAX anytime TD Yes     0.5   27%  fair  +274  proj   nan
+     Tony Pollard             TEN anytime TD Yes     0.5   24%  fair  +312  proj   nan
+     Carnell Tate             TEN anytime TD Yes     0.5   22%  fair  +349  proj   nan
+     Cam Ward                 TEN anytime TD Yes     0.5   21%  fair  +371  proj   nan
+   * Quintin Morris           JAX anytime TD Yes     0.5   17%  fair  +473  proj   nan  teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED
+     Daniel Bellinger         TEN anytime TD Yes     0.5   17%  fair  +490  proj   nan
+     Calvin Ridley            TEN anytime TD Yes     0.5   16%  fair  +507  proj   nan
+     Chimere Dike             TEN anytime TD Yes     0.5   16%  fair  +517  proj   nan
+     Elic Ayomanor            TEN anytime TD Yes     0.5   12%  fair  +734  proj   nan
+   * Ameer Abdullah           JAX anytime TD Yes     0.5   10%  fair  +900  proj   nan  teammate out (parker washington, bhayshul tuten) - may inherit targets/carries, NOT VERIFIED
+   * Tanner Koziol            JAX anytime TD Yes     0.5   10%  fair  +947  proj   nan  teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED
+   * Austin Trammell          JAX anytime TD Yes     0.5    9%  fair  +989  proj   nan  teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED
+   * Travis Hunter            JAX anytime TD Yes     0.5    9%  fair  +989  proj   nan  teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED
+   * LeQuint Allen Jr.        JAX anytime TD Yes     0.5    8%  fair +1080  proj   nan  teammate out (parker washington, bhayshul tuten) - may inherit targets/carries, NOT VERIFIED
+     Gunnar Helm              TEN anytime TD Yes     0.5    8%  fair +1101  proj   nan
+     David Martin-Robinson    TEN anytime TD Yes     0.5    6%  fair +1697  proj   nan
+     Kylen Granson            TEN anytime TD Yes     0.5    4%  fair +2162  proj   nan
+     Julius Chestnut          TEN anytime TD Yes     0.5    4%  fair +2197  proj   nan
+     Xavier Restrepo          TEN anytime TD Yes     0.5    4%  fair +2234  proj   nan
+     Trevor Lawrence          JAX pass yds   Over  250.5   61%  fair  -153  proj 283.1  CHANGE: DK line moved 263.5 -> 250.5
+     Cam Ward                 TEN pass yds   Over  210.5   58%  fair  -141  proj 201.0  CHANGE: DK line moved 205.5 -> 210.5
+   * Travis Hunter            JAX rec yds    Under  11.5  100%  fair -9900  proj   0.0  teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 7.5 -> 11.5; ROLE CHECK: no target in 100% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * LeQuint Allen Jr.        JAX rec yds    Under   4.5   96%  fair -2202  proj   0.7  teammate out (parker washington, bhayshul tuten) - may inherit targets/carries, NOT VERIFIED; ROLE CHECK: no target in 40% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Xavier Restrepo          TEN rec yds    Over    1.5   76%  fair  -308  proj  13.3  CHANGE: DK line moved 9.5 -> 1.5; ROLE CHECK: no target in 33% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Josh Cameron             JAX rec yds    Under  45.5   75%  fair  -296  proj  32.6  teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 24.5 -> 45.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Brian Thomas Jr.         JAX rec yds    Under  29.5   67%  fair  -207  proj  23.7  teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 19.5 -> 29.5; ROLE CHECK: projection 23.7 vs 16.4/game this season - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Chris Rodriguez Jr.      JAX rec yds    Under   7.5   65%  fair  -183  proj   7.0  teammate out (parker washington, bhayshul tuten) - may inherit targets/carries, NOT VERIFIED; ROLE CHECK: projection 7.0 vs 4.9/game this season - NOT VERIFIED; ROLE CHECK: no target in 50% of games - NOT VERIFIED
+     Tony Pollard             TEN rec yds    Under  16.5   63%  fair  -169  proj  15.2  CHANGE: DK line moved 14.5 -> 16.5
+   * Chimere Dike             TEN rec yds    Under  28.5   62%  fair  -160  proj  27.0  CHANGE: DK line moved 26.5 -> 28.5; ROLE CHECK: no target in 30% of games - NOT VERIFIED
+   * Nate Boerkircher         JAX rec yds    Over    9.5   60%  fair  -149  proj  19.1  teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED
+     Gunnar Helm              TEN rec yds    Under  19.5   59%  fair  -147  proj  19.5  CHANGE: DK line moved 23.5 -> 19.5
+     Calvin Ridley            TEN rec yds    Over   11.5   59%  fair  -146  proj  22.6  CHANGE: DK line moved 13.5 -> 11.5
+     Daniel Bellinger         TEN rec yds    Under   6.5   59%  fair  -145  proj   9.3
+   * Jakobi Meyers            JAX rec yds    Under  63.5   58%  fair  -140  proj  61.5  teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 48.5 -> 63.5
+   * Brenton Strange          JAX rec yds    Under  38.5   56%  fair  -129  proj  38.5  teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 29.5 -> 38.5
+     Carnell Tate             TEN rec yds    Under  54.5   56%  fair  -126  proj  55.4  CHANGE: DK line moved 51.5 -> 54.5
+     Elic Ayomanor            TEN rec yds    Under  28.5   50%  fair  -102  proj  32.0  CHANGE: DK line moved 25.5 -> 28.5
+   * Travis Hunter            JAX receptions Under   1.5  100%  fair -9900  proj   0.0  teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; ROLE CHECK: no target in 100% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Chris Rodriguez Jr.      JAX receptions Under   1.5   85%  fair  -547  proj   0.7  teammate out (parker washington, bhayshul tuten) - may inherit targets/carries, NOT VERIFIED; ROLE CHECK: no target in 50% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Josh Cameron             JAX receptions Under   3.5   83%  fair  -503  proj   2.0  teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Tony Pollard             TEN receptions Under   3.5   76%  fair  -324  proj   2.3  TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Nate Boerkircher         JAX receptions Under   1.5   68%  fair  -213  proj   1.1  teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Brian Thomas Jr.         JAX receptions Under   2.5   68%  fair  -212  proj   1.8  teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Xavier Restrepo          TEN receptions Over    0.5   66%  fair  -193  proj   1.3  ROLE CHECK: no target in 33% of games - NOT VERIFIED
+     Daniel Bellinger         TEN receptions Under   1.5   65%  fair  -184  proj   1.2
+     Carnell Tate             TEN receptions Under   4.5   62%  fair  -161  proj   4.1
+     Gunnar Helm              TEN receptions Under   2.5   60%  fair  -149  proj   2.3
+   * Jakobi Meyers            JAX receptions Under   4.5   60%  fair  -148  proj   4.2  teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED
+     Elic Ayomanor            TEN receptions Under   2.5   57%  fair  -132  proj   2.4
+     Calvin Ridley            TEN receptions Under   1.5   55%  fair  -125  proj   1.6
+   * Chimere Dike             TEN receptions Under   2.5   54%  fair  -116  proj   2.6  ROLE CHECK: no target in 30% of games - NOT VERIFIED
+   * Brenton Strange          JAX receptions Under   3.5   51%  fair  -106  proj   3.7  teammate out (parker washington) - may inherit targets/carries, NOT VERIFIED
+   * Chris Rodriguez Jr.      JAX rush yds   Under  76.5   91%  fair -1057  proj  37.4  teammate out (bhayshul tuten) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 82.5 -> 76.5; ROLE CHECK: projection 37.4 vs 26.1/game this season - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Ameer Abdullah           JAX rush yds   Under  17.5   73%  fair  -272  proj  10.6  teammate out (bhayshul tuten) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 19.5 -> 17.5; ROLE CHECK: no carry in 44% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Trevor Lawrence          JAX rush yds   Over    9.5   59%  fair  -145  proj  17.9  ROLE CHECK: projection 17.9 vs 11.3/game this season - NOT VERIFIED
+     Tony Pollard             TEN rush yds   Over   52.5   58%  fair  -139  proj  68.0  CHANGE: DK line moved 54.5 -> 52.5
+     Cam Ward                 TEN rush yds   Over    9.5   55%  fair  -122  proj  15.1
+
+BAL@HOU  Sun 12:00 PM CT
+  >> PROP PLAY  Derrick Henry (BAL) Under 9.5 rec yds: model 66%, fair price -190, projection 8.3  LEAN  [CHANGE: DK line moved 7.5 -> 9.5]
+  >> PROP PLAY  Marvin Harrison Jr. (HOU) Under 2.5 receptions: model 65%, fair price -186, projection 2.0  LEAN
+  all DK lines (model side, chance, fair price; * = NOT VERIFIED):
+     Nico Collins             HOU anytime TD Yes     0.5   37%  fair  +168  proj   nan
+     Derrick Henry            BAL anytime TD Yes     0.5   32%  fair  +209  proj   nan
+     Xavier Hutchinson        HOU anytime TD Yes     0.5   31%  fair  +219  proj   nan
+     Marvin Harrison Jr.      HOU anytime TD Yes     0.5   30%  fair  +234  proj   nan
+     Marlin Klein             HOU anytime TD Yes     0.5   29%  fair  +246  proj   nan
+     Tank Dell                HOU anytime TD Yes     0.5   27%  fair  +274  proj   nan
+     David Montgomery         HOU anytime TD Yes     0.5   26%  fair  +284  proj   nan
+     Dalton Schultz           HOU anytime TD Yes     0.5   26%  fair  +288  proj   nan
+     Woody Marks              HOU anytime TD Yes     0.5   25%  fair  +299  proj   nan
+     Justice Hill             BAL anytime TD Yes     0.5   24%  fair  +309  proj   nan
+     Foster Moreau            HOU anytime TD Yes     0.5   23%  fair  +336  proj   nan
+     Zay Flowers              BAL anytime TD Yes     0.5   22%  fair  +346  proj   nan
+     C.J. Stroud              HOU anytime TD Yes     0.5   22%  fair  +364  proj   nan
+     Rashod Bateman           BAL anytime TD Yes     0.5   21%  fair  +379  proj   nan
+     Devontez Walker          BAL anytime TD Yes     0.5   15%  fair  +564  proj   nan
+     Jacoby Brissett          BAL anytime TD Yes     0.5   14%  fair  +624  proj   nan
+     Josh Cuevas              BAL anytime TD Yes     0.5   14%  fair  +640  proj   nan
+     Mark Andrews             BAL anytime TD Yes     0.5   13%  fair  +684  proj   nan
+     Emari Demercado          HOU anytime TD Yes     0.5   11%  fair  +818  proj   nan
+     Rasheen Ali              BAL anytime TD Yes     0.5    9%  fair  +974  proj   nan
+     Cade Stover              HOU anytime TD Yes     0.5    7%  fair +1303  proj   nan
+     Nikko Remigio            HOU anytime TD Yes     0.5    7%  fair +1388  proj   nan
+     Ja'Kobi Lane             BAL anytime TD Yes     0.5    5%  fair +1856  proj   nan
+     Nick Vannett             BAL anytime TD Yes     0.5    5%  fair +1964  proj   nan
+     Jacoby Brissett          BAL pass yds   Over  235.5   59%  fair  -143  proj 251.9  CHANGE: DK line moved 238.5 -> 235.5
+     C.J. Stroud              HOU pass yds   Under 259.5   51%  fair  -106  proj 256.4
+     Derrick Henry            BAL rec yds    Under   9.5   66%  fair  -190  proj   8.3  CHANGE: DK line moved 7.5 -> 9.5
+   * Ja'Kobi Lane             BAL rec yds    Under  22.5   64%  fair  -175  proj  20.2  CHANGE: DK line moved 24.5 -> 22.5; ROLE CHECK: no target in 29% of games - NOT VERIFIED
+     Justice Hill             BAL rec yds    Under  18.5   61%  fair  -159  proj  17.6
+     Zay Flowers              BAL rec yds    Under  74.5   61%  fair  -153  proj  69.4  CHANGE: DK line moved 76.5 -> 74.5
+     Dalton Schultz           HOU rec yds    Over   24.5   59%  fair  -145  proj  33.7
+     Marvin Harrison Jr.      HOU rec yds    Under  25.5   59%  fair  -144  proj  25.9  CHANGE: DK line moved 19.5 -> 25.5
+     Woody Marks              HOU rec yds    Under   7.5   59%  fair  -142  proj  11.2
+   * David Montgomery         HOU rec yds    Under   7.5   58%  fair  -140  proj  11.5  ROLE CHECK: no target in 33% of games - NOT VERIFIED
+     Tank Dell                HOU rec yds    Over   34.5   57%  fair  -135  proj  45.7
+   * Josh Cuevas              BAL rec yds    Over    9.5   57%  fair  -134  proj  17.1  ROLE CHECK: no target in 36% of games - NOT VERIFIED
+     Rashod Bateman           BAL rec yds    Under  32.5   56%  fair  -126  proj  32.9
+     Xavier Hutchinson        HOU rec yds    Under  31.5   55%  fair  -122  proj  32.3  CHANGE: DK line moved 28.5 -> 31.5
+     Mark Andrews             BAL rec yds    Under  23.5   55%  fair  -120  proj  27.4
+     Nico Collins             HOU rec yds    Under  62.5   53%  fair  -112  proj  67.1  CHANGE: DK line moved 57.5 -> 62.5
+   * Ja'Kobi Lane             BAL receptions Under   2.5   76%  fair  -312  proj   1.4  ROLE CHECK: no target in 29% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Zay Flowers              BAL receptions Under   6.5   71%  fair  -241  proj   5.3  TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Rashod Bateman           BAL receptions Under   2.5   67%  fair  -207  proj   1.9  TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+     Marvin Harrison Jr.      HOU receptions Under   2.5   65%  fair  -186  proj   2.0
+     Derrick Henry            BAL receptions Under   2.5   64%  fair  -177  proj   2.1
+     Justice Hill             BAL receptions Under   3.5   62%  fair  -165  proj   3.0
+   * Josh Cuevas              BAL receptions Under   1.5   59%  fair  -147  proj   1.4  ROLE CHECK: no target in 36% of games - NOT VERIFIED
+   * David Montgomery         HOU receptions Under   1.5   58%  fair  -140  proj   1.4  ROLE CHECK: no target in 33% of games - NOT VERIFIED
+     Mark Andrews             BAL receptions Under   3.5   58%  fair  -139  proj   3.3
+     Dalton Schultz           HOU receptions Over    2.5   57%  fair  -133  proj   3.2
+     Woody Marks              HOU receptions Under   1.5   57%  fair  -131  proj   1.5
+     Tank Dell                HOU receptions Over    2.5   52%  fair  -109  proj   2.8
+     Nico Collins             HOU receptions Under   4.5   52%  fair  -108  proj   4.7
+     Xavier Hutchinson        HOU receptions Over    2.5   52%  fair  -107  proj   2.8
+   * Woody Marks              HOU rush yds   Over   27.5   70%  fair  -233  proj  46.9  CHANGE: DK line moved 30.5 -> 27.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+     David Montgomery         HOU rush yds   Under  44.5   64%  fair  -181  proj  39.0
+     Justice Hill             BAL rush yds   Over   13.5   61%  fair  -157  proj  27.2
+     Jacoby Brissett          BAL rush yds   Under   3.5   54%  fair  -115  proj   8.1
+     C.J. Stroud              HOU rush yds   Under  11.5   52%  fair  -110  proj  14.3
+     Derrick Henry            BAL rush yds   Over   53.5   52%  fair  -110  proj  62.2  CHANGE: DK line moved 55.5 -> 53.5
+
+BIAS CHECK (rule 7b): model side is Over on 23% of 194 DK prop lines  << past 65% one way
+PROP PLAYS: 10 - 1 Overs / 9 Unders

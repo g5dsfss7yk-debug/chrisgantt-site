@@ -12,6 +12,7 @@ no old models picking anything." v2-v11, run.py and the old cards exit with a RE
 | `core/cfb.py`, `core/nfl.py` | Game models (8 opponent-adjusted stats incl. defense, QB, Elo/talent/returning/rest/travel (college), injuries/starters/weather (NFL), the line) |
 | `core/card_cfb.py EVENT_ID ...` | College card: every check it can do; logs `core/picks/log.csv` |
 | `core/card_nfl.py` | NFL card (same idea; ESPN injuries, QB, inactives, weather, teaser legs) |
+| `core/props_card.py` | NFL props card (Nov 29): DK main lines from ESPN (sports.core.api.espn.com), tested props model, rule-6 checks, fair price (no DK prices on ESPN), logs core/picks/props_log.csv |
 | `core/props_nfl.py` | NFL props test (every prop is a LEAN; DK beat it on 119 logged prices) |
 | `core/picks/log.csv`, `core/picks/bets.csv` | Card picks / Chris's PLACED bets (real stake, DK slip) |
 

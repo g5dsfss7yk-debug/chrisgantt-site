@@ -24,7 +24,8 @@ Betting work: football-model/core/HANDOFF.md (the old v3 README is retired). Sta
    TOTALS ARE BALANCED (Chris, Nov 28: "balanced and accurate ... without favoring one over the other"): college
    totals are slate-centered (run the college card on the WHOLE day's slate); NFL totals are centered on the model's
    recent drift - about 50/50 Overs/Unders and slightly more accurate in testing (core/RESULTS.md).
-   Props: core/props_nfl.py - every prop is a LEAN (DK's prices beat the
+   Props card: `python core/props_card.py --week N --card core/cards/nfl_<date>_gameday.txt` (DK lines via ESPN, all rule-6
+   checks; ESPN has no DK prop PRICES - give the fair price, Chris compares to his slip). Props test: core/props_nfl.py - every prop is a LEAN (DK's prices beat the
    model on 119 logged prices); log every DK price Chris sends (Overs and Unders). Chris's placed bets go in
    core/picks/bets.csv with the real stake and DK slip; card picks in core/picks/log.csv.
 6. **Pre-bet checks - built into the tools, never skipped, carried into ANY rebuild (Chris has asked for these repeatedly).**
