@@ -178,8 +178,8 @@ def main(week, card=None, games=None):
             elif stt == 'Questionable':
                 flags.append('Questionable - NOT VERIFIED'); nv = True
             qbo = [v for v in gf['qb'].get(team, []) if v in ('QB Out', 'QB Doubtful', 'QB Injured')]
-            if qbo:   # rule 6(b), Chris Nov 29: listed starting QB Out -> EVERY prop on that team NOT VERIFIED (rushing too)
-                flags.append(f"{team} listed starting QB is {qbo[0][3:]} - starter unknown, ALL {team} props NOT VERIFIED"); nv = True
+            if qbo:   # rule 6(b), handled after the side is known (Chris, Nov 29, option 3)
+                pass
             elif st in ('passing_yards', 'receiving_yards', 'receptions') and gf['qb'].get(team):
                 flags.append(f"{team} {', '.join(gf['qb'][team])} - NOT VERIFIED"); nv = True
             inh = (ko if st in ('receiving_yards', 'receptions', 'anytime_td') and pos in ('WR', 'TE', 'RB', 'FB') else []) + \
@@ -200,6 +200,14 @@ def main(week, card=None, games=None):
                 side, ch = 'Yes', p
             else:
                 side, ch = ('Over', p) if p >= 0.5 else ('Under', 1 - p)
+            if qbo:   # Chris, Nov 29 (option 3): starting QB Out -> only RB rushing OVERS allowed; everything else on the team NOT VERIFIED
+                if st == 'rushing_yards' and pos in ('RB', 'FB') and side == 'Over':
+                    flags.append(f"{team} starting QB {qbo[0][3:]}: RB rushing Over allowed (Chris's rule; history 2014-26 with a backup QB: "
+                                 "RB rush yds -1% to -5% vs own avg, Over hit 37% vs 38% - not a tested edge)")
+                elif st == 'rushing_yards' and pos in ('RB', 'FB'):
+                    flags.append(f"{team} starting QB {qbo[0][3:]}: RB rushing Under contradicts Chris's read - NOT VERIFIED"); nv = True
+                else:
+                    flags.append(f"{team} starting QB {qbo[0][3:]} - starter unknown, NOT VERIFIED"); nv = True
             if gf['bad'] and side == 'Over' and st in ('passing_yards', 'receiving_yards', 'receptions'):
                 flags.append('bad weather - Over NOT VERIFIED'); nv = True
             if st != 'anytime_td' and ch - BE110 >= 0.15:

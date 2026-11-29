@@ -343,23 +343,23 @@ BAL@HOU,BAL,Josh Cuevas,anytime_td,0.5,Yes,0.1350450266802907,640,,False,,False,
 NE@LAC,NE,Tommy DeVito,passing_yards,174.5,Under,0.96,-2400,48.24719746173083,True,NE QB change - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
 NE@LAC,NE,Tommy DeVito,rushing_yards,19.5,Under,0.8418325606763022,-532,6.651634611920701,True,CHANGE: DK line moved 21.5 -> 19.5; ROLE CHECK: no carry in 33% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
 NE@LAC,LAC,Kimani Vidal,rushing_yards,22.5,Under,0.5778565584946823,-137,23.267791382624647,False,CHANGE: DK line moved 20.5 -> 22.5,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,NE,Corey Kiner,rushing_yards,28.5,Under,0.6013089719116443,-151,27.310726667024554,False,,False,2026-11-29T22:17:35+00:00,,True
+NE@LAC,NE,Corey Kiner,rushing_yards,28.5,Under,0.6013089719116443,-151,27.310726667024557,False,,False,2026-11-29T22:17:35+00:00,,True
 NE@LAC,NE,Rhamondre Stevenson,rushing_yards,51.5,Under,0.7592037087537497,-315,36.604099684082,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
 NE@LAC,LAC,Omarion Hampton,rushing_yards,63.5,Under,0.644668666484865,-181,55.71451674669883,False,,False,2026-11-29T22:17:35+00:00,,True
-NE@LAC,NE,Mack Hollins,receiving_yards,32.5,Over,0.6068522974676291,-154,46.095597982855764,True,NE QB change - NOT VERIFIED; CHANGE: DK line moved 24.5 -> 32.5,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,NE,Mack Hollins,receiving_yards,32.5,Over,0.6068522974676291,-154,46.09559798285576,True,NE QB change - NOT VERIFIED; CHANGE: DK line moved 24.5 -> 32.5,False,2026-11-29T22:17:35+00:00,,False
 NE@LAC,NE,Hunter Henry,receiving_yards,26.5,Over,0.6187693365417669,-162,38.52111048910318,True,NE QB change - NOT VERIFIED; CHANGE: DK line moved 22.5 -> 26.5,False,2026-11-29T22:17:35+00:00,,False
 NE@LAC,LAC,Charlie Kolar,receiving_yards,12.5,Under,0.5410268164107266,-118,14.79899941222552,False,,False,2026-11-29T22:17:35+00:00,,False
 NE@LAC,NE,DeMario Douglas,receiving_yards,26.5,Over,0.6611664947862954,-195,42.87773812441281,True,NE QB change - NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
 NE@LAC,LAC,Quentin Johnston,receiving_yards,17.5,Over,0.7163973874183569,-253,33.100466138188295,True,TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,LAC,Kimani Vidal,receiving_yards,9.5,Under,0.6225074490029796,-165,10.482242899580969,False,CHANGE: DK line moved 7.5 -> 9.5,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,LAC,Kimani Vidal,receiving_yards,9.5,Under,0.6225074490029796,-165,10.482242899580967,False,CHANGE: DK line moved 7.5 -> 9.5,False,2026-11-29T22:17:35+00:00,,False
 NE@LAC,NE,Rhamondre Stevenson,receiving_yards,15.5,Over,0.5312858125143249,-113,23.86219937607488,True,NE QB change - NOT VERIFIED; CHANGE: DK line moved 13.5 -> 15.5,False,2026-11-29T22:17:35+00:00,,False
 NE@LAC,LAC,Ladd McConkey,receiving_yards,35.5,Over,0.5307665864558267,-113,42.88050052339488,False,,False,2026-11-29T22:17:35+00:00,,False
 NE@LAC,NE,Kyle Williams,receiving_yards,11.5,Over,0.5079074031629613,-103,16.163946186125653,True,NE QB change - NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,LAC,Omarion Hampton,receiving_yards,6.5,Under,0.6150584460233784,-160,7.6132087691360315,False,,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,LAC,Omarion Hampton,receiving_yards,6.5,Under,0.6150584460233784,-160,7.613208769136031,False,,False,2026-11-29T22:17:35+00:00,,False
 NE@LAC,LAC,Tre' Harris,receiving_yards,25.5,Over,0.6170505328291509,-161,36.949572155386605,False,CHANGE: DK line moved 18.5 -> 25.5,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,NE,Efton Chism III,receiving_yards,13.5,Over,0.5346092138436855,-115,21.055334699958134,True,NE QB change - NOT VERIFIED; CHANGE: DK line moved 10.5 -> 13.5,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,NE,Eli Raridon,receiving_yards,16.5,Over,0.5319734127893652,-114,25.451680560577397,True,NE QB change - NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,NE,Mack Hollins,receptions,2.5,Over,0.7053062417775179,-239,3.7945533182592706,True,NE QB change - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,NE,Efton Chism III,receiving_yards,13.5,Over,0.5346092138436855,-115,21.05533469995813,True,NE QB change - NOT VERIFIED; CHANGE: DK line moved 10.5 -> 13.5,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,NE,Eli Raridon,receiving_yards,16.5,Over,0.5319734127893652,-114,25.4516805605774,True,NE QB change - NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,NE,Mack Hollins,receptions,2.5,Over,0.7053062417775179,-239,3.794553318259271,True,NE QB change - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
 NE@LAC,NE,Hunter Henry,receptions,2.5,Over,0.6472737903815231,-184,3.3403957201083854,True,NE QB change - NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
 NE@LAC,LAC,Charlie Kolar,receptions,1.5,Under,0.5648297032597573,-130,1.5120031500326836,False,,False,2026-11-29T22:17:35+00:00,,False
 NE@LAC,NE,DeMario Douglas,receptions,2.5,Over,0.527485380116959,-112,2.859675986871049,True,NE QB change - NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
@@ -370,158 +370,158 @@ NE@LAC,LAC,Ladd McConkey,receptions,3.5,Under,0.6147660818713451,-160,3.12697923
 NE@LAC,NE,Kyle Williams,receptions,0.5,Under,0.5065048969448911,-103,0.6160236063701088,True,NE QB change - NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
 NE@LAC,LAC,Omarion Hampton,receptions,1.5,Under,0.5547434585586902,-125,1.5704394819593648,False,,False,2026-11-29T22:17:35+00:00,,False
 NE@LAC,LAC,Tre' Harris,receptions,2.5,Over,0.5252923976608187,-111,2.8443478178446,False,,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,NE,Efton Chism III,receptions,1.5,Over,0.591812865497076,-145,1.9966727898442043,True,NE QB change - NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,NE,Efton Chism III,receptions,1.5,Over,0.591812865497076,-145,1.9966727898442045,True,NE QB change - NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
 NE@LAC,NE,Eli Raridon,receptions,1.5,Under,0.505920187107148,-102,1.849933950439558,True,NE QB change - NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,NE,Mack Hollins,anytime_td,0.5,Yes,0.1901281996736428,+426,,False,,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,NE,Hunter Henry,anytime_td,0.5,Yes,0.19193324407804443,+421,,False,,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,LAC,David Njoku,anytime_td,0.5,Yes,0.16946202094884544,+490,,False,,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,NE,Reggie Gilliam,anytime_td,0.5,Yes,0.05185086825465508,+1829,,False,,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,NE,Tommy DeVito,anytime_td,0.5,Yes,0.047579155607953776,+2002,,False,,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,LAC,Charlie Kolar,anytime_td,0.5,Yes,0.06656824457383263,+1402,,False,,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,LAC,Derius Davis,anytime_td,0.5,Yes,0.16243924644575602,+516,,False,,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,NE,Cameron Latu,anytime_td,0.5,Yes,0.04578214301993158,+2084,,False,,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,LAC,Scott Matlock,anytime_td,0.5,Yes,0.06913633474145355,+1346,,False,,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,LAC,Theo Wease Jr.,anytime_td,0.5,Yes,0.15046134443277964,+565,,False,,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,NE,DeMario Douglas,anytime_td,0.5,Yes,0.23863267909362243,+319,,False,,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,LAC,Quentin Johnston,anytime_td,0.5,Yes,0.2008680229836635,+398,,False,,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,LAC,KeAndre Lambert-Smith,anytime_td,0.5,Yes,0.11884012211937053,+741,,False,,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,LAC,Kimani Vidal,anytime_td,0.5,Yes,0.16852905410665964,+493,,False,,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,NE,Corey Kiner,anytime_td,0.5,Yes,0.18352879510735867,+445,,False,,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,NE,Rhamondre Stevenson,anytime_td,0.5,Yes,0.27969261928268113,+258,,False,,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,LAC,Oronde Gadsden,anytime_td,0.5,Yes,0.11686783337467899,+756,,False,,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,LAC,Keaton Mitchell,anytime_td,0.5,Yes,0.11339506604671815,+782,,True,Out on ESPN - NO PROP,True,2026-11-29T22:17:35+00:00,,False
-NE@LAC,LAC,Ladd McConkey,anytime_td,0.5,Yes,0.24411815550394741,+310,,False,,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,NE,Kyle Williams,anytime_td,0.5,Yes,0.2208081766112301,+353,,False,,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,LAC,Omarion Hampton,anytime_td,0.5,Yes,0.2326697433498489,+330,,False,,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,LAC,Tre' Harris,anytime_td,0.5,Yes,0.06514435097974564,+1435,,False,,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,NE,Efton Chism III,anytime_td,0.5,Yes,0.22323329937310865,+348,,False,,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,NE,Lan Larison,anytime_td,0.5,Yes,0.24729226892622325,+304,,False,,False,2026-11-29T22:17:35+00:00,,False
-NE@LAC,NE,Eli Raridon,anytime_td,0.5,Yes,0.17478934400867668,+472,,False,,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Josh Johnson,passing_yards,176.5,Under,0.6758974358974359,-209,129.95910505217464,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED; CHANGE: DK line moved 163.5 -> 176.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Jayden Daniels,passing_yards,232.5,Over,0.5256673511293635,-111,235.64612860556736,False,CHANGE: DK line moved 220.5 -> 232.5,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Josh Johnson,rushing_yards,12.5,Under,0.6089446413962367,-156,11.728853225747926,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Austin Ekeler,rushing_yards,19.5,Under,0.5380419961821653,-116,23.2076378393669,False,CHANGE: DK line moved 24.5 -> 19.5,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Tyler Allgeier,rushing_yards,28.5,Over,0.5407690209980911,-118,34.140099682680145,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED; CHANGE: DK line moved 32.5 -> 28.5",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Jayden Daniels,rushing_yards,31.5,Under,0.5162257976547586,-107,34.2857740987543,False,,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Bam Knight,rushing_yards,29.5,Under,0.6340332697027543,-173,26.04001586615332,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED; CHANGE: DK line moved 26.5 -> 29.5",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Jacory Croskey-Merritt,rushing_yards,55.5,Under,0.6503954185983093,-186,48.29342934594766,False,CHANGE: DK line moved 52.5 -> 55.5,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Rachaad White,rushing_yards,10.5,Over,0.6708481047177529,-204,28.411029394866826,False,CHANGE: DK line moved 14.5 -> 10.5,False,2026-11-29T22:17:35+00:00,,True
-WAS@ARI,WAS,Stefon Diggs,receiving_yards,43.5,Over,0.5230892632061419,-110,51.86601344922474,False,CHANGE: DK line moved 41.5 -> 43.5,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Zay Jones,receiving_yards,12.5,Under,0.5087096034838414,-104,16.481744619556725,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Austin Ekeler,receiving_yards,8.5,Under,0.5923676369470547,-145,12.02757136841204,False,,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Chig Okonkwo,receiving_yards,37.5,Under,0.5180474389824682,-107,41.02555502955386,False,,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Simi Fehoko,receiving_yards,20.5,Under,0.9130185652074261,-1050,4.456562461148044,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED; ROLE CHECK: no target in 64% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Trey McBride,receiving_yards,63.5,Under,0.5821015240059585,-139,61.67365228134308,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED; CHANGE: DK line moved 58.5 -> 63.5",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Tyler Allgeier,receiving_yards,7.5,Under,0.6042860417144167,-153,9.634629951948826,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED; CHANGE: DK line moved 5.5 -> 7.5",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Elijah Higgins,receiving_yards,9.5,Over,0.5191382076552831,-108,13.97495448085841,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED; ROLE CHECK: no target in 27% of games - NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Bam Knight,receiving_yards,6.5,Under,0.5889296355718542,-143,9.503316770731168,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED; ROLE CHECK: no target in 29% of games - NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Treylon Burks,receiving_yards,25.5,Under,0.549851019940408,-122,29.370510122821813,True,Questionable - NOT VERIFIED; CHANGE: DK line moved 22.5 -> 25.5,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Jacory Croskey-Merritt,receiving_yards,5.5,Under,0.5786156314462526,-137,8.915355541730952,False,,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Harrison Wallace III,receiving_yards,26.5,Under,0.649667659867064,-185,22.791411236963143,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED; CHANGE: DK line moved 21.5 -> 26.5; ROLE CHECK: no target in 33% of games - NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Antonio Williams,receiving_yards,47.5,Under,0.5135785493296665,-106,52.32922214160265,False,CHANGE: DK line moved 42.5 -> 47.5,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Stefon Diggs,receptions,4.5,Under,0.5579593626662769,-126,4.40946685716619,False,,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Zay Jones,receptions,1.5,Under,0.7055985966963895,-240,1.0030436508732936,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Austin Ekeler,receptions,1.5,Over,0.5793859649122808,-138,1.9447907711238654,False,,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Chig Okonkwo,receptions,3.5,Over,0.5253617892121034,-111,3.893329149577492,False,,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Simi Fehoko,receptions,1.5,Under,0.9729571700043853,-3598,0.3747744384587705,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED; ROLE CHECK: no target in 64% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Trey McBride,receptions,7.5,Under,0.5490425376406958,-122,7.441649058877161,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Tyler Allgeier,receptions,1.5,Under,0.5616137991521707,-128,1.5279472076727838,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Elijah Higgins,receptions,1.5,Under,0.5408565999122935,-118,1.653440463023042,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED; ROLE CHECK: no target in 27% of games - NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Bam Knight,receptions,1.5,Under,0.6475661453003947,-184,1.2274762306537403,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED; ROLE CHECK: no target in 29% of games - NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Treylon Burks,receptions,1.5,Under,0.5214149978073381,-109,1.7606871273855973,True,Questionable - NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Jacory Croskey-Merritt,receptions,0.5,Over,0.6184768308726794,-162,0.8621341792599981,False,,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Harrison Wallace III,receptions,2.5,Under,0.6912732056716854,-224,1.7562945878406824,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED; ROLE CHECK: no target in 33% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Antonio Williams,receptions,3.5,Over,0.5648297032597573,-130,4.111171685445585,False,,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Josh Johnson,anytime_td,0.5,Yes,0.17685826419858527,+465,,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Stefon Diggs,anytime_td,0.5,Yes,0.31853662475333555,+214,,False,,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Zay Jones,anytime_td,0.5,Yes,0.04583525009878854,+2082,,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Austin Ekeler,anytime_td,0.5,Yes,0.062227872972435094,+1507,,False,,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Van Jefferson,anytime_td,0.5,Yes,0.20742369074242065,+382,,False,,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Devin Duvernay,anytime_td,0.5,Yes,0.04583525009878854,+2082,,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,John Bates,anytime_td,0.5,Yes,0.13323572497868455,+651,,False,,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Hunter Long,anytime_td,0.5,Yes,0.10361970518266359,+865,,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Chig Okonkwo,anytime_td,0.5,Yes,0.17532720729969065,+470,,False,,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Simi Fehoko,anytime_td,0.5,Yes,0.17343611616879145,+477,,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Colson Yankoff,anytime_td,0.5,Yes,0.07142315562809833,+1300,,False,,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Trey McBride,anytime_td,0.5,Yes,0.24446318785006735,+309,,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Tyler Allgeier,anytime_td,0.5,Yes,0.17683495121108853,+465,,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Teagan Quitoriano,anytime_td,0.5,Yes,0.12650513937419186,+690,,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Jayden Daniels,anytime_td,0.5,Yes,0.22052028236828422,+353,,False,,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Elijah Higgins,anytime_td,0.5,Yes,0.10988991854583816,+810,,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Luke McCaffrey,anytime_td,0.5,Yes,0.1585695503684734,+531,,False,,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Bam Knight,anytime_td,0.5,Yes,0.1464724161014789,+583,,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Treylon Burks,anytime_td,0.5,Yes,0.20169334139071143,+396,,True,Questionable - NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Evan Hull,anytime_td,0.5,Yes,0.0454949377514337,+2098,,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Jacory Croskey-Merritt,anytime_td,0.5,Yes,0.33446493408489564,+199,,False,,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Ben Sinnott,anytime_td,0.5,Yes,0.2393598973918288,+318,,False,,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Rachaad White,anytime_td,0.5,Yes,0.2592637555789591,+286,,False,,False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Harrison Wallace III,anytime_td,0.5,Yes,0.04583525009878854,+2082,,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,ARI,Reggie Virgil,anytime_td,0.5,Yes,0.04583525009878854,+2082,,True,"ARI listed starting QB is Out - starter unknown, ALL ARI props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-WAS@ARI,WAS,Antonio Williams,anytime_td,0.5,Yes,0.23876204661303363,+319,,False,,False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Sam Darnold,passing_yards,226.5,Over,0.5558974358974359,-125,210.89780868178886,True,SEA QB change - NOT VERIFIED; CHANGE: DK line moved 229.5 -> 226.5; bad weather - Over NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Mac Jones,passing_yards,208.5,Under,0.9538461538461539,-2067,69.7924498625501,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED; CHANGE: DK line moved 214.5 -> 208.5; ROLE CHECK: projection 69.8 vs 1.7/game this season - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Brock Purdy,passing_yards,231.5,Over,0.5544147843942505,-124,239.83760245915525,True,"Out on ESPN - NO PROP; SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED; CHANGE: DK line moved 240.5 -> 231.5; bad weather - Over NOT VERIFIED",True,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Christian McCaffrey,rushing_yards,52.5,Under,0.5464957731115353,-121,54.081531354916876,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED; CHANGE: DK line moved 54.5 -> 52.5",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Deebo Samuel Sr.,rushing_yards,8.5,Over,0.6724843196073085,-205,23.15686422808133,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED; CHANGE: DK line moved 6.5 -> 8.5",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Sam Darnold,rushing_yards,5.5,Over,0.6405781292609762,-178,12.803967802012206,False,,False,2026-11-29T22:17:35+00:00,,True
-SEA@SF,SF,Mac Jones,rushing_yards,6.5,Under,0.9378238341968912,-1508,1.11637857085161,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Brock Purdy,rushing_yards,14.5,Under,0.5279520043632397,-112,17.79917703900489,True,"Out on ESPN - NO PROP; SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED; CHANGE: DK line moved 16.5 -> 14.5",True,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Zach Charbonnet,rushing_yards,53.5,Over,0.5691300790837197,-132,68.15657550416475,True,"Questionable - NOT VERIFIED; teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 58.5 -> 53.5",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Jadarian Price,rushing_yards,27.5,Over,0.6523043359694574,-188,41.79801539893121,True,"teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Kaelon Black,rushing_yards,22.5,Over,0.6449413689664576,-182,33.521225895887476,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Keenan Allen,receiving_yards,26.5,Over,0.6130399908330468,-158,38.131357811296425,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED; CHANGE: DK line moved 23.5 -> 26.5; bad weather - Over NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Kyle Juszczyk,receiving_yards,0.5,Under,0.5126060050424021,-105,8.2389754903585,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED; ROLE CHECK: no target in 33% of games - NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Mike Evans,receiving_yards,50.5,Over,0.5476108628394638,-121,63.205949867560115,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED; CHANGE: DK line moved 56.5 -> 50.5; bad weather - Over NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Cooper Kupp,receiving_yards,22.5,Under,0.5428604171441669,-119,26.512790327616816,True,SEA QB change - NOT VERIFIED; CHANGE: DK line moved 20.5 -> 22.5,False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,George Kittle,receiving_yards,44.5,Over,0.5332874985676636,-114,53.96831575090305,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED; CHANGE: DK line moved 48.5 -> 44.5; bad weather - Over NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Christian McCaffrey,receiving_yards,29.5,Over,0.6329781138993926,-172,44.256806646782586,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED; bad weather - Over NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Deebo Samuel Sr.,receiving_yards,21.5,Over,0.5103140041256016,-104,30.5093640970305,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED; CHANGE: DK line moved 24.5 -> 21.5; bad weather - Over NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Rashid Shaheed,receiving_yards,18.5,Under,0.5513408205363283,-123,21.213407898899785,True,SEA QB change - NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Zach Charbonnet,receiving_yards,8.5,Under,0.6599816639926656,-194,7.310080930545394,True,"Questionable - NOT VERIFIED; SEA QB change - NOT VERIFIED; teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED; ROLE CHECK: projection 7.3 vs 5.0/game this season - NOT VERIFIED; ROLE CHECK: no target in 33% of games - NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Jaxon Smith-Njigba,receiving_yards,96.5,Over,0.5056720522516329,-102,111.14024444934228,True,SEA QB change - NOT VERIFIED; CHANGE: DK line moved 98.5 -> 96.5; bad weather - Over NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Jordan Watkins,receiving_yards,4.5,Over,0.743983497593399,-291,29.003210150101904,True,"Out on ESPN - NO PROP; SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED; CHANGE: DK line moved 7.5 -> 4.5; ROLE CHECK: no target in 25% of games - NOT VERIFIED; bad weather - Over NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",True,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,AJ Barner,receiving_yards,19.5,Under,0.5488196195278479,-122,22.51831823602363,True,SEA QB change - NOT VERIFIED; CHANGE: DK line moved 23.5 -> 19.5,False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Tory Horton,receiving_yards,0.5,Over,0.7691955076782031,-333,12.956159632715313,True,SEA QB change - NOT VERIFIED; CHANGE: DK line moved 4.5 -> 0.5; ROLE CHECK: no target in 33% of games - NOT VERIFIED; bad weather - Over NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Jadarian Price,receiving_yards,8.5,Over,0.5881274352509741,-143,16.288579380767565,True,"SEA QB change - NOT VERIFIED; teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED; bad weather - Over NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Keenan Allen,receptions,2.5,Over,0.7390732349071774,-283,4.151613515754178,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED; bad weather - Over NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Kyle Juszczyk,receptions,0.5,Over,0.6583832772986405,-193,1.109131139890664,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED; ROLE CHECK: no target in 33% of games - NOT VERIFIED; bad weather - Over NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Mike Evans,receptions,3.5,Over,0.5572284753690981,-126,4.061810021929442,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED; bad weather - Over NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Cooper Kupp,receptions,2.5,Under,0.6109649122807017,-157,2.2559699866905776,True,SEA QB change - NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,George Kittle,receptions,4.5,Under,0.5157140768893437,-106,4.683745179697524,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Christian McCaffrey,receptions,4.5,Under,0.6436193538956293,-181,3.9456946108866267,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Deebo Samuel Sr.,receptions,2.5,Over,0.5276315789473685,-112,2.860941167779007,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED; bad weather - Over NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Rashid Shaheed,receptions,1.5,Over,0.6261695906432749,-168,2.183542568713095,True,SEA QB change - NOT VERIFIED; bad weather - Over NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Zach Charbonnet,receptions,1.5,Under,0.6059055693612045,-154,1.352026021120952,True,"Questionable - NOT VERIFIED; SEA QB change - NOT VERIFIED; teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED; ROLE CHECK: no target in 33% of games - NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Jaxon Smith-Njigba,receptions,7.5,Under,0.5222920625639527,-109,7.710154667093303,True,SEA QB change - NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Jordan Watkins,receptions,0.5,Over,0.6583832772986405,-193,1.4263562975649362,True,"Out on ESPN - NO PROP; SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED; ROLE CHECK: no target in 25% of games - NOT VERIFIED; bad weather - Over NOT VERIFIED",True,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,AJ Barner,receptions,2.5,Over,0.5119883040935673,-105,2.754802713935971,True,SEA QB change - NOT VERIFIED; bad weather - Over NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Tory Horton,receptions,0.5,Over,0.6583832772986405,-193,1.2325334295486188,True,SEA QB change - NOT VERIFIED; ROLE CHECK: no target in 33% of games - NOT VERIFIED; bad weather - Over NOT VERIFIED,False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Jadarian Price,receptions,1.5,Over,0.5726608187134503,-134,1.913226578394445,True,"SEA QB change - NOT VERIFIED; teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED; bad weather - Over NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Keenan Allen,anytime_td,0.5,Yes,0.11791270764121926,+748,,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Kyle Juszczyk,anytime_td,0.5,Yes,0.18619852272549273,+437,,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Mike Evans,anytime_td,0.5,Yes,0.27954811427706916,+258,,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Eric Saubert,anytime_td,0.5,Yes,0.1296396890844586,+671,,False,,False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Cooper Kupp,anytime_td,0.5,Yes,0.27613616983197437,+262,,False,,False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,George Kittle,anytime_td,0.5,Yes,0.2592116148649902,+286,,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Demarcus Robinson,anytime_td,0.5,Yes,0.17407747290210612,+474,,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Christian McCaffrey,anytime_td,0.5,Yes,0.34394589430228334,+191,,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Deebo Samuel Sr.,anytime_td,0.5,Yes,0.2554740063285969,+291,,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Sam Darnold,anytime_td,0.5,Yes,0.05717110048912285,+1649,,False,,False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Rashid Shaheed,anytime_td,0.5,Yes,0.16460783784101674,+508,,False,,False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Velus Jones Jr.,anytime_td,0.5,Yes,0.05489733455503982,+1722,,True,"teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Luke Farrell,anytime_td,0.5,Yes,0.06475443819620989,+1444,,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Mac Jones,anytime_td,0.5,Yes,0.05172035480460945,+1833,,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Brady Russell,anytime_td,0.5,Yes,0.05489733455503982,+1722,,True,"teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Brayden Willis,anytime_td,0.5,Yes,0.045644452196694996,+2091,,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Brock Purdy,anytime_td,0.5,Yes,0.20559410748722703,+386,,True,"Out on ESPN - NO PROP; SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED",True,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Zach Charbonnet,anytime_td,0.5,Yes,0.2675532733894352,+274,,True,"Questionable - NOT VERIFIED; teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Jaxon Smith-Njigba,anytime_td,0.5,Yes,0.34077303786881613,+193,,False,,False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Jordan Watkins,anytime_td,0.5,Yes,0.16038349305821706,+524,,True,"Out on ESPN - NO PROP; SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED",True,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Nick Kallerup,anytime_td,0.5,Yes,0.05667418739206177,+1664,,False,,False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Jacob Cowing,anytime_td,0.5,Yes,0.04717520797851709,+2020,,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,AJ Barner,anytime_td,0.5,Yes,0.2365198163187213,+323,,False,,False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Tory Horton,anytime_td,0.5,Yes,0.19920578087232324,+402,,False,,False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Jordan James,anytime_td,0.5,Yes,0.04864817410430644,+1956,,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Jadarian Price,anytime_td,0.5,Yes,0.23502192405968045,+325,,True,"teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SF,Kaelon Black,anytime_td,0.5,Yes,0.22298417194429476,+348,,True,"SF listed starting QB is Out - starter unknown, ALL SF props NOT VERIFIED",False,2026-11-29T22:17:35+00:00,,False
-SEA@SF,SEA,Emanuel Wilson,anytime_td,0.5,Yes,0.26812166516667796,+273,,True,Out on ESPN - NO PROP,True,2026-11-29T22:17:35+00:00,,False
+NE@LAC,NE,Mack Hollins,anytime_td,0.5,Yes,0.1901281996736428,426,,False,,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,NE,Hunter Henry,anytime_td,0.5,Yes,0.1919332440780444,421,,False,,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,LAC,David Njoku,anytime_td,0.5,Yes,0.1694620209488454,490,,False,,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,NE,Reggie Gilliam,anytime_td,0.5,Yes,0.051850868254655,1829,,False,,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,NE,Tommy DeVito,anytime_td,0.5,Yes,0.0475791556079537,2002,,False,,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,LAC,Charlie Kolar,anytime_td,0.5,Yes,0.0665682445738326,1402,,False,,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,LAC,Derius Davis,anytime_td,0.5,Yes,0.162439246445756,516,,False,,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,NE,Cameron Latu,anytime_td,0.5,Yes,0.0457821430199315,2084,,False,,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,LAC,Scott Matlock,anytime_td,0.5,Yes,0.0691363347414535,1346,,False,,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,LAC,Theo Wease Jr.,anytime_td,0.5,Yes,0.1504613444327796,565,,False,,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,NE,DeMario Douglas,anytime_td,0.5,Yes,0.2386326790936224,319,,False,,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,LAC,Quentin Johnston,anytime_td,0.5,Yes,0.2008680229836635,398,,False,,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,LAC,KeAndre Lambert-Smith,anytime_td,0.5,Yes,0.1188401221193705,741,,False,,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,LAC,Kimani Vidal,anytime_td,0.5,Yes,0.1685290541066596,493,,False,,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,NE,Corey Kiner,anytime_td,0.5,Yes,0.1835287951073586,445,,False,,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,NE,Rhamondre Stevenson,anytime_td,0.5,Yes,0.2796926192826811,258,,False,,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,LAC,Oronde Gadsden,anytime_td,0.5,Yes,0.1168678333746789,756,,False,,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,LAC,Keaton Mitchell,anytime_td,0.5,Yes,0.1133950660467181,782,,True,Out on ESPN - NO PROP,True,2026-11-29T22:17:35+00:00,,False
+NE@LAC,LAC,Ladd McConkey,anytime_td,0.5,Yes,0.2441181555039474,310,,False,,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,NE,Kyle Williams,anytime_td,0.5,Yes,0.2208081766112301,353,,False,,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,LAC,Omarion Hampton,anytime_td,0.5,Yes,0.2326697433498489,330,,False,,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,LAC,Tre' Harris,anytime_td,0.5,Yes,0.0651443509797456,1435,,False,,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,NE,Efton Chism III,anytime_td,0.5,Yes,0.2232332993731086,348,,False,,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,NE,Lan Larison,anytime_td,0.5,Yes,0.2472922689262232,304,,False,,False,2026-11-29T22:17:35+00:00,,False
+NE@LAC,NE,Eli Raridon,anytime_td,0.5,Yes,0.1747893440086766,472,,False,,False,2026-11-29T22:17:35+00:00,,False
+WAS@ARI,ARI,Josh Johnson,passing_yards,176.5,Under,0.6758974358974359,-209,129.95910505217464,True,"CHANGE: DK line moved 163.5 -> 176.5; ARI starting QB Out - starter unknown, NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Jayden Daniels,passing_yards,232.5,Over,0.5256673511293635,-111,235.64612860556736,False,CHANGE: DK line moved 220.5 -> 232.5,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Josh Johnson,rushing_yards,12.5,Under,0.6089446413962367,-156,11.728853225747926,True,"ARI starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Austin Ekeler,rushing_yards,19.5,Under,0.5380419961821653,-116,23.2076378393669,False,CHANGE: DK line moved 24.5 -> 19.5,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Tyler Allgeier,rushing_yards,28.5,Over,0.5407690209980911,-118,34.140099682680145,False,"CHANGE: DK line moved 32.5 -> 28.5; ARI starting QB Out: RB rushing Over allowed (Chris's rule; history 2014-26 with a backup QB: RB rush yds -1% to -5% vs own avg, Over hit 37% vs 38% - not a tested edge)",False,2026-11-29T22:23:27+00:00,,True
+WAS@ARI,WAS,Jayden Daniels,rushing_yards,31.5,Under,0.5162257976547586,-107,34.2857740987543,False,,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Bam Knight,rushing_yards,29.5,Under,0.6340332697027543,-173,26.04001586615332,True,CHANGE: DK line moved 26.5 -> 29.5; ARI starting QB Out: RB rushing Under contradicts Chris's read - NOT VERIFIED,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Jacory Croskey-Merritt,rushing_yards,55.5,Under,0.6503954185983093,-186,48.29342934594766,False,CHANGE: DK line moved 52.5 -> 55.5,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Rachaad White,rushing_yards,10.5,Over,0.6708481047177529,-204,28.411029394866826,False,CHANGE: DK line moved 14.5 -> 10.5,False,2026-11-29T22:23:27+00:00,,True
+WAS@ARI,WAS,Stefon Diggs,receiving_yards,43.5,Over,0.5230892632061419,-110,51.86601344922474,False,CHANGE: DK line moved 41.5 -> 43.5,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Zay Jones,receiving_yards,12.5,Under,0.5087096034838414,-104,16.481744619556725,True,"ARI starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Austin Ekeler,receiving_yards,8.5,Under,0.5923676369470547,-145,12.02757136841204,False,,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Chig Okonkwo,receiving_yards,37.5,Under,0.5180474389824682,-107,41.02555502955386,False,,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Simi Fehoko,receiving_yards,20.5,Under,0.9130185652074261,-1050,4.456562461148044,True,"ROLE CHECK: no target in 64% of games - NOT VERIFIED; ARI starting QB Out - starter unknown, NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Trey McBride,receiving_yards,63.5,Under,0.5821015240059585,-139,61.67365228134308,True,"CHANGE: DK line moved 58.5 -> 63.5; ARI starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Tyler Allgeier,receiving_yards,7.5,Under,0.6042860417144167,-153,9.634629951948826,True,"CHANGE: DK line moved 5.5 -> 7.5; ARI starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Elijah Higgins,receiving_yards,9.5,Over,0.5191382076552831,-108,13.97495448085841,True,"ROLE CHECK: no target in 27% of games - NOT VERIFIED; ARI starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Bam Knight,receiving_yards,6.5,Under,0.5889296355718542,-143,9.503316770731168,True,"ROLE CHECK: no target in 29% of games - NOT VERIFIED; ARI starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Treylon Burks,receiving_yards,25.5,Under,0.549851019940408,-122,29.370510122821813,True,Questionable - NOT VERIFIED; CHANGE: DK line moved 22.5 -> 25.5,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Jacory Croskey-Merritt,receiving_yards,5.5,Under,0.5786156314462526,-137,8.915355541730952,False,,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Harrison Wallace III,receiving_yards,26.5,Under,0.649667659867064,-185,22.791411236963143,True,"CHANGE: DK line moved 21.5 -> 26.5; ROLE CHECK: no target in 33% of games - NOT VERIFIED; ARI starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Antonio Williams,receiving_yards,47.5,Under,0.5135785493296665,-106,52.32922214160265,False,CHANGE: DK line moved 42.5 -> 47.5,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Stefon Diggs,receptions,4.5,Under,0.5579593626662769,-126,4.40946685716619,False,,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Zay Jones,receptions,1.5,Under,0.7055985966963895,-240,1.0030436508732936,True,"ARI starting QB Out - starter unknown, NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Austin Ekeler,receptions,1.5,Over,0.5793859649122808,-138,1.9447907711238654,False,,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Chig Okonkwo,receptions,3.5,Over,0.5253617892121034,-111,3.893329149577492,False,,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Simi Fehoko,receptions,1.5,Under,0.9729571700043853,-3598,0.3747744384587705,True,"ROLE CHECK: no target in 64% of games - NOT VERIFIED; ARI starting QB Out - starter unknown, NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Trey McBride,receptions,7.5,Under,0.5490425376406958,-122,7.441649058877161,True,"ARI starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Tyler Allgeier,receptions,1.5,Under,0.5616137991521707,-128,1.5279472076727838,True,"ARI starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Elijah Higgins,receptions,1.5,Under,0.5408565999122935,-118,1.653440463023042,True,"ROLE CHECK: no target in 27% of games - NOT VERIFIED; ARI starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Bam Knight,receptions,1.5,Under,0.6475661453003947,-184,1.2274762306537403,True,"ROLE CHECK: no target in 29% of games - NOT VERIFIED; ARI starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Treylon Burks,receptions,1.5,Under,0.5214149978073381,-109,1.7606871273855973,True,Questionable - NOT VERIFIED,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Jacory Croskey-Merritt,receptions,0.5,Over,0.6184768308726794,-162,0.8621341792599981,False,,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Harrison Wallace III,receptions,2.5,Under,0.6912732056716854,-224,1.7562945878406824,True,"ROLE CHECK: no target in 33% of games - NOT VERIFIED; ARI starting QB Out - starter unknown, NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Antonio Williams,receptions,3.5,Over,0.5648297032597573,-130,4.111171685445585,False,,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Josh Johnson,anytime_td,0.5,Yes,0.17685826419858527,+465,,True,"ARI starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Stefon Diggs,anytime_td,0.5,Yes,0.31853662475333555,+214,,False,,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Zay Jones,anytime_td,0.5,Yes,0.04583525009878854,+2082,,True,"ARI starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Austin Ekeler,anytime_td,0.5,Yes,0.062227872972435094,+1507,,False,,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Van Jefferson,anytime_td,0.5,Yes,0.20742369074242065,+382,,False,,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Devin Duvernay,anytime_td,0.5,Yes,0.04583525009878854,+2082,,True,"ARI starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,John Bates,anytime_td,0.5,Yes,0.13323572497868455,+651,,False,,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Hunter Long,anytime_td,0.5,Yes,0.10361970518266359,+865,,True,"ARI starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Chig Okonkwo,anytime_td,0.5,Yes,0.17532720729969065,+470,,False,,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Simi Fehoko,anytime_td,0.5,Yes,0.17343611616879145,+477,,True,"ARI starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Colson Yankoff,anytime_td,0.5,Yes,0.07142315562809833,+1300,,False,,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Trey McBride,anytime_td,0.5,Yes,0.24446318785006735,+309,,True,"ARI starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Tyler Allgeier,anytime_td,0.5,Yes,0.17683495121108853,+465,,True,"ARI starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Teagan Quitoriano,anytime_td,0.5,Yes,0.12650513937419186,+690,,True,"ARI starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Jayden Daniels,anytime_td,0.5,Yes,0.22052028236828422,+353,,False,,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Elijah Higgins,anytime_td,0.5,Yes,0.10988991854583816,+810,,True,"ARI starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Luke McCaffrey,anytime_td,0.5,Yes,0.14991436584774828,+567,,True,Questionable - NOT VERIFIED,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Bam Knight,anytime_td,0.5,Yes,0.1464724161014789,+583,,True,"ARI starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Treylon Burks,anytime_td,0.5,Yes,0.20169334139071143,+396,,True,Questionable - NOT VERIFIED,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Evan Hull,anytime_td,0.5,Yes,0.0454949377514337,+2098,,True,"ARI starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Jacory Croskey-Merritt,anytime_td,0.5,Yes,0.33446493408489564,+199,,False,,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Ben Sinnott,anytime_td,0.5,Yes,0.2393598973918288,+318,,False,,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Rachaad White,anytime_td,0.5,Yes,0.2592637555789591,+286,,False,,False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Harrison Wallace III,anytime_td,0.5,Yes,0.04583525009878854,+2082,,True,"ARI starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,ARI,Reggie Virgil,anytime_td,0.5,Yes,0.04583525009878854,+2082,,True,"ARI starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+WAS@ARI,WAS,Antonio Williams,anytime_td,0.5,Yes,0.23876204661303363,+319,,False,,False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Sam Darnold,passing_yards,226.5,Over,0.5558974358974359,-125,210.89780868178886,True,SEA QB change - NOT VERIFIED; CHANGE: DK line moved 229.5 -> 226.5; bad weather - Over NOT VERIFIED,False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Mac Jones,passing_yards,208.5,Under,0.9538461538461539,-2067,69.7924498625501,True,"CHANGE: DK line moved 214.5 -> 208.5; ROLE CHECK: projection 69.8 vs 1.7/game this season - NOT VERIFIED; SF starting QB Out - starter unknown, NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Brock Purdy,passing_yards,231.5,Over,0.5544147843942505,-124,239.83760245915525,True,"Out on ESPN - NO PROP; CHANGE: DK line moved 240.5 -> 231.5; SF starting QB Out - starter unknown, NOT VERIFIED; bad weather - Over NOT VERIFIED",True,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Christian McCaffrey,rushing_yards,52.5,Under,0.5464957731115353,-121,54.081531354916876,True,CHANGE: DK line moved 54.5 -> 52.5; SF starting QB Out: RB rushing Under contradicts Chris's read - NOT VERIFIED,False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Deebo Samuel Sr.,rushing_yards,8.5,Over,0.6724843196073085,-205,23.15686422808133,True,"CHANGE: DK line moved 6.5 -> 8.5; SF starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Sam Darnold,rushing_yards,5.5,Over,0.6405781292609762,-178,12.803967802012206,False,,False,2026-11-29T22:23:27+00:00,,True
+SEA@SF,SF,Mac Jones,rushing_yards,6.5,Under,0.9378238341968912,-1508,1.11637857085161,True,"SF starting QB Out - starter unknown, NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Brock Purdy,rushing_yards,14.5,Under,0.5279520043632397,-112,17.79917703900489,True,"Out on ESPN - NO PROP; CHANGE: DK line moved 16.5 -> 14.5; SF starting QB Out - starter unknown, NOT VERIFIED",True,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Zach Charbonnet,rushing_yards,53.5,Over,0.5691300790837197,-132,68.15657550416475,True,"Questionable - NOT VERIFIED; teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 58.5 -> 53.5",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Jadarian Price,rushing_yards,27.5,Over,0.6523043359694574,-188,41.79801539893121,True,"teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Kaelon Black,rushing_yards,22.5,Over,0.6449413689664576,-182,33.521225895887476,False,"SF starting QB Out: RB rushing Over allowed (Chris's rule; history 2014-26 with a backup QB: RB rush yds -1% to -5% vs own avg, Over hit 37% vs 38% - not a tested edge)",False,2026-11-29T22:23:27+00:00,,True
+SEA@SF,SF,Keenan Allen,receiving_yards,26.5,Over,0.6130399908330468,-158,38.131357811296425,True,"CHANGE: DK line moved 23.5 -> 26.5; SF starting QB Out - starter unknown, NOT VERIFIED; bad weather - Over NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Kyle Juszczyk,receiving_yards,0.5,Under,0.5126060050424021,-105,8.2389754903585,True,"ROLE CHECK: no target in 33% of games - NOT VERIFIED; SF starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Mike Evans,receiving_yards,50.5,Over,0.5476108628394638,-121,63.205949867560115,True,"CHANGE: DK line moved 56.5 -> 50.5; SF starting QB Out - starter unknown, NOT VERIFIED; bad weather - Over NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Cooper Kupp,receiving_yards,22.5,Under,0.5428604171441669,-119,26.512790327616816,True,SEA QB change - NOT VERIFIED; CHANGE: DK line moved 20.5 -> 22.5,False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,George Kittle,receiving_yards,44.5,Over,0.5332874985676636,-114,53.96831575090305,True,"CHANGE: DK line moved 48.5 -> 44.5; SF starting QB Out - starter unknown, NOT VERIFIED; bad weather - Over NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Christian McCaffrey,receiving_yards,29.5,Over,0.6329781138993926,-172,44.256806646782586,True,"SF starting QB Out - starter unknown, NOT VERIFIED; bad weather - Over NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Deebo Samuel Sr.,receiving_yards,21.5,Over,0.5103140041256016,-104,30.5093640970305,True,"CHANGE: DK line moved 24.5 -> 21.5; SF starting QB Out - starter unknown, NOT VERIFIED; bad weather - Over NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Rashid Shaheed,receiving_yards,18.5,Under,0.5513408205363283,-123,21.213407898899785,True,SEA QB change - NOT VERIFIED,False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Zach Charbonnet,receiving_yards,8.5,Under,0.6599816639926656,-194,7.310080930545394,True,"Questionable - NOT VERIFIED; SEA QB change - NOT VERIFIED; teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED; ROLE CHECK: projection 7.3 vs 5.0/game this season - NOT VERIFIED; ROLE CHECK: no target in 33% of games - NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Jaxon Smith-Njigba,receiving_yards,96.5,Over,0.5056720522516329,-102,111.14024444934228,True,SEA QB change - NOT VERIFIED; CHANGE: DK line moved 98.5 -> 96.5; bad weather - Over NOT VERIFIED,False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Jordan Watkins,receiving_yards,4.5,Over,0.743983497593399,-291,29.003210150101904,True,"Out on ESPN - NO PROP; CHANGE: DK line moved 7.5 -> 4.5; ROLE CHECK: no target in 25% of games - NOT VERIFIED; SF starting QB Out - starter unknown, NOT VERIFIED; bad weather - Over NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",True,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,AJ Barner,receiving_yards,19.5,Under,0.5488196195278479,-122,22.51831823602363,True,SEA QB change - NOT VERIFIED; CHANGE: DK line moved 23.5 -> 19.5,False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Tory Horton,receiving_yards,0.5,Over,0.7691955076782031,-333,12.956159632715313,True,SEA QB change - NOT VERIFIED; CHANGE: DK line moved 4.5 -> 0.5; ROLE CHECK: no target in 33% of games - NOT VERIFIED; bad weather - Over NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED,False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Jadarian Price,receiving_yards,8.5,Over,0.5881274352509741,-143,16.288579380767565,True,"SEA QB change - NOT VERIFIED; teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED; bad weather - Over NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Keenan Allen,receptions,2.5,Over,0.7390732349071774,-283,4.151613515754178,True,"SF starting QB Out - starter unknown, NOT VERIFIED; bad weather - Over NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Kyle Juszczyk,receptions,0.5,Over,0.6583832772986405,-193,1.109131139890664,True,"ROLE CHECK: no target in 33% of games - NOT VERIFIED; SF starting QB Out - starter unknown, NOT VERIFIED; bad weather - Over NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Mike Evans,receptions,3.5,Over,0.5572284753690981,-126,4.061810021929442,True,"SF starting QB Out - starter unknown, NOT VERIFIED; bad weather - Over NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Cooper Kupp,receptions,2.5,Under,0.6109649122807017,-157,2.2559699866905776,True,SEA QB change - NOT VERIFIED,False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,George Kittle,receptions,4.5,Under,0.5157140768893437,-106,4.683745179697524,True,"SF starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Christian McCaffrey,receptions,4.5,Under,0.6436193538956293,-181,3.9456946108866267,True,"SF starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Deebo Samuel Sr.,receptions,2.5,Over,0.5276315789473685,-112,2.860941167779007,True,"SF starting QB Out - starter unknown, NOT VERIFIED; bad weather - Over NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Rashid Shaheed,receptions,1.5,Over,0.6261695906432749,-168,2.183542568713095,True,SEA QB change - NOT VERIFIED; bad weather - Over NOT VERIFIED,False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Zach Charbonnet,receptions,1.5,Under,0.6059055693612045,-154,1.352026021120952,True,"Questionable - NOT VERIFIED; SEA QB change - NOT VERIFIED; teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED; ROLE CHECK: no target in 33% of games - NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Jaxon Smith-Njigba,receptions,7.5,Under,0.5222920625639527,-109,7.710154667093303,True,SEA QB change - NOT VERIFIED,False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Jordan Watkins,receptions,0.5,Over,0.6583832772986405,-193,1.4263562975649362,True,"Out on ESPN - NO PROP; ROLE CHECK: no target in 25% of games - NOT VERIFIED; SF starting QB Out - starter unknown, NOT VERIFIED; bad weather - Over NOT VERIFIED",True,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,AJ Barner,receptions,2.5,Over,0.5119883040935673,-105,2.754802713935971,True,SEA QB change - NOT VERIFIED; bad weather - Over NOT VERIFIED,False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Tory Horton,receptions,0.5,Over,0.6583832772986405,-193,1.2325334295486188,True,SEA QB change - NOT VERIFIED; ROLE CHECK: no target in 33% of games - NOT VERIFIED; bad weather - Over NOT VERIFIED,False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Jadarian Price,receptions,1.5,Over,0.5726608187134503,-134,1.913226578394445,True,"SEA QB change - NOT VERIFIED; teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED; bad weather - Over NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Keenan Allen,anytime_td,0.5,Yes,0.11791270764121926,+748,,True,"SF starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Kyle Juszczyk,anytime_td,0.5,Yes,0.18619852272549273,+437,,True,"SF starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Mike Evans,anytime_td,0.5,Yes,0.27954811427706916,+258,,True,"SF starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Eric Saubert,anytime_td,0.5,Yes,0.1296396890844586,+671,,False,,False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Cooper Kupp,anytime_td,0.5,Yes,0.27613616983197437,+262,,False,,False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,George Kittle,anytime_td,0.5,Yes,0.2592116148649902,+286,,True,"SF starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Demarcus Robinson,anytime_td,0.5,Yes,0.17407747290210612,+474,,True,"SF starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Christian McCaffrey,anytime_td,0.5,Yes,0.34394589430228334,+191,,True,"SF starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Deebo Samuel Sr.,anytime_td,0.5,Yes,0.2554740063285969,+291,,True,"SF starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Sam Darnold,anytime_td,0.5,Yes,0.05717110048912285,+1649,,False,,False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Rashid Shaheed,anytime_td,0.5,Yes,0.16460783784101674,+508,,False,,False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Velus Jones Jr.,anytime_td,0.5,Yes,0.05489733455503982,+1722,,True,"teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Luke Farrell,anytime_td,0.5,Yes,0.06475443819620989,+1444,,True,"SF starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Mac Jones,anytime_td,0.5,Yes,0.05172035480460945,+1833,,True,"SF starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Brady Russell,anytime_td,0.5,Yes,0.05489733455503982,+1722,,True,"teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Brayden Willis,anytime_td,0.5,Yes,0.045644452196694996,+2091,,True,"SF starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Brock Purdy,anytime_td,0.5,Yes,0.20559410748722703,+386,,True,"Out on ESPN - NO PROP; SF starting QB Out - starter unknown, NOT VERIFIED",True,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Zach Charbonnet,anytime_td,0.5,Yes,0.2675532733894352,+274,,True,"Questionable - NOT VERIFIED; teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Jaxon Smith-Njigba,anytime_td,0.5,Yes,0.34077303786881613,+193,,False,,False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Jordan Watkins,anytime_td,0.5,Yes,0.16038349305821706,+524,,True,"Out on ESPN - NO PROP; SF starting QB Out - starter unknown, NOT VERIFIED",True,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Nick Kallerup,anytime_td,0.5,Yes,0.05667418739206177,+1664,,False,,False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Jacob Cowing,anytime_td,0.5,Yes,0.04717520797851709,+2020,,True,"SF starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,AJ Barner,anytime_td,0.5,Yes,0.2365198163187213,+323,,False,,False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Tory Horton,anytime_td,0.5,Yes,0.19920578087232324,+402,,False,,False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Jordan James,anytime_td,0.5,Yes,0.04864817410430644,+1956,,True,"SF starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Jadarian Price,anytime_td,0.5,Yes,0.23502192405968045,+325,,True,"teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SF,Kaelon Black,anytime_td,0.5,Yes,0.22298417194429476,+348,,True,"SF starting QB Out - starter unknown, NOT VERIFIED",False,2026-11-29T22:23:27+00:00,,False
+SEA@SF,SEA,Emanuel Wilson,anytime_td,0.5,Yes,0.26812166516667796,+273,,True,Out on ESPN - NO PROP,True,2026-11-29T22:23:27+00:00,,False

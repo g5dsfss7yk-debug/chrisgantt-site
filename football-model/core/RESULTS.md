@@ -182,3 +182,11 @@ FAIL: betting every winner loses in every college season 2021-26 (-1.1% to -4.8%
 vig on favorites eats the wins (Nov 28's +$10.26 was a good day). College games where the model picks the UNDERDOG
 are the one interesting group (+84.5% / +11.2%) but too few bets, and the early number uses median listed
 moneylines (can include stale prices) - treat as a bug until shown otherwise (rule 7f); tracked live.
+
+## Nov 29 2026 - RB rushing with a backup QB (Chris's read: a QB out lifts the run game)
+features(HP=4), RB/FB rushing-yards rows, backup = first-dropback starter with <4 earlier starts; test line = last-8 mean.
+| seasons | n backup | RB rush yds vs own avg | carries vs avg | Over hit (regular QB) |
+| 2014-19 | 524 | -0.8% | +0.7% | 36.6% (38.1%) |
+| 2020-26 | 645 | -2.4% | +0.3% | 36.9% (38.6%) |
+| 2024-26 | 207 | -5.1% | -0.4% | 39.1% (38.4%) |
+No lift in the history. Chris chose (option 3): with the starting QB Out, RB rushing Overs are allowed, rushing Unders NOT VERIFIED.
