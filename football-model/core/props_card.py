@@ -177,7 +177,10 @@ def main(week, card=None, games=None):
                 flags.append(f'{stt} on ESPN - NO PROP'); nv = True
             elif stt == 'Questionable':
                 flags.append('Questionable - NOT VERIFIED'); nv = True
-            if st in ('passing_yards', 'receiving_yards', 'receptions') and gf['qb'].get(team):
+            qbo = [v for v in gf['qb'].get(team, []) if v in ('QB Out', 'QB Doubtful', 'QB Injured')]
+            if qbo:   # rule 6(b), Chris Nov 29: listed starting QB Out -> EVERY prop on that team NOT VERIFIED (rushing too)
+                flags.append(f"{team} listed starting QB is {qbo[0][3:]} - starter unknown, ALL {team} props NOT VERIFIED"); nv = True
+            elif st in ('passing_yards', 'receiving_yards', 'receptions') and gf['qb'].get(team):
                 flags.append(f"{team} {', '.join(gf['qb'][team])} - NOT VERIFIED"); nv = True
             inh = (ko if st in ('receiving_yards', 'receptions', 'anytime_td') and pos in ('WR', 'TE', 'RB', 'FB') else []) + \
                   ([lead] if ro and st in ('rushing_yards', 'receiving_yards', 'receptions', 'anytime_td') and pos in ('RB', 'FB') else [])
