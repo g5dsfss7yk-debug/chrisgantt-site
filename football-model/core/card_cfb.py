@@ -198,7 +198,8 @@ def main(ids):
                    f"NOT a good bet at this price (DK needs {need:.0%}, model says {wp_:.0%})")
         print(f"  STRAIGHT-UP PICK  {wt} ({wml}) model chance {wp_:.0%}: {verdict}{dogflag}")
         k_ = len(tot_items)                                   # amendment 24/25: total printed after the slate median is known
-        tot_items.append(dict(pt=pt, tot=tot, ovo=ovo, uno=uno, eid=eid, kickoff=comp['date'], game=f'{an}@{hn}'))
+        tot_items.append(dict(pt=pt, tot=tot, ovo=ovo, uno=uno, eid=eid, kickoff=comp['date'], game=f'{an}@{hn}',
+                              sedge=abs(edge), stxt=f"{sp_team} {sp_line:+g} ({sp_price})", mlgood=(val >= 0.03), mltxt=f"{wt} ({wml})"))
         print(f"<<TOTAL_{k_}>>")
         # amendment 28: defense panel + defense-first live test
         for tm_, op_ in ((an, hn), (hn, an)):
@@ -264,7 +265,11 @@ def main(ids):
         lab = (f"LEAN (slate-centered, {'2+ pts' if abs(ce) >= 2 else 'under 2 pts'} off: {r_['p1'][0] / r_['p1'][1]:.1%} 2020-22 / "
                f"{r_['p2'][0] / r_['p2'][1]:.1%} 2023-26)")
         text = text.replace(f"<<TOTAL_{k_}>>", f"  TOTAL   {ou} {t['tot']:g} ({t['ovo'] if ou == 'Over' else t['uno']})  model {t['pt']:.1f}, "
-                                              f"slate gap {med:+.1f} -> edge {ce:+.1f}  {lab}")
+                                              f"slate gap {med:+.1f} -> edge {ce:+.1f}  {lab}\n"
+                                              f"  >> PLAY: " + (f"{t['stxt']} - spread, edge {t['sedge']:.1f}" if t['sedge'] >= abs(ce) else
+                                                                f"{ou} {t['tot']:g} ({t['ovo'] if ou == 'Over' else t['uno']}) - total, edge {abs(ce):.1f}")
+                                              + (f"; the moneyline {t['mltxt']} is also a good price by the model" if t['mlgood'] else '')
+                                              + "  [LEAN - nothing in college is proven]")
         bias['total'] += 1; bias['over'] += ou == 'Over'
         rows.append(dict(league='cfb', event=t['eid'], kickoff=t['kickoff'], game=t['game'], market='total', side=ou.lower(), pick=ou,
                          line=t['tot'], price=t['ovo'] if ou == 'Over' else t['uno'], label='LEAN', model=round(t['pt'], 2),

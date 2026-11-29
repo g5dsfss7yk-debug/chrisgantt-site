@@ -193,6 +193,17 @@ def main(week=None):
                                          ('df_total', dou.lower(), dou, tot, ovo if dou == 'Over' else uno, round(dt, 2))):
             rows.append(dict(league='nfl', event=e['id'], kickoff=comp['date'], game=f'{an}@{hn}', market=mk, side=sd2, pick=pk, line=ln,
                              price=pr_, label='DEFENSE-FIRST live test', model=ex, logged_at=now.isoformat(timespec='seconds'), result=None))
+        # PLAY: one bet per game (Chris, Nov 28: a pick on every game). Proven teaser leg first; else the bigger edge of spread
+        # vs total (both near -110); a moneyline is the play only if the model says the price is good AND it beats both edges.
+        dog_ = (hn, sp) if sp > 0 else (an, -sp)
+        if 1.5 <= dog_[1] <= 2.5:
+            play = f"TEASER LEG {dog_[0]} +{dog_[1]:g} -> +{dog_[1] + 6:g} (the only PROVEN bet)"
+        else:
+            cands = [(abs(edge), f"{spt} {spl:+g} ({spp}) - spread, edge {abs(edge):.1f}"), (abs(ce), f"{ou} {tot:g} ({ovo if ou == 'Over' else uno}) - total, edge {abs(ce):.1f}")]
+            play = max(cands)[1]
+            if val >= 0.03:
+                play += f"; the moneyline {wt} ({wml}) is also a good price by the model"
+        print(f"  >> PLAY: {play}  [LEAN unless it says PROVEN]")
         # teaser leg: dog +1.5..+2.5
         dog = (hn, sp) if sp > 0 else (an, -sp)
         tz = json.load(open(os.path.join(HERE, 'results', 'nfl_test.json')))['results']['T']
