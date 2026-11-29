@@ -114,7 +114,9 @@ def main(ids):
     T2 = json.load(open(os.path.join(HERE, 'results', 'cfb_test2_firstqb.json')))['results']
     rec = lambda k: f"tested {T2[k]['early'][0] / max(T2[k]['early'][1], 1):.1%} of {T2[k]['early'][1]} 2017-22 / {T2[k]['late'][0] / max(T2[k]['late'][1], 1):.1%} of {T2[k]['late'][1]} 2023-26"
     now = datetime.now(timezone.utc)
-    print(f"core COLLEGE card - {now:%Y-%m-%d %H:%M} UTC. DK lines from ESPN (DraftKings). No college pick passed with corrected data (amendment 23): every pick is a LEAN.")
+    print(f"core COLLEGE card - {now:%Y-%m-%d %H:%M} UTC. DK lines from ESPN (DraftKings).")
+    print("PROVEN TO MAKE MONEY: nothing in college. Every pick on this card is a LEAN - a pick, not a proven edge.")
+    print("STRAIGHT-UP PICKS: the model picks the winner right about 3 of 4 times, but betting every one at the moneyline lost (-1.2% / -3.1%).")
     print(f"** Ratings use play-by-play through 2026 week {lastwk} only (the free data has not added later weeks).")
     print(f"** In-season recalibration: margin {corr:+.2f} pts (from {ncorr} games this season), amendment 19.")
     print(f"** Spreads are CENTERED (amendment 29, Chris's call): the model's recent home lean of {smed:+.1f} pts vs DK is removed.")
@@ -190,8 +192,11 @@ def main(ids):
         print(f"  SPREAD  {sp_team} {sp_line:+g} ({sp_price})  model: {hn if pm > 0 else an} by {abs(pm):.1f}, centered edge {abs(edge):.1f}  {lab}")
         wt = hn if ph >= 0.5 else an; wp_ = max(ph, 1 - ph); wml = hml if ph >= 0.5 else aml
         val = wp_ - be(float(wml)) if wml else float('nan')
-        dogflag = ('  << MODEL PICKS THE UNDERDOG (college: 43-23 +84.5% / 23-21 +11.2% - too few bets, not proven)' if wml and float(wml) > 0 else '')
-        print(f"  WINNER  {wt} ({wml}) model chance {wp_:.0%}, value at DK price {val:+.0%}  LEAN (every winner at the ML: ROI -1.2% / -3.1%){dogflag}")
+        dogflag = ('  << model picks the UNDERDOG (college dogs: 43-23 / 23-21 in testing - too few bets, not proven)' if wml and float(wml) > 0 else '')
+        need = be(float(wml)) if wml else float('nan')
+        verdict = (f"good bet at this price by the model (needs {need:.0%}, value {val:+.0%}) - NOT proven" if val >= 0 else
+                   f"NOT a good bet at this price (DK needs {need:.0%}, model says {wp_:.0%})")
+        print(f"  STRAIGHT-UP PICK  {wt} ({wml}) model chance {wp_:.0%}: {verdict}{dogflag}")
         k_ = len(tot_items)                                   # amendment 24/25: total printed after the slate median is known
         tot_items.append(dict(pt=pt, tot=tot, ovo=ovo, uno=uno, eid=eid, kickoff=comp['date'], game=f'{an}@{hn}'))
         print(f"<<TOTAL_{k_}>>")

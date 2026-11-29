@@ -50,3 +50,5 @@ Betting work: football-model/core/HANDOFF.md (the old v3 README is retired). Sta
        same model with more variables.
    (h) Chris bets LIVE on DK after kickoff (Nov 28): never drop a game because it started - the cards keep in-progress
        games with a warning that the model is pregame only and its edge holds only at the pregame line.
+   (i) Don't mix "picks the winner" with "makes money" (Chris, Nov 28). Cards and answers say STRAIGHT-UP PICK with a price
+       verdict (good bet at this price or not), and lead with what is PROVEN to make money (today: only the NFL teaser leg).

@@ -74,7 +74,9 @@ def main(week=None):
     q = f'&week={week}&seasontype=2' if week else ''
     sb = get(f'{E}/scoreboard?limit=50{q}')
     now = datetime.now(timezone.utc)
-    print(f"core NFL card - {now:%Y-%m-%d %H:%M} UTC. DK lines/injuries/weather from ESPN. TESTED: teaser leg (dog +1.5..+2.5); everything else LEAN.")
+    print(f"core NFL card - {now:%Y-%m-%d %H:%M} UTC. DK lines/injuries/weather from ESPN.")
+    print("PROVEN TO MAKE MONEY: only the 6-pt teaser leg on dogs +1.5..+2.5 (76.5% / 77.1%, needs 73.9%). Everything else on this card is a LEAN - a pick, not a proven edge.")
+    print("STRAIGHT-UP PICKS: the model picks the winner right about 2 of 3 times, but betting every one at the moneyline lost (-3.5% / -1.9%).")
     print(f"** Ratings use play-by-play through 2026 week {lastwk}. Totals CENTERED (amendment 22/23): recent drift {tmed:+.1f} pts removed - Overs/Unders balanced.\n")
     rows, bias = [], dict(over=0, total=0, fav=0, spread=0, home=0)
     for e in sb.get('events', []):
@@ -164,9 +166,11 @@ def main(week=None):
         print(f"  SPREAD  {spt} {spl:+g} ({spp})  model: {hn if pm > 0 else an} by {abs(pm):.1f}, centered edge {abs(edge):.1f} (drift {smed:+.1f} removed)  LEAN ({rec(key)})")
         wt = hn if ph >= .5 else an; wp_ = max(ph, 1 - ph); wml = hml if ph >= .5 else aml
         val = wp_ - be(float(wml)) if wml else float('nan')
-        dogflag = '  << MODEL PICKS THE UNDERDOG (NFL: only 4-2 / 0-3 in testing - too few to judge)' if wml and float(wml) > 0 else ''
-        print(f"  WINNER  {wt} ({wml}) model chance {wp_:.0%}, value at DK price {val:+.0%}  LEAN (every winner at the ML: ROI -3.5% / -1.9%; "
-              f"value 3+: +13.9% / -11.0%){dogflag}")
+        dogflag = '  << model picks the UNDERDOG' if wml and float(wml) > 0 else ''
+        need = be(float(wml)) if wml else float('nan')
+        verdict = (f"good bet at this price by the model (needs {need:.0%}, value {val:+.0%}) - NOT proven" if val >= 0 else
+                   f"NOT a good bet at this price (DK needs {need:.0%}, model says {wp_:.0%})")
+        print(f"  STRAIGHT-UP PICK  {wt} ({wml}) model chance {wp_:.0%}: {verdict}{dogflag}")
         ce = (pt - tot) - tmed
         ou = 'Over' if ce > 0 else 'Under'
         BL = json.load(open(os.path.join(HERE, 'results', 'balance.json')))
