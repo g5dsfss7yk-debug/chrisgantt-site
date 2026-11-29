@@ -52,5 +52,5 @@ Betting work: football-model/core/HANDOFF.md (the old v3 README is retired). Sta
        games with a warning that the model is pregame only and its edge holds only at the pregame line.
    (i) Don't mix "picks the winner" with "makes money" (Chris, Nov 28). Cards and answers say STRAIGHT-UP PICK with a price
        verdict (good bet at this price or not), and lead with what is PROVEN to make money (today: only the NFL teaser leg).
-   (j) Every game gets ONE >> PLAY line (Chris, Nov 28: "not what the models are for" - no passes): the proven teaser leg if
-       there is one, else the bigger edge of the spread vs the total; a too-expensive moneyline is never a reason to pass.
+   (j) Every game gets a >> PLAY line with BOTH a spread and a total (Chris, Nov 28: no passes; Nov 29: "include spreads
+       with totals"), plus the proven teaser leg first when there is one; a too-expensive moneyline is never a reason to pass.

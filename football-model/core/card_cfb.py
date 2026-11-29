@@ -266,8 +266,8 @@ def main(ids):
                f"{r_['p2'][0] / r_['p2'][1]:.1%} 2023-26)")
         text = text.replace(f"<<TOTAL_{k_}>>", f"  TOTAL   {ou} {t['tot']:g} ({t['ovo'] if ou == 'Over' else t['uno']})  model {t['pt']:.1f}, "
                                               f"slate gap {med:+.1f} -> edge {ce:+.1f}  {lab}\n"
-                                              f"  >> PLAY: " + (f"{t['stxt']} - spread, edge {t['sedge']:.1f}" if t['sedge'] >= abs(ce) else
-                                                                f"{ou} {t['tot']:g} ({t['ovo'] if ou == 'Over' else t['uno']}) - total, edge {abs(ce):.1f}")
+                                              f"  >> PLAY: SPREAD {t['stxt']} edge {t['sedge']:.1f} | "
+                                              f"TOTAL {ou} {t['tot']:g} ({t['ovo'] if ou == 'Over' else t['uno']}) edge {abs(ce):.1f}"
                                               + (f"; the moneyline {t['mltxt']} is also a good price by the model" if t['mlgood'] else '')
                                               + "  [LEAN - nothing in college is proven]")
         bias['total'] += 1; bias['over'] += ou == 'Over'
