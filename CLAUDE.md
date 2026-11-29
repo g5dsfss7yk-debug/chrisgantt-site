@@ -5,6 +5,8 @@ Betting work: football-model/core/HANDOFF.md (the old v3 README is retired). Sta
 0. **NEVER OVERRIDE OR NARROW A RULE (Chris, Nov 29: "Do not override anything").** Apply every rule here exactly as
    written, in full, in code and in answers. Never decide a rule "doesn't apply" to some case (e.g. QB Out blocks only passing
    props) - if a rule seems unclear or not to fit, ASK Chris before giving the pick. When a check fails, the pick is NOT VERIFIED.
+   FOLLOW THE MODELS WE BUILT (Chris, Nov 29: "Quit trying to outsmart yourself"): picks and parlay legs come ONLY from card lines
+   with no NOT VERIFIED flag (>> PLAY, PROP PLAY, clean prop lines). No hand-picked legs, no workarounds, no own judgment on top.
 1. **No guessing, no assuming.** Every number (chance, price, payout, yards, record) must come
    from a tool's output (football-model/core/card_cfb.py, core/card_nfl.py, core/results/*) or a tested result, and say
    which. If no tool or test gives it, say "I don't know" - do not estimate, eyeball, or do
