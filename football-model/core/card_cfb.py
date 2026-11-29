@@ -190,7 +190,8 @@ def main(ids):
         print(f"  SPREAD  {sp_team} {sp_line:+g} ({sp_price})  model: {hn if pm > 0 else an} by {abs(pm):.1f}, centered edge {abs(edge):.1f}  {lab}")
         wt = hn if ph >= 0.5 else an; wp_ = max(ph, 1 - ph); wml = hml if ph >= 0.5 else aml
         val = wp_ - be(float(wml)) if wml else float('nan')
-        print(f"  WINNER  {wt} ({wml}) model chance {wp_:.0%}, value at DK price {val:+.0%}  LEAN ({rec('winner 3%+ value') if False else 'winner 3%+ value: ROI +19.8% / +0.7%, not proven'})")
+        dogflag = ('  << MODEL PICKS THE UNDERDOG (college: 43-23 +84.5% / 23-21 +11.2% - too few bets, not proven)' if wml and float(wml) > 0 else '')
+        print(f"  WINNER  {wt} ({wml}) model chance {wp_:.0%}, value at DK price {val:+.0%}  LEAN (every winner at the ML: ROI -1.2% / -3.1%){dogflag}")
         k_ = len(tot_items)                                   # amendment 24/25: total printed after the slate median is known
         tot_items.append(dict(pt=pt, tot=tot, ovo=ovo, uno=uno, eid=eid, kickoff=comp['date'], game=f'{an}@{hn}'))
         print(f"<<TOTAL_{k_}>>")

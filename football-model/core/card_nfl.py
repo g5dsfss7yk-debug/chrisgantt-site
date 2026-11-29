@@ -164,7 +164,9 @@ def main(week=None):
         print(f"  SPREAD  {spt} {spl:+g} ({spp})  model: {hn if pm > 0 else an} by {abs(pm):.1f}, centered edge {abs(edge):.1f} (drift {smed:+.1f} removed)  LEAN ({rec(key)})")
         wt = hn if ph >= .5 else an; wp_ = max(ph, 1 - ph); wml = hml if ph >= .5 else aml
         val = wp_ - be(float(wml)) if wml else float('nan')
-        print(f"  WINNER  {wt} ({wml}) model chance {wp_:.0%}, value at DK price {val:+.0%}  LEAN (winner 3%+ value: ROI -7.7% / +4.1%)")
+        dogflag = '  << MODEL PICKS THE UNDERDOG (NFL: only 4-2 / 0-3 in testing - too few to judge)' if wml and float(wml) > 0 else ''
+        print(f"  WINNER  {wt} ({wml}) model chance {wp_:.0%}, value at DK price {val:+.0%}  LEAN (every winner at the ML: ROI -3.5% / -1.9%; "
+              f"value 3+: +13.9% / -11.0%){dogflag}")
         ce = (pt - tot) - tmed
         ou = 'Over' if ce > 0 else 'Under'
         BL = json.load(open(os.path.join(HERE, 'results', 'balance.json')))
