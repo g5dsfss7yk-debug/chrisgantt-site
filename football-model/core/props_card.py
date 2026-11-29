@@ -254,7 +254,11 @@ def main(week, card=None, games=None):
             A['play'] = [(p_, s_) in key for p_, s_ in zip(A.player, A.stat)]
         os.makedirs(os.path.dirname(LOG), exist_ok=True)
         if os.path.exists(LOG):
-            old = pd.read_csv(LOG); old = old[~old.game.isin(set(A.game)) | old.logged_at.str[:10].ne(now.strftime('%Y-%m-%d'))]
+            old = pd.read_csv(LOG)
+            if 'exclude' in old:   # games Chris excluded from the model record stay excluded: never overwritten by a re-run
+                ex = set(old[old.exclude.fillna('').ne('') & old.logged_at.str[:10].eq(now.strftime('%Y-%m-%d'))].game)
+                A = A[~A.game.isin(ex)]
+            old = old[~old.game.isin(set(A.game)) | old.logged_at.str[:10].ne(now.strftime('%Y-%m-%d'))]
             A = pd.concat([old, A], ignore_index=True)
         A.to_csv(LOG, index=False)
 

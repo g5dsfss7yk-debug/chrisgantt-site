@@ -190,3 +190,7 @@ features(HP=4), RB/FB rushing-yards rows, backup = first-dropback starter with <
 | 2020-26 | 645 | -2.4% | +0.3% | 36.9% (38.6%) |
 | 2024-26 | 207 | -5.1% | -0.4% | 39.1% (38.4%) |
 No lift in the history. Chris chose (option 3): with the starting QB Out, RB rushing Overs are allowed, rushing Unders NOT VERIFIED.
+
+## Nov 29 2026 afternoon props/parlays EXCLUDED (Chris)
+The 3 afternoon parlays and every afternoon props_log row (NE@LAC, WAS@ARI, SEA@SF) are NOT counted in any model record:
+the legs broke rule 6(b) (QB-out props allowed by my code) and later rows were re-run in-game. Marked `exclude` in core/picks/props_log.csv.
