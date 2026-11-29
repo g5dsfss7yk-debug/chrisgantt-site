@@ -1,0 +1,192 @@
+core NFL PROPS card - 2026-11-29 20:46 UTC. Lines = DK main lines via ESPN. Every prop is a LEAN (DK's prices beat this model on 125 logged prices: Brier 0.2284 vs DK 0.2154).
+ESPN does not show DK's prop PRICES: bet a prop only if DK's price on your slip is BETTER than the fair price shown.
+
+NE@LAC  Sun 03:05 PM CT   [game flags: NE QB change]
+  >> PROP PLAY  Omarion Hampton (LAC) Under 63.5 rush yds: model 64%, fair price -181, projection 55.7  LEAN
+  >> PROP PLAY  Corey Kiner (NE) Under 27.5 rush yds: model 59%, fair price -144, projection 27.3  LEAN
+  all DK lines (model side, chance, fair price; * = NOT VERIFIED):
+     Rhamondre Stevenson      NE  anytime TD Yes     0.5   28%  fair  +258  proj   nan
+     Lan Larison              NE  anytime TD Yes     0.5   25%  fair  +304  proj   nan
+     Ladd McConkey            LAC anytime TD Yes     0.5   24%  fair  +310  proj   nan
+     DeMario Douglas          NE  anytime TD Yes     0.5   24%  fair  +319  proj   nan
+     Omarion Hampton          LAC anytime TD Yes     0.5   23%  fair  +330  proj   nan
+     Efton Chism III          NE  anytime TD Yes     0.5   22%  fair  +348  proj   nan
+     Kyle Williams            NE  anytime TD Yes     0.5   22%  fair  +353  proj   nan
+     Quentin Johnston         LAC anytime TD Yes     0.5   20%  fair  +398  proj   nan
+     Hunter Henry             NE  anytime TD Yes     0.5   19%  fair  +421  proj   nan
+     Mack Hollins             NE  anytime TD Yes     0.5   19%  fair  +426  proj   nan
+     Corey Kiner              NE  anytime TD Yes     0.5   18%  fair  +445  proj   nan
+     Eli Raridon              NE  anytime TD Yes     0.5   17%  fair  +472  proj   nan
+     David Njoku              LAC anytime TD Yes     0.5   17%  fair  +490  proj   nan
+     Kimani Vidal             LAC anytime TD Yes     0.5   17%  fair  +493  proj   nan
+     Derius Davis             LAC anytime TD Yes     0.5   16%  fair  +516  proj   nan
+     KeAndre Lambert-Smith    LAC anytime TD Yes     0.5   12%  fair  +741  proj   nan
+     Oronde Gadsden           LAC anytime TD Yes     0.5   12%  fair  +756  proj   nan
+     Scott Matlock            LAC anytime TD Yes     0.5    7%  fair +1346  proj   nan
+     Charlie Kolar            LAC anytime TD Yes     0.5    7%  fair +1402  proj   nan
+     Tre' Harris              LAC anytime TD Yes     0.5    7%  fair +1435  proj   nan
+     Reggie Gilliam           NE  anytime TD Yes     0.5    5%  fair +1829  proj   nan
+     Tommy DeVito             NE  anytime TD Yes     0.5    5%  fair +2002  proj   nan
+     Cameron Latu             NE  anytime TD Yes     0.5    5%  fair +2084  proj   nan
+   * Tommy DeVito             NE  pass yds   Under 173.5   96%  fair -2338  proj  48.2  NE QB change - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Quentin Johnston         LAC rec yds    Over   17.5   72%  fair  -253  proj  33.1  TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * DeMario Douglas          NE  rec yds    Over   26.5   66%  fair  -195  proj  42.9  NE QB change - NOT VERIFIED
+     Kimani Vidal             LAC rec yds    Under   9.5   62%  fair  -165  proj  10.5  CHANGE: DK line moved 7.5 -> 9.5
+   * Mack Hollins             NE  rec yds    Over   31.5   62%  fair  -164  proj  46.1  NE QB change - NOT VERIFIED; CHANGE: DK line moved 24.5 -> 31.5
+   * Hunter Henry             NE  rec yds    Over   26.5   62%  fair  -162  proj  38.5  NE QB change - NOT VERIFIED; CHANGE: DK line moved 22.5 -> 26.5
+     Tre' Harris              LAC rec yds    Over   25.5   62%  fair  -161  proj  36.9  CHANGE: DK line moved 18.5 -> 25.5
+     Omarion Hampton          LAC rec yds    Under   6.5   62%  fair  -160  proj   7.6
+   * Eli Raridon              NE  rec yds    Over   15.5   55%  fair  -121  proj  25.5  NE QB change - NOT VERIFIED; CHANGE: DK line moved 17.5 -> 15.5
+   * Efton Chism III          NE  rec yds    Over   13.5   53%  fair  -115  proj  21.1  NE QB change - NOT VERIFIED; CHANGE: DK line moved 10.5 -> 13.5
+   * Rhamondre Stevenson      NE  rec yds    Over   15.5   53%  fair  -113  proj  23.9  NE QB change - NOT VERIFIED; CHANGE: DK line moved 13.5 -> 15.5
+     Ladd McConkey            LAC rec yds    Over   35.5   53%  fair  -113  proj  42.9
+   * Kyle Williams            NE  rec yds    Over   11.5   51%  fair  -103  proj  16.2  NE QB change - NOT VERIFIED
+   * Mack Hollins             NE  receptions Over    2.5   71%  fair  -239  proj   3.8  NE QB change - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Hunter Henry             NE  receptions Over    2.5   65%  fair  -184  proj   3.3  NE QB change - NOT VERIFIED
+     Ladd McConkey            LAC receptions Under   3.5   61%  fair  -160  proj   3.1
+   * Efton Chism III          NE  receptions Over    1.5   59%  fair  -145  proj   2.0  NE QB change - NOT VERIFIED
+   * Rhamondre Stevenson      NE  receptions Under   2.5   57%  fair  -134  proj   2.4  NE QB change - NOT VERIFIED
+     Kimani Vidal             LAC receptions Under   1.5   57%  fair  -134  proj   1.5
+     Omarion Hampton          LAC receptions Under   1.5   55%  fair  -125  proj   1.6
+   * DeMario Douglas          NE  receptions Over    2.5   53%  fair  -112  proj   2.9  NE QB change - NOT VERIFIED
+     Tre' Harris              LAC receptions Over    2.5   53%  fair  -111  proj   2.8
+   * Kyle Williams            NE  receptions Under   0.5   51%  fair  -103  proj   0.6  NE QB change - NOT VERIFIED
+   * Eli Raridon              NE  receptions Under   1.5   51%  fair  -102  proj   1.8  NE QB change - NOT VERIFIED
+     Quentin Johnston         LAC receptions Under   1.5   50%  fair  -101  proj   1.9
+   * Tommy DeVito             NE  rush yds   Under  19.5   84%  fair  -532  proj   6.7  CHANGE: DK line moved 21.5 -> 19.5; ROLE CHECK: no carry in 33% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Rhamondre Stevenson      NE  rush yds   Under  50.5   75%  fair  -293  proj  36.6  TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+     Omarion Hampton          LAC rush yds   Under  63.5   64%  fair  -181  proj  55.7
+     Corey Kiner              NE  rush yds   Under  27.5   59%  fair  -144  proj  27.3
+     Kimani Vidal             LAC rush yds   Under  22.5   58%  fair  -137  proj  23.3  CHANGE: DK line moved 20.5 -> 22.5
+
+WAS@ARI  Sun 03:25 PM CT   [game flags: ARI QB Out, backup QB, QB change]
+  >> PROP PLAY  Rachaad White (WAS) Over 10.5 rush yds: model 67%, fair price -204, projection 28.4  LEAN  [CHANGE: DK line moved 14.5 -> 10.5]
+  >> PROP PLAY  Bam Knight (ARI) Under 29.5 rush yds: model 63%, fair price -173, projection 26.1  LEAN  [CHANGE: DK line moved 26.5 -> 29.5]
+  all DK lines (model side, chance, fair price; * = NOT VERIFIED):
+     Jacory Croskey-Merritt   WAS anytime TD Yes     0.5   33%  fair  +201  proj   nan
+     Stefon Diggs             WAS anytime TD Yes     0.5   32%  fair  +216  proj   nan
+     Rachaad White            WAS anytime TD Yes     0.5   26%  fair  +289  proj   nan
+     Trey McBride             ARI anytime TD Yes     0.5   25%  fair  +306  proj   nan
+     Ben Sinnott              WAS anytime TD Yes     0.5   24%  fair  +321  proj   nan
+     Antonio Williams         WAS anytime TD Yes     0.5   24%  fair  +322  proj   nan
+     Jayden Daniels           WAS anytime TD Yes     0.5   22%  fair  +357  proj   nan
+     Treylon Burks            WAS anytime TD Yes     0.5   21%  fair  +374  proj   nan
+     Van Jefferson            WAS anytime TD Yes     0.5   21%  fair  +386  proj   nan
+     Josh Johnson             ARI anytime TD Yes     0.5   18%  fair  +461  proj   nan
+     Tyler Allgeier           ARI anytime TD Yes     0.5   18%  fair  +461  proj   nan
+     Simi Fehoko              ARI anytime TD Yes     0.5   17%  fair  +472  proj   nan
+     Chig Okonkwo             WAS anytime TD Yes     0.5   17%  fair  +475  proj   nan
+     Luke McCaffrey           WAS anytime TD Yes     0.5   16%  fair  +536  proj   nan
+     Bam Knight               ARI anytime TD Yes     0.5   15%  fair  +577  proj   nan
+     John Bates               WAS anytime TD Yes     0.5   13%  fair  +657  proj   nan
+     Teagan Quitoriano        ARI anytime TD Yes     0.5   13%  fair  +683  proj   nan
+     Elijah Higgins           ARI anytime TD Yes     0.5   11%  fair  +801  proj   nan
+     Hunter Long              ARI anytime TD Yes     0.5   10%  fair  +856  proj   nan
+     Colson Yankoff           WAS anytime TD Yes     0.5    7%  fair +1314  proj   nan
+     Austin Ekeler            WAS anytime TD Yes     0.5    6%  fair +1523  proj   nan
+     Zay Jones                ARI anytime TD Yes     0.5    5%  fair +2060  proj   nan
+     Devin Duvernay           ARI anytime TD Yes     0.5    5%  fair +2060  proj   nan
+     Harrison Wallace III     ARI anytime TD Yes     0.5    5%  fair +2060  proj   nan
+     Reggie Virgil            ARI anytime TD Yes     0.5    5%  fair +2060  proj   nan
+     Evan Hull                ARI anytime TD Yes     0.5    5%  fair +2076  proj   nan
+   * Josh Johnson             ARI pass yds   Under 176.5   67%  fair  -208  proj 130.0  ARI QB Out, backup QB, QB change - NOT VERIFIED; CHANGE: DK line moved 163.5 -> 176.5; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+     Jayden Daniels           WAS pass yds   Over  232.5   53%  fair  -111  proj 235.6  CHANGE: DK line moved 220.5 -> 232.5
+   * Simi Fehoko              ARI rec yds    Under  20.5   91%  fair -1044  proj   4.5  ARI QB Out, backup QB, QB change - NOT VERIFIED; ROLE CHECK: no target in 64% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Harrison Wallace III     ARI rec yds    Under  26.5   65%  fair  -185  proj  22.8  ARI QB Out, backup QB, QB change - NOT VERIFIED; CHANGE: DK line moved 21.5 -> 26.5; ROLE CHECK: no target in 33% of games - NOT VERIFIED
+     Austin Ekeler            WAS rec yds    Under   9.5   61%  fair  -154  proj  12.0
+   * Tyler Allgeier           ARI rec yds    Under   7.5   60%  fair  -153  proj   9.6  ARI QB Out, backup QB, QB change - NOT VERIFIED; CHANGE: DK line moved 5.5 -> 7.5
+   * Bam Knight               ARI rec yds    Under   6.5   59%  fair  -143  proj   9.5  ARI QB Out, backup QB, QB change - NOT VERIFIED; ROLE CHECK: no target in 29% of games - NOT VERIFIED
+   * Trey McBride             ARI rec yds    Under  63.5   58%  fair  -139  proj  61.7  ARI QB Out, backup QB, QB change - NOT VERIFIED; CHANGE: DK line moved 58.5 -> 63.5
+     Jacory Croskey-Merritt   WAS rec yds    Under   5.5   58%  fair  -137  proj   8.9
+     Treylon Burks            WAS rec yds    Over   25.5   58%  fair  -136  proj  33.9  CHANGE: DK line moved 22.5 -> 25.5
+     Stefon Diggs             WAS rec yds    Over   43.5   52%  fair  -110  proj  51.8  CHANGE: DK line moved 41.5 -> 43.5
+   * Elijah Higgins           ARI rec yds    Over    9.5   52%  fair  -108  proj  14.0  ARI QB Out, backup QB, QB change - NOT VERIFIED; ROLE CHECK: no target in 27% of games - NOT VERIFIED
+     Chig Okonkwo             WAS rec yds    Under  37.5   52%  fair  -108  proj  41.0
+     Antonio Williams         WAS rec yds    Under  47.5   51%  fair  -106  proj  52.3  CHANGE: DK line moved 42.5 -> 47.5
+   * Zay Jones                ARI rec yds    Under  12.5   51%  fair  -103  proj  16.5  ARI QB Out, backup QB, QB change - NOT VERIFIED
+   * Simi Fehoko              ARI receptions Under   1.5   97%  fair -3598  proj   0.4  ARI QB Out, backup QB, QB change - NOT VERIFIED; ROLE CHECK: no target in 64% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Zay Jones                ARI receptions Under   1.5   71%  fair  -239  proj   1.0  ARI QB Out, backup QB, QB change - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Harrison Wallace III     ARI receptions Under   2.5   69%  fair  -224  proj   1.8  ARI QB Out, backup QB, QB change - NOT VERIFIED; ROLE CHECK: no target in 33% of games - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Bam Knight               ARI receptions Under   1.5   65%  fair  -184  proj   1.2  ARI QB Out, backup QB, QB change - NOT VERIFIED; ROLE CHECK: no target in 29% of games - NOT VERIFIED
+     Jacory Croskey-Merritt   WAS receptions Over    0.5   62%  fair  -162  proj   0.9
+     Treylon Burks            WAS receptions Over    1.5   58%  fair  -140  proj   2.0
+     Austin Ekeler            WAS receptions Over    1.5   58%  fair  -138  proj   1.9
+     Antonio Williams         WAS receptions Over    3.5   56%  fair  -129  proj   4.1
+   * Tyler Allgeier           ARI receptions Under   1.5   56%  fair  -128  proj   1.5  ARI QB Out, backup QB, QB change - NOT VERIFIED
+     Stefon Diggs             WAS receptions Under   4.5   56%  fair  -127  proj   4.4
+   * Trey McBride             ARI receptions Under   7.5   55%  fair  -121  proj   7.4  ARI QB Out, backup QB, QB change - NOT VERIFIED
+   * Elijah Higgins           ARI receptions Under   1.5   54%  fair  -118  proj   1.7  ARI QB Out, backup QB, QB change - NOT VERIFIED; ROLE CHECK: no target in 27% of games - NOT VERIFIED
+     Chig Okonkwo             WAS receptions Over    3.5   52%  fair  -110  proj   3.9
+     Rachaad White            WAS rush yds   Over   10.5   67%  fair  -204  proj  28.4  CHANGE: DK line moved 14.5 -> 10.5
+     Jacory Croskey-Merritt   WAS rush yds   Under  55.5   65%  fair  -187  proj  48.2  CHANGE: DK line moved 52.5 -> 55.5
+     Bam Knight               ARI rush yds   Under  29.5   63%  fair  -173  proj  26.1  CHANGE: DK line moved 26.5 -> 29.5
+     Josh Johnson             ARI rush yds   Under  12.5   61%  fair  -155  proj  11.7
+     Austin Ekeler            WAS rush yds   Under  19.5   54%  fair  -116  proj  23.2  CHANGE: DK line moved 24.5 -> 19.5
+     Jayden Daniels           WAS rush yds   Under  31.5   52%  fair  -107  proj  34.2
+
+SEA@SF  Sun 03:25 PM CT   [game flags: BAD WEATHER - pass/rec/receptions Overs NOT VERIFIED; SF QB Out; SEA QB change]
+  >> PROP PLAY  Deebo Samuel Sr. (SF) Over 9.5 rush yds: model 65%, fair price -186, projection 23.2  LEAN  [CHANGE: DK line moved 6.5 -> 9.5]
+  >> PROP PLAY  Sam Darnold (SEA) Over 5.5 rush yds: model 64%, fair price -178, projection 12.8  LEAN
+  all DK lines (model side, chance, fair price; * = NOT VERIFIED):
+     Christian McCaffrey      SF  anytime TD Yes     0.5   34%  fair  +191  proj   nan
+     Jaxon Smith-Njigba       SEA anytime TD Yes     0.5   34%  fair  +193  proj   nan
+   * Zach Charbonnet          SEA anytime TD Yes     0.5   28%  fair  +256  proj   nan  teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED
+     Mike Evans               SF  anytime TD Yes     0.5   28%  fair  +258  proj   nan
+     Cooper Kupp              SEA anytime TD Yes     0.5   28%  fair  +262  proj   nan
+     George Kittle            SF  anytime TD Yes     0.5   26%  fair  +286  proj   nan
+     Deebo Samuel Sr.         SF  anytime TD Yes     0.5   26%  fair  +291  proj   nan
+     AJ Barner                SEA anytime TD Yes     0.5   24%  fair  +323  proj   nan
+   * Jadarian Price           SEA anytime TD Yes     0.5   24%  fair  +325  proj   nan  teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED
+     Kaelon Black             SF  anytime TD Yes     0.5   22%  fair  +348  proj   nan
+     Tory Horton              SEA anytime TD Yes     0.5   20%  fair  +402  proj   nan
+     Kyle Juszczyk            SF  anytime TD Yes     0.5   19%  fair  +437  proj   nan
+     Demarcus Robinson        SF  anytime TD Yes     0.5   17%  fair  +474  proj   nan
+     Rashid Shaheed           SEA anytime TD Yes     0.5   16%  fair  +508  proj   nan
+     Eric Saubert             SEA anytime TD Yes     0.5   13%  fair  +671  proj   nan
+     Keenan Allen             SF  anytime TD Yes     0.5   12%  fair  +748  proj   nan
+     Luke Farrell             SF  anytime TD Yes     0.5    6%  fair +1444  proj   nan
+     Sam Darnold              SEA anytime TD Yes     0.5    6%  fair +1649  proj   nan
+     Nick Kallerup            SEA anytime TD Yes     0.5    6%  fair +1664  proj   nan
+   * Velus Jones Jr.          SEA anytime TD Yes     0.5    5%  fair +1722  proj   nan  teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED
+   * Brady Russell            SEA anytime TD Yes     0.5    5%  fair +1722  proj   nan  teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED
+     Mac Jones                SF  anytime TD Yes     0.5    5%  fair +1833  proj   nan
+     Jordan James             SF  anytime TD Yes     0.5    5%  fair +1956  proj   nan
+     Jacob Cowing             SF  anytime TD Yes     0.5    5%  fair +2020  proj   nan
+     Brayden Willis           SF  anytime TD Yes     0.5    5%  fair +2091  proj   nan
+   * Mac Jones                SF  pass yds   Under 207.5   95%  fair -2020  proj  69.8  SF QB Out - NOT VERIFIED; CHANGE: DK line moved 214.5 -> 207.5; ROLE CHECK: projection 69.8 vs 1.7/game this season - NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Tory Horton              SEA rec yds    Over    0.5   77%  fair  -333  proj  13.0  SEA QB change - NOT VERIFIED; CHANGE: DK line moved 4.5 -> 0.5; ROLE CHECK: no target in 33% of games - NOT VERIFIED; bad weather - Over NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Zach Charbonnet          SEA rec yds    Under   8.5   64%  fair  -174  proj   8.5  SEA QB change - NOT VERIFIED; teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED; ROLE CHECK: projection 8.5 vs 5.0/game this season - NOT VERIFIED; ROLE CHECK: no target in 33% of games - NOT VERIFIED
+   * Christian McCaffrey      SF  rec yds    Over   29.5   63%  fair  -172  proj  44.3  SF QB Out - NOT VERIFIED; bad weather - Over NOT VERIFIED
+   * Keenan Allen             SF  rec yds    Over   26.5   61%  fair  -158  proj  38.1  SF QB Out - NOT VERIFIED; CHANGE: DK line moved 23.5 -> 26.5; bad weather - Over NOT VERIFIED
+   * Jadarian Price           SEA rec yds    Over    8.5   59%  fair  -143  proj  16.3  SEA QB change - NOT VERIFIED; teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED; bad weather - Over NOT VERIFIED
+   * Rashid Shaheed           SEA rec yds    Under  18.5   55%  fair  -123  proj  21.2  SEA QB change - NOT VERIFIED
+   * AJ Barner                SEA rec yds    Under  19.5   55%  fair  -122  proj  22.5  SEA QB change - NOT VERIFIED; CHANGE: DK line moved 23.5 -> 19.5
+   * Mike Evans               SF  rec yds    Over   50.5   55%  fair  -121  proj  63.2  SF QB Out - NOT VERIFIED; CHANGE: DK line moved 56.5 -> 50.5; bad weather - Over NOT VERIFIED
+   * George Kittle            SF  rec yds    Over   44.5   53%  fair  -114  proj  54.0  SF QB Out - NOT VERIFIED; CHANGE: DK line moved 48.5 -> 44.5; bad weather - Over NOT VERIFIED
+   * Cooper Kupp              SEA rec yds    Under  21.5   53%  fair  -113  proj  26.5  SEA QB change - NOT VERIFIED
+   * Kyle Juszczyk            SF  rec yds    Under   0.5   51%  fair  -105  proj   8.2  SF QB Out - NOT VERIFIED; ROLE CHECK: no target in 33% of games - NOT VERIFIED
+   * Jaxon Smith-Njigba       SEA rec yds    Over   96.5   51%  fair  -102  proj 111.1  SEA QB change - NOT VERIFIED; CHANGE: DK line moved 98.5 -> 96.5; bad weather - Over NOT VERIFIED
+   * Deebo Samuel Sr.         SF  rec yds    Under  22.5   50%  fair  -101  proj  30.5  SF QB Out - NOT VERIFIED; CHANGE: DK line moved 24.5 -> 22.5
+   * Keenan Allen             SF  receptions Over    2.5   74%  fair  -283  proj   4.2  SF QB Out - NOT VERIFIED; bad weather - Over NOT VERIFIED; TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Kyle Juszczyk            SF  receptions Over    0.5   66%  fair  -193  proj   1.1  SF QB Out - NOT VERIFIED; ROLE CHECK: no target in 33% of games - NOT VERIFIED; bad weather - Over NOT VERIFIED
+   * Tory Horton              SEA receptions Over    0.5   66%  fair  -193  proj   1.2  SEA QB change - NOT VERIFIED; ROLE CHECK: no target in 33% of games - NOT VERIFIED; bad weather - Over NOT VERIFIED
+   * Christian McCaffrey      SF  receptions Under   4.5   64%  fair  -181  proj   3.9  SF QB Out - NOT VERIFIED
+   * Rashid Shaheed           SEA receptions Over    1.5   63%  fair  -168  proj   2.2  SEA QB change - NOT VERIFIED; bad weather - Over NOT VERIFIED
+   * Cooper Kupp              SEA receptions Under   2.5   61%  fair  -157  proj   2.3  SEA QB change - NOT VERIFIED
+   * Jadarian Price           SEA receptions Over    1.5   57%  fair  -134  proj   1.9  SEA QB change - NOT VERIFIED; teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED; bad weather - Over NOT VERIFIED
+   * Zach Charbonnet          SEA receptions Under   1.5   57%  fair  -131  proj   1.5  SEA QB change - NOT VERIFIED; teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED; ROLE CHECK: no target in 33% of games - NOT VERIFIED
+   * Mike Evans               SF  receptions Over    3.5   56%  fair  -126  proj   4.1  SF QB Out - NOT VERIFIED; bad weather - Over NOT VERIFIED
+   * Deebo Samuel Sr.         SF  receptions Over    2.5   53%  fair  -112  proj   2.9  SF QB Out - NOT VERIFIED; bad weather - Over NOT VERIFIED
+   * Jaxon Smith-Njigba       SEA receptions Under   7.5   52%  fair  -109  proj   7.7  SEA QB change - NOT VERIFIED
+   * George Kittle            SF  receptions Under   4.5   52%  fair  -106  proj   4.7  SF QB Out - NOT VERIFIED
+   * AJ Barner                SEA receptions Over    2.5   51%  fair  -105  proj   2.8  SEA QB change - NOT VERIFIED; bad weather - Over NOT VERIFIED
+   * Mac Jones                SF  rush yds   Under   6.5   94%  fair -1508  proj   1.1  TOO GOOD TO BE TRUE (15+ pts over -110 break-even) - NOT VERIFIED
+   * Jadarian Price           SEA rush yds   Over   27.5   65%  fair  -188  proj  41.8  teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED
+     Deebo Samuel Sr.         SF  rush yds   Over    9.5   65%  fair  -186  proj  23.2  CHANGE: DK line moved 6.5 -> 9.5
+     Kaelon Black             SF  rush yds   Over   22.5   64%  fair  -182  proj  33.5
+     Sam Darnold              SEA rush yds   Over    5.5   64%  fair  -178  proj  12.8
+   * Zach Charbonnet          SEA rush yds   Over   53.5   63%  fair  -174  proj  77.7  teammate out (emanuel wilson) - may inherit targets/carries, NOT VERIFIED; CHANGE: DK line moved 58.5 -> 53.5
+     Christian McCaffrey      SF  rush yds   Under  52.5   55%  fair  -121  proj  54.1  CHANGE: DK line moved 54.5 -> 52.5
+
+BIAS CHECK (rule 7b): model side is Over on 46% of 98 DK prop lines
+PROP PLAYS: 6 - 3 Overs / 3 Unders
