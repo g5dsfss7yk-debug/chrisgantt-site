@@ -333,3 +333,8 @@ early/late periods, freeze, checks a-k).
     kept the current spreads.) College card spreads: ROLLING-centered (amendment-26 tie-break: higher combined hit,
     51.9% / 52.7%, home 47% / 48%; slate version 51.8% / 51.9%). Center = median of (model margin - line margin) over
     the last 400 games of this season (DK lines), with the current in-season recalibration.
+30. (Nov 28, Chris: "add last 3 games defense to the panel". Display only - no pick changes.) The defense panel adds
+    each defense's LAST 3 GAMES this season (raw per-game numbers, NOT opponent-adjusted): pass EPA allowed, rush EPA
+    allowed, sack rate forced, takeaways per game, big plays allowed; ranked among the same teams, a last-3 composite
+    rank, and a TREND tag when the last-3 composite rank is far from the season composite rank (college 25+ ranks,
+    NFL 6+): IMPROVING / SLIPPING. The defense-first model still uses the season ratings (amendment 28 unchanged).

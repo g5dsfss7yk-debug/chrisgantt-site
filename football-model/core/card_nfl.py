@@ -66,6 +66,7 @@ def main(week=None):
     H, bm, bt, sd, tmed, smed = model()
     R, lastwk = live_ratings(H)
     DD, DR, DO = defense.build(R, sorted(R['pass_epa'][1].index))   # amendment 28
+    A3, R3 = defense.last3(nfl.team_games([2026]), list(DD.index), 2026)   # amendment 30: last 3 games
     T = json.load(open(os.path.join(HERE, 'results', 'nfl_test.json')))['results']
     rec = lambda k: f"tested {T[k]['early'][0] / max(T[k]['early'][1], 1):.1%} of {T[k]['early'][1]} 2011-17 / {T[k]['late'][0] / max(T[k]['late'][1], 1):.1%} of {T[k]['late'][1]} 2018-26"
     D = depth_now()
@@ -174,6 +175,8 @@ def main(week=None):
         for tm_, op_ in ((an, hn), (hn, an)):
             if tm_ in DD.index and op_ in DD.index:
                 for ln_ in defense.panel(tm_, op_, DD, DR, DO):
+                    print('  ' + ln_)
+                for ln_ in defense.panel_last3(tm_, A3, R3, DR, 6):
                     print('  ' + ln_)
         dm, dt = defense.defense_first(hn, an, -sp, tot, DD)
         ds_t, ds_l, ds_p = (hn, sp, hsp) if dm > -sp else (an, -sp, asp)

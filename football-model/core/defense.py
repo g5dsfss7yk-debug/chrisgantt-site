@@ -41,3 +41,44 @@ def defense_first(home, away, line_margin, line_total, D):
     """line_margin = home margin implied by the DK spread; returns (margin, total)."""
     ch, ca = D.loc[home, 'composite'], D.loc[away, 'composite']
     return line_margin + K_MARGIN * (ch - ca), line_total - K_TOTAL * (ch + ca)
+
+
+L3 = [('pass D', 'pass_epa', -1), ('run D', 'rush_epa', -1), ('pass rush', 'sack_rate', 1), ('takeaways', 'turnovers', 1),
+      ('big plays allowed', 'explosive', -1)]
+
+
+def last3(tg, teams, season):
+    """Each defense's last 3 games this season (raw, not opponent-adjusted). tg = team-games (offense rows with defteam)."""
+    x = tg[tg.season == season].copy()
+    datecol = 'date' if 'date' in x else 'week'
+    x = x.sort_values(datecol)
+    x = x.groupby('defteam').tail(3)
+    agg = x.groupby('defteam').agg(pass_epa=('pass_epa', 'mean'), rush_epa=('rush_epa', 'mean'), sack_rate=('sack_rate', 'mean'),
+                                   turnovers=('turnovers', 'mean'), explosive=('explosive', 'mean'), n=('turnovers', 'size'))
+    t = pd.Index([z for z in teams if z in agg.index])
+    a = agg.reindex(t)
+    S = pd.DataFrame(index=t)
+    for lab, s, sign in L3:
+        S[lab] = sign * a[s]
+    Z = (S - S.mean()) / S.std(ddof=0)
+    S['composite'] = Z.mean(axis=1)
+    Rk = S.rank(ascending=False, method='min')
+    return a, Rk
+
+
+def panel_last3(team, A3, R3, Rk_season, gap):
+    if team not in A3.index:
+        return []
+    a, r = A3.loc[team], R3.loc[team]
+    n = len(A3)
+    line = (f"  last {int(a.n)} games: pass EPA allowed {a.pass_epa:+.2f} (rank {int(r['pass D'])}), rush EPA allowed {a.rush_epa:+.2f} "
+            f"(rank {int(r['run D'])}), sacks on {a.sack_rate:.0%} of dropbacks (rank {int(r['pass rush'])}), takeaways {a.turnovers:.1f}/game "
+            f"(rank {int(r['takeaways'])}), big plays {a.explosive:.0%} (rank {int(r['big plays allowed'])}) | last-3 rank {int(r['composite'])} of {n}")
+    out = [line]
+    if team in Rk_season.index:
+        d = int(Rk_season.loc[team, 'composite']) - int(r['composite'])
+        if d >= gap:
+            out.append(f"  TREND: {team} defense IMPROVING (season rank {int(Rk_season.loc[team, 'composite'])} -> last 3 rank {int(r['composite'])})")
+        elif d <= -gap:
+            out.append(f"  TREND: {team} defense SLIPPING (season rank {int(Rk_season.loc[team, 'composite'])} -> last 3 rank {int(r['composite'])})")
+    return out

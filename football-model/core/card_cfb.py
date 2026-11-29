@@ -109,6 +109,7 @@ def main(ids):
     R, lastwk = live_ratings(H)
     tal = data.cfb_talent([2026]).set_index('team').talent
     DD, DR, DO = defense.build(R, list(tal.index))              # amendment 28: FBS teams
+    A3, R3 = defense.last3(cfb.team_games([2026]), list(DD.index), 2026)   # amendment 30: last 3 games
     th = data.cfb_team_home().dropna(subset=['tlat']).drop_duplicates('team').set_index('team')
     T2 = json.load(open(os.path.join(HERE, 'results', 'cfb_test2_firstqb.json')))['results']
     rec = lambda k: f"tested {T2[k]['early'][0] / max(T2[k]['early'][1], 1):.1%} of {T2[k]['early'][1]} 2017-22 / {T2[k]['late'][0] / max(T2[k]['late'][1], 1):.1%} of {T2[k]['late'][1]} 2023-26"
@@ -197,6 +198,8 @@ def main(ids):
         for tm_, op_ in ((an, hn), (hn, an)):
             if tm_ in DD.index and op_ in DD.index:
                 for ln_ in defense.panel(tm_, op_, DD, DR, DO):
+                    print('  ' + ln_)
+                for ln_ in defense.panel_last3(tm_, A3, R3, DR, 25):
                     print('  ' + ln_)
         if hn in DD.index and an in DD.index:
             dm, dt = defense.defense_first(hn, an, -sp, tot, DD)
