@@ -147,26 +147,26 @@ cfb,401862839,2026-11-28T20:30Z,Tulane@South Florida,total,under,Under,45.5,-112
 cfb,401864550,2026-11-28T20:30Z,UTEP@Northern Illinois,total,over,Over,50.5,-115.0,LEAN,55.43,2026-11-28T22:08:41+00:00,win
 cfb,401866475,2026-11-28T20:30Z,Massachusetts@Bowling Green,total,over,Over,39.5,-110.0,LEAN,43.34,2026-11-28T22:08:41+00:00,loss
 cfb,401871062,2026-11-28T20:30Z,Jacksonville State@Delaware,total,under,Under,57.5,-108.0,LEAN,59.17,2026-11-28T22:08:41+00:00,win
-cfb,401858316,2026-11-28T20:30Z,SMU@Stanford,df_spread,home,Stanford,7.0,-105.0,DEFENSE-FIRST live test,-4.67,2026-11-28T23:58:23+00:00,
-cfb,401858316,2026-11-28T20:30Z,SMU@Stanford,df_total,over,Over,59.5,-112.0,DEFENSE-FIRST live test,61.39,2026-11-28T23:58:23+00:00,
-cfb,401858316,2026-11-28T20:30Z,SMU@Stanford,spread,away,SMU,-7.0,-115.0,LEAN,-6.81,2026-11-28T23:58:23+00:00,
-cfb,401858316,2026-11-28T20:30Z,SMU@Stanford,winner,away,SMU,,-285.0,LEAN,0.67,2026-11-28T23:58:23+00:00,
+cfb,401858316,2026-11-28T20:30Z,SMU@Stanford,df_spread,home,Stanford,7.0,-105.0,DEFENSE-FIRST live test,-4.67,2026-11-28T23:58:23+00:00,win
+cfb,401858316,2026-11-28T20:30Z,SMU@Stanford,df_total,over,Over,59.5,-112.0,DEFENSE-FIRST live test,61.39,2026-11-28T23:58:23+00:00,win
+cfb,401858316,2026-11-28T20:30Z,SMU@Stanford,spread,away,SMU,-7.0,-115.0,LEAN,-6.81,2026-11-28T23:58:23+00:00,loss
+cfb,401858316,2026-11-28T20:30Z,SMU@Stanford,winner,away,SMU,,-285.0,LEAN,0.67,2026-11-28T23:58:23+00:00,loss
 cfb,401858539,2026-11-28T20:30Z,Penn State@Maryland,df_spread,away,Penn State,-9.5,-112.0,DEFENSE-FIRST live test,-11.02,2026-11-28T23:58:23+00:00,loss
 cfb,401858539,2026-11-28T20:30Z,Penn State@Maryland,df_total,over,Over,47.5,-112.0,DEFENSE-FIRST live test,47.6,2026-11-28T23:58:23+00:00,win
 cfb,401858539,2026-11-28T20:30Z,Penn State@Maryland,spread,home,Maryland,9.5,-108.0,LEAN,-8.25,2026-11-28T23:58:23+00:00,win
 cfb,401858539,2026-11-28T20:30Z,Penn State@Maryland,winner,away,Penn State,,-340.0,LEAN,0.703,2026-11-28T23:58:23+00:00,win
-cfb,401862843,2026-11-28T21:00Z,UAB@North Texas,df_spread,away,UAB,3.0,-115.0,DEFENSE-FIRST live test,-2.56,2026-11-28T23:58:23+00:00,
-cfb,401862843,2026-11-28T21:00Z,UAB@North Texas,df_total,under,Under,45.5,-118.0,DEFENSE-FIRST live test,43.62,2026-11-28T23:58:23+00:00,
-cfb,401862843,2026-11-28T21:00Z,UAB@North Texas,spread,home,North Texas,-3.0,-105.0,LEAN,3.82,2026-11-28T23:58:23+00:00,
-cfb,401862843,2026-11-28T21:00Z,UAB@North Texas,winner,home,North Texas,,-148.0,LEAN,0.597,2026-11-28T23:58:23+00:00,
-cfb,401856763,2026-11-28T21:15Z,Oklahoma@Missouri,df_spread,away,Oklahoma,-1.5,102.0,DEFENSE-FIRST live test,-3.39,2026-11-28T23:58:23+00:00,
-cfb,401856763,2026-11-28T21:15Z,Oklahoma@Missouri,df_total,under,Under,42.5,-112.0,DEFENSE-FIRST live test,40.02,2026-11-28T23:58:23+00:00,
-cfb,401856763,2026-11-28T21:15Z,Oklahoma@Missouri,spread,home,Missouri,1.5,-122.0,LEAN,-0.38,2026-11-28T23:58:23+00:00,
-cfb,401856763,2026-11-28T21:15Z,Oklahoma@Missouri,winner,away,Oklahoma,,-112.0,LEAN,0.51,2026-11-28T23:58:23+00:00,
-cfb,401858542,2026-11-28T21:15Z,Michigan State@Rutgers,df_spread,away,Michigan State,-2.5,-108.0,DEFENSE-FIRST live test,-6.61,2026-11-28T23:58:23+00:00,
-cfb,401858542,2026-11-28T21:15Z,Michigan State@Rutgers,df_total,over,Over,45.5,-105.0,DEFENSE-FIRST live test,48.84,2026-11-28T23:58:23+00:00,
-cfb,401858542,2026-11-28T21:15Z,Michigan State@Rutgers,spread,home,Rutgers,2.5,-112.0,LEAN,-1.37,2026-11-28T23:58:23+00:00,
-cfb,401858542,2026-11-28T21:15Z,Michigan State@Rutgers,winner,away,Michigan State,,-130.0,LEAN,0.535,2026-11-28T23:58:23+00:00,
+cfb,401862843,2026-11-28T21:00Z,UAB@North Texas,df_spread,away,UAB,3.0,-115.0,DEFENSE-FIRST live test,-2.56,2026-11-28T23:58:23+00:00,loss
+cfb,401862843,2026-11-28T21:00Z,UAB@North Texas,df_total,under,Under,45.5,-118.0,DEFENSE-FIRST live test,43.62,2026-11-28T23:58:23+00:00,win
+cfb,401862843,2026-11-28T21:00Z,UAB@North Texas,spread,home,North Texas,-3.0,-105.0,LEAN,3.82,2026-11-28T23:58:23+00:00,win
+cfb,401862843,2026-11-28T21:00Z,UAB@North Texas,winner,home,North Texas,,-148.0,LEAN,0.597,2026-11-28T23:58:23+00:00,win
+cfb,401856763,2026-11-28T21:15Z,Oklahoma@Missouri,df_spread,away,Oklahoma,-1.5,102.0,DEFENSE-FIRST live test,-3.39,2026-11-28T23:58:23+00:00,win
+cfb,401856763,2026-11-28T21:15Z,Oklahoma@Missouri,df_total,under,Under,42.5,-112.0,DEFENSE-FIRST live test,40.02,2026-11-28T23:58:23+00:00,loss
+cfb,401856763,2026-11-28T21:15Z,Oklahoma@Missouri,spread,home,Missouri,1.5,-122.0,LEAN,-0.38,2026-11-28T23:58:23+00:00,loss
+cfb,401856763,2026-11-28T21:15Z,Oklahoma@Missouri,winner,away,Oklahoma,,-112.0,LEAN,0.51,2026-11-28T23:58:23+00:00,win
+cfb,401858542,2026-11-28T21:15Z,Michigan State@Rutgers,df_spread,away,Michigan State,-2.5,-108.0,DEFENSE-FIRST live test,-6.61,2026-11-28T23:58:23+00:00,win
+cfb,401858542,2026-11-28T21:15Z,Michigan State@Rutgers,df_total,over,Over,45.5,-105.0,DEFENSE-FIRST live test,48.84,2026-11-28T23:58:23+00:00,win
+cfb,401858542,2026-11-28T21:15Z,Michigan State@Rutgers,spread,home,Rutgers,2.5,-112.0,LEAN,-1.37,2026-11-28T23:58:23+00:00,loss
+cfb,401858542,2026-11-28T21:15Z,Michigan State@Rutgers,winner,away,Michigan State,,-130.0,LEAN,0.535,2026-11-28T23:58:23+00:00,win
 cfb,401860926,2026-11-28T23:00Z,Boise State@Colorado State,df_spread,away,Boise State,-21.5,-105.0,DEFENSE-FIRST live test,-31.83,2026-11-28T23:58:23+00:00,
 cfb,401860926,2026-11-28T23:00Z,Boise State@Colorado State,df_total,over,Over,77.5,-112.0,DEFENSE-FIRST live test,86.78,2026-11-28T23:58:23+00:00,
 cfb,401860926,2026-11-28T23:00Z,Boise State@Colorado State,spread,away,Boise State,-21.5,-105.0,LEAN,-22.41,2026-11-28T23:58:23+00:00,
@@ -223,11 +223,11 @@ cfb,401864547,2026-11-29T04:00Z,Sacramento State@Hawai'i,df_spread,away,Sacramen
 cfb,401864547,2026-11-29T04:00Z,Sacramento State@Hawai'i,df_total,over,Over,39.5,-112.0,DEFENSE-FIRST live test,40.29,2026-11-28T23:58:23+00:00,
 cfb,401864547,2026-11-29T04:00Z,Sacramento State@Hawai'i,spread,home,Hawai'i,-13.5,-112.0,LEAN,15.18,2026-11-28T23:58:23+00:00,
 cfb,401864547,2026-11-29T04:00Z,Sacramento State@Hawai'i,winner,home,Hawai'i,,-575.0,LEAN,0.836,2026-11-28T23:58:23+00:00,
-cfb,401858316,2026-11-28T20:30Z,SMU@Stanford,total,over,Over,59.5,-112.0,LEAN,63.17,2026-11-28T23:58:23+00:00,
+cfb,401858316,2026-11-28T20:30Z,SMU@Stanford,total,over,Over,59.5,-112.0,LEAN,63.17,2026-11-28T23:58:23+00:00,win
 cfb,401858539,2026-11-28T20:30Z,Penn State@Maryland,total,over,Over,47.5,-112.0,LEAN,52.48,2026-11-28T23:58:23+00:00,win
-cfb,401862843,2026-11-28T21:00Z,UAB@North Texas,total,under,Under,45.5,-118.0,LEAN,46.45,2026-11-28T23:58:23+00:00,
-cfb,401856763,2026-11-28T21:15Z,Oklahoma@Missouri,total,over,Over,42.5,-108.0,LEAN,46.61,2026-11-28T23:58:23+00:00,
-cfb,401858542,2026-11-28T21:15Z,Michigan State@Rutgers,total,over,Over,45.5,-105.0,LEAN,50.48,2026-11-28T23:58:23+00:00,
+cfb,401862843,2026-11-28T21:00Z,UAB@North Texas,total,under,Under,45.5,-118.0,LEAN,46.45,2026-11-28T23:58:23+00:00,win
+cfb,401856763,2026-11-28T21:15Z,Oklahoma@Missouri,total,over,Over,42.5,-108.0,LEAN,46.61,2026-11-28T23:58:23+00:00,win
+cfb,401858542,2026-11-28T21:15Z,Michigan State@Rutgers,total,over,Over,45.5,-105.0,LEAN,50.48,2026-11-28T23:58:23+00:00,win
 cfb,401860926,2026-11-28T23:00Z,Boise State@Colorado State,total,under,Under,77.5,-108.0,LEAN,76.61,2026-11-28T23:58:23+00:00,
 cfb,401856877,2026-11-28T23:15Z,Kansas@Oklahoma State,total,under,Under,65.5,-110.0,LEAN,65.66,2026-11-28T23:58:23+00:00,
 cfb,401860929,2026-11-28T23:30Z,San Diego State@Washington State,total,over,Over,46.5,-118.0,LEAN,51.59,2026-11-28T23:58:23+00:00,
