@@ -169,3 +169,16 @@ College spread 2+ recalibrated: 56.3% / 53.8% (p=0.088, was 54.7% p=0.042). Coll
 College: current 50.7% / 53.3% (home 35% / 62%); rolling 51.9% / 52.7% (home 47% / 48%); slate 51.8% / 51.9% (home
 50% / 50%) - balanced but lower in 2023-26, so by the rule none qualifies. NFL: current 50.5% / 52.1% (home 46% / 57%);
 ROLLING 50.8% / 52.9% (home 51% / 50%) - qualifies, NFL card switched. All LEAN.
+
+## Bet every model winner (amendment 31; core/results/winners.txt). Profit per $1 at the moneyline.
+| | College 2020-22 / 2023-26 (DK) | NFL 2021-23 / 2024-26 |
+|---|---|---|
+| Every game | 1041-415, ROI -1.2% / 2620-971, ROI -3.1% | 560-291, -3.5% / 498-238, -1.9% |
+| Heavy favorites (-300 or shorter) | -5.2% / -3.1% | -2.1% / -5.1% |
+| -299 to +100 | -5.4% / -3.4% | -4.5% / -0.1% |
+| Model picks the underdog | 43-23, +84.5% / 23-21, +11.2% (66 / 44 bets - under 100) | 4-2 / 0-3 |
+| Value 3+ pts only | +57.4% / -0.3% | +13.9% / -11.0% |
+FAIL: betting every winner loses in every college season 2021-26 (-1.1% to -4.8%) and most NFL seasons - the
+vig on favorites eats the wins (Nov 28's +$10.26 was a good day). College games where the model picks the UNDERDOG
+are the one interesting group (+84.5% / +11.2%) but too few bets, and the early number uses median listed
+moneylines (can include stale prices) - treat as a bug until shown otherwise (rule 7f); tracked live.

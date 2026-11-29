@@ -1,0 +1,19 @@
+Bet every model winner at the moneyline (amendment 31). Profit per $1.
+
+===== COLLEGE (2020-22 median ML / 2023-26 DK ML)
+  every game                         1041-415 ROI -1.2% | 2620-971 ROI -3.1% | p=0.997 | LEAN
+    heavy favorites (-300 or shorter) 598-131 ROI -5.2% | 1519-278 ROI -3.1% | p=1.000 | LEAN
+    -299 to +100                     400-261 ROI -5.4% | 1078-672 ROI -3.4% | p=0.994 | LEAN
+    underdogs (+100 or longer)       43-23 ROI +84.5% | 23-21 ROI +11.2% | p=0.000 | LEAN
+  only with value 0+ (beats break-even) 128-80 ROI +24.8% | 260-186 ROI -6.2% | p=0.165 | LEAN
+  only with value 3+ pts             62-36 ROI +57.4% | 74-61 ROI -0.3% | p=0.001 | LEAN
+  every game by season: 2021: 72% won, ROI -1.1% | 2022: 71% won, ROI -1.4% | 2023: 74% won, ROI -1.7% | 2024: 71% won, ROI -4.8% | 2025: 73% won, ROI -2.1% | 2026: 73% won, ROI -3.3%
+
+===== NFL (2021-23 / 2024-26 closing ML)
+  every game                         560-291 ROI -3.5% | 498-238 ROI -1.9% | p=0.938 | LEAN
+    heavy favorites (-300 or shorter) 194-47 ROI -2.1% | 163-45 ROI -5.1% | p=0.934 | LEAN
+    -299 to +100                     362-242 ROI -4.5% | 335-190 ROI -0.1% | p=0.851 | LEAN
+    underdogs (+100 or longer)       4-2 ROI +41.0% | 0-3 ROI -100.0% | p=0.564 | LEAN
+  only with value 0+ (beats break-even) 102-70 ROI -2.5% | 55-48 ROI -8.2% | p=0.818 | LEAN
+  only with value 3+ pts             28-16 ROI +13.9% | 12-12 ROI -11.0% | p=0.319 | LEAN
+  every game by season: 2021: 63% won, ROI -10.3% | 2022: 67% won, ROI -0.2% | 2023: 67% won, ROI +0.1% | 2024: 70% won, ROI +2.9% | 2025: 65% won, ROI -6.6% | 2026: 67% won, ROI -2.1%
