@@ -194,3 +194,7 @@ No lift in the history. Chris chose (option 3): with the starting QB Out, RB rus
 ## Nov 29 2026 afternoon props/parlays EXCLUDED (Chris)
 The 3 afternoon parlays and every afternoon props_log row (NE@LAC, WAS@ARI, SEA@SF) are NOT counted in any model record:
 the legs broke rule 6(b) (QB-out props allowed by my code) and later rows were re-run in-game. Marked `exclude` in core/picks/props_log.csv.
+
+## Nov 29 2026 LV@CLE parlay - Chris chose to skip a rule
+Tool parlay: Sampson Under 19.5 rush yds + Mendoza Under 18.5 rush yds. Chris added Jeudy (CLE) Under 2.5 receptions, skipping
+the one-leg-per-team rule (6k) - his call, not a tool-built parlay; grade it separately from the parlay card.

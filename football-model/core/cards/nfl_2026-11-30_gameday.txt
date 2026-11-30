@@ -1,23 +1,24 @@
-core NFL card - 2026-11-30 00:08 UTC. DK lines/injuries/weather from ESPN.
+core NFL card - 2026-11-30 00:11 UTC. DK lines/injuries/weather from ESPN.
 PROVEN TO MAKE MONEY: only the 6-pt teaser leg on dogs +1.5..+2.5 (76.5% / 77.1%, needs 73.9%). Everything else on this card is a LEAN - a pick, not a proven edge.
 STRAIGHT-UP PICKS: the model picks the winner right about 2 of 3 times, but betting every one at the moneyline lost (-3.5% / -1.9%).
 ** Ratings use play-by-play through 2026 week 12. Totals CENTERED (amendment 22/23): recent drift +0.5 pts removed - Overs/Unders balanced.
 
 NE @ LAC  Sun Nov 29 03:05 PM CT
-  SPREAD  LAC +3 (101.0)  model: NE by 1.2, centered edge 1.5 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
-  STRAIGHT-UP PICK  NE (-183) model chance 54%: NOT a good bet at this price (DK needs 65%, model says 54%)
-  TOTAL   Over 36.5 (-104.0)  model 39.0 - drift +0.5 = centered edge +2.0  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
+  SPREAD  LAC +3 (101.0)  model: NE by 1.1, centered edge 1.7 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
+  STRAIGHT-UP PICK  NE (-183) model chance 53%: NOT a good bet at this price (DK needs 65%, model says 53%)
+  TOTAL   Over 36.5 (-104.0)  model 38.9 - drift +0.5 = centered edge +1.9  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
   DEFENSE NE: pass D 27, run D 13, pass rush 5, takeaways 23, big plays allowed 27, success allowed 16 | composite -0.28 (rank 21 of 32)
   PASS-RUSH MISMATCH: NE pass rush (top 25%) vs LAC line that gives up sacks (worst 25%)
     last 3 games: pass EPA allowed +0.29 (rank 27), rush EPA allowed -0.03 (rank 18), sacks on 13% of dropbacks (rank 5), takeaways 0.7/game (rank 19), big plays 9% (rank 29) | last-3 rank 23 of 32
   DEFENSE LAC: pass D 25, run D 29, pass rush 30, takeaways 11, big plays allowed 17, success allowed 28 | composite -1.03 (rank 28 of 32)
     last 3 games: pass EPA allowed +0.31 (rank 28), rush EPA allowed -0.05 (rank 14), sacks on 3% of dropbacks (rank 30), takeaways 1.0/game (rank 14), big plays 5% (rank 15) | last-3 rank 24 of 32
   DEFENSE-FIRST (live test, no record yet): NE -3 (model NE by 5.3, edge 2.3); Over 36.5 (model 39.1, edge 2.6)
-  >> PLAY: SPREAD LAC +3 (101.0) edge 1.5 | TOTAL Over 36.5 (-104.0) edge 2.0  [LEAN unless it says PROVEN]
-  ** IN PROGRESS (0:28 - 4th): picks are vs the DK line ESPN shows; the model is PREGAME only - if DK's live line has moved with the score, the edge at the live price is unknown
+  >> PLAY: SPREAD LAC +3 (101.0) edge 1.7 | TOTAL Over 36.5 (-104.0) edge 1.9  [LEAN unless it says PROVEN]
+  ** IN PROGRESS (End of 4th): picks are vs the DK line ESPN shows; the model is PREGAME only - if DK's live line has moved with the score, the edge at the live price is unknown
   ** LAC starter NB Tarheeb Still: Out
   ** LAC starter LG Logan Taylor: Questionable - NOT VERIFIED
   ** NE starter LCB Carlton Davis III: Out
+  ** NE starter WR Mack Hollins: Questionable - NOT VERIFIED
   ** QB CHANGE: NE starter Tommy DeVito did not start the last game - NOT VERIFIED
   ** weather: dome/closed roof
   ** CHANGE: spread (home) moved -2.5 -> +3 since the opener (DK via ESPN)
@@ -34,7 +35,7 @@ WAS @ ARI  Sun Nov 29 03:25 PM CT
     last 3 games: pass EPA allowed +0.35 (rank 30), rush EPA allowed -0.00 (rank 21), sacks on 4% of dropbacks (rank 28), takeaways 0.3/game (rank 26), big plays 5% (rank 8) | last-3 rank 29 of 32
   DEFENSE-FIRST (live test, no record yet): WAS -6.5 (model WAS by 9.3, edge 2.8); Over 42.5 (model 43.8, edge 1.3)
   >> PLAY: SPREAD WAS -6.5 (-112.0) edge 0.3 | TOTAL Over 42.5 (-110.0) edge 0.6  [LEAN unless it says PROVEN]
-  ** IN PROGRESS (3:01 - 4th): picks are vs the DK line ESPN shows; the model is PREGAME only - if DK's live line has moved with the score, the edge at the live price is unknown
+  ** IN PROGRESS (2:33 - 4th): picks are vs the DK line ESPN shows; the model is PREGAME only - if DK's live line has moved with the score, the edge at the live price is unknown
   ** NOT VERIFIED - BACKUP QB: Carson Beck (ARI) has 1 starts in the data (needs 4) - spread/total NOT VERIFIED
   ** ARI starter SLB Zaven Collins: Questionable - NOT VERIFIED
   ** QB CHANGE: ARI starter Carson Beck did not start the last game - NOT VERIFIED
@@ -56,7 +57,7 @@ SEA @ SF  Sun Nov 29 03:25 PM CT
   DEFENSE-FIRST (live test, no record yet): SEA -1.5 (model SEA by 6.1, edge 4.6); Under 40.5 (model 37.3, edge 3.2)
   >> PLAY: TEASER LEG SF +1.5 -> +7.5 (the only PROVEN bet) | SPREAD SF +1.5 (-115.0) edge 1.9 | TOTAL Under 40.5 (-107.0) edge 2.7  [LEAN unless it says PROVEN]
   >> TEASER LEG  SF +1.5 -> +7.5  TESTED PICK (76.5% of 230 2011-17 / 77.1% of 402 2018-26; needs 73.9%/leg at -120 - read DK's teaser price on the slip)
-  ** IN PROGRESS (6:58 - 4th): picks are vs the DK line ESPN shows; the model is PREGAME only - if DK's live line has moved with the score, the edge at the live price is unknown
+  ** IN PROGRESS (5:43 - 4th): picks are vs the DK line ESPN shows; the model is PREGAME only - if DK's live line has moved with the score, the edge at the live price is unknown
   ** SF starter LCB Renardo Green: Questionable - NOT VERIFIED
   ** SF starter RG Dominick Puni: Questionable - NOT VERIFIED
   ** SEA starter RDE Jarran Reed: Out
@@ -86,7 +87,7 @@ BAL @ HOU  Sun Nov 29 12:00 PM CT
 
 LV @ CLE  Sun Nov 29 07:20 PM CT
   SPREAD  CLE -6.5 (-106.0)  model: CLE by 8.0, centered edge 1.2 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
-  STRAIGHT-UP PICK  CLE (-267) model chance 73%: good bet at this price by the model (needs 73%, value +0%) - NOT proven
+  STRAIGHT-UP PICK  CLE (-266) model chance 73%: good bet at this price by the model (needs 73%, value +0%) - NOT proven
   TOTAL   Under 37.5 (-118.0)  model 37.4 - drift +0.5 = centered edge -0.6  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
   DEFENSE LV: pass D 32, run D 30, pass rush 24, takeaways 19, big plays allowed 29, success allowed 32 | composite -2.14 (rank 32 of 32)
     last 3 games: pass EPA allowed +0.41 (rank 31), rush EPA allowed +0.04 (rank 29), sacks on 4% of dropbacks (rank 25), takeaways 1.0/game (rank 14), big plays 8% (rank 28) | last-3 rank 32 of 32
