@@ -205,3 +205,6 @@ the one-leg-per-team rule (6k) - his call, not a tool-built parlay; grade it sep
 | receptions | 2014-19 / 2020-26 / 2024-26 | 1357 / 1628 / 496 | 38.0% / 36.2% / 35.3% | 37.0% / 36.5% / 37.0% | 39.7/39.7, 39.3/39.7, 39.4/40.0 |
 | passing_yards | 2014-19 / 2020-26 / 2024-26 | 107 / 126 / 40 | 72.9% / 81.7% / 75.0% | 74.5% / 74.2% / 74.4% | (test line for a backup is his own tiny average - not comparable to DK) |
 Chris chose: with a backup QB, passing, receiving, receptions and TD props are allowed (spread/total stay NOT VERIFIED).
+
+## Nov 29 2026 LV@CLE - 3 parlays with rule 6k skipped (Chris)
+Chris chose to skip the 3-bet cap and one-leg-per-team rule for this game: `parlay_card.py --skip-cap`. His call - not counted in the model record.

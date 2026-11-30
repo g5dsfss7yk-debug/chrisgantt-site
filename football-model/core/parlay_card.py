@@ -59,7 +59,7 @@ def prop_legs(games, today):
             for r in L.assign(fair=L.fair.astype(str).map(lambda v: v if v.startswith(('-', '+')) else '+' + v)).itertuples()]
 
 
-def build(legs, n):
+def build(legs, n, skip_cap=False):
     pools = {k: sorted([l for l in legs if l['kind'] == k], key=lambda l: -l['score']) for k in ('total', 'spread', 'prop', 'td')}
     used, out, games_used = set(), [], {}
     for _ in range(n):
@@ -70,9 +70,9 @@ def build(legs, n):
             for l in pools[k]:
                 if id(l) in used:
                     continue
-                if l['team'] and any(x['team'] == l['team'] for x in par):
+                if not skip_cap and l['team'] and any(x['team'] == l['team'] for x in par):
                     continue
-                if sum(x['game'] == l['game'] for x in par) + games_used.get(l['game'], 0) >= 3:   # rule 6k: 3 bets per game, ALL parlays
+                if not skip_cap and sum(x['game'] == l['game'] for x in par) + games_used.get(l['game'], 0) >= 3:   # rule 6k: 3 bets per game, ALL parlays
                     continue
                 par.append(l); used.add(id(l)); break
         if len(par) < 2:
@@ -83,7 +83,7 @@ def build(legs, n):
     return out
 
 
-def main(week, games, n):
+def main(week, games, n, skip_cap=False):
     now = datetime.now(timezone.utc); today = now.strftime('%Y-%m-%d')
     card = os.path.join(HERE, 'cards', f"nfl_{datetime.now().strftime('%Y-%m-%d')}_gameday.txt")
     text = subprocess.run([sys.executable, os.path.join(HERE, 'card_nfl.py'), '--week', str(week)], capture_output=True, text=True).stdout
@@ -106,7 +106,9 @@ def main(week, games, n):
         print("\nANYTIME TD (clean lines, best model chance first - bet only if DK pays MORE than the fair price):")
         for l in tds[:6]:
             print(f"  - {l['text']}")
-    P = build(legs, n)
+    P = build(legs, n, skip_cap)
+    if skip_cap:
+        print('\n** RULE 6k SKIPPED by Chris (3-bet cap and one-leg-per-team) - these parlays are HIS CALL, not counted in the model record')
     if not P:
         print("\n  No parlay: fewer than 2 clean legs across these games.")
     for i, par in enumerate(P, 1):
@@ -121,6 +123,6 @@ def main(week, games, n):
 
 
 if __name__ == '__main__':
-    ap = argparse.ArgumentParser(); ap.add_argument('--week', type=int, required=True); ap.add_argument('--games'); ap.add_argument('--n', type=int, default=3)
+    ap = argparse.ArgumentParser(); ap.add_argument('--week', type=int, required=True); ap.add_argument('--games'); ap.add_argument('--n', type=int, default=3); ap.add_argument('--skip-cap', action='store_true')
     a = ap.parse_args()
-    main(a.week, set(a.games.split(',')) if a.games else None, a.n)
+    main(a.week, set(a.games.split(',')) if a.games else None, a.n, a.skip_cap)
