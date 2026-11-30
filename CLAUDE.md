@@ -7,6 +7,8 @@ Betting work: football-model/core/HANDOFF.md (the old v3 README is retired). Sta
    props) - if a rule seems unclear or not to fit, ASK Chris before giving the pick. When a check fails, the pick is NOT VERIFIED.
    FOLLOW THE MODELS WE BUILT (Chris, Nov 29: "Quit trying to outsmart yourself"): picks and parlay legs come ONLY from card lines
    with no NOT VERIFIED flag (>> PLAY, PROP PLAY, clean prop lines). No hand-picked legs, no workarounds, no own judgment on top.
+   NO DESIGN CHOICES WITHOUT CHRIS (Nov 30): any choice a test or Chris did not make (a threshold, an order, how legs are picked,
+   what counts) is listed for Chris and approved BEFORE any pick comes from it. Open choices: core/HANDOFF.md 'Choices awaiting Chris'.
 1. **No guessing, no assuming.** Every number (chance, price, payout, yards, record) must come
    from a tool's output (football-model/core/card_cfb.py, core/card_nfl.py, core/results/*) or a tested result, and say
    which. If no tool or test gives it, say "I don't know" - do not estimate, eyeball, or do
