@@ -354,3 +354,4 @@ early/late periods, freeze, checks a-k).
        (Over if model chance > 50%) and DK's no-vig chance. Report: share of Unders the model picks vs DK's lean; hit rate of
        the model's Overs and Unders; hit rate when the model is MORE Under than DK by 5+ pts and MORE Over by 5+ pts; Brier
        model vs DK. Information only (too few props for pass/fail); no model change unless Chris decides after seeing it.
+    (Nov 30, Chris: "Add the coin flip rule to the college card too") B also applies to the college card's slate-centered totals.
