@@ -1,0 +1,120 @@
+"""core NFL PARLAY card (Chris, Nov 29: parlays built by the tool, not by hand - CLAUDE.md rule 0).
+python core/parlay_card.py --week 12 [--games LV@CLE,CAR@TB] [--n 3]
+
+Runs core/card_nfl.py and core/props_card.py, then builds parlays ONLY from legs the cards left clean:
+  game legs  - the >> PLAY spread and total of a game whose card block has NO "NOT VERIFIED" line (rule 0/6);
+               the proven teaser leg is listed separately (a teaser is its own bet type)
+  prop legs  - props_card lines with no NOT VERIFIED flag, not Out, not anytime TD (no DK price or line to compare),
+               model chance above the -110 break-even
+Fixed selection rule (no judgment): legs ranked within type (totals and spreads by edge, props by model chance);
+parlay k takes the best unused total, the best unused spread and the best unused prop; every leg is used once;
+never two legs from the same team (rule 6k; a game total belongs to no team), at most 3 legs per game across ALL parlays.
+Every leg is a LEAN. DK shows the parlay price on the slip; this tool gives no parlay hit chance."""
+import os, sys, re, argparse, subprocess
+from datetime import datetime, timezone
+import pandas as pd
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+BE110 = 110 / 210
+
+
+def game_legs(text, games):
+    legs, teasers, blocked = [], [], {}
+    for blk in re.split(r'\n(?=[A-Z]{2,3} @ [A-Z]{2,3}  )', text):
+        m = re.match(r'([A-Z]{2,3}) @ ([A-Z]{2,3})  (.*)', blk)
+        if not m or 'not carded' in blk:
+            continue
+        an, hn = m.group(1), m.group(2); gk = f'{an}@{hn}'
+        if games and gk not in games:
+            continue
+        live = 'IN PROGRESS' in blk
+        nv = [l.strip(' *') for l in blk.splitlines() if 'NOT VERIFIED' in l and 'BAD WEATHER' not in l]
+        tl = re.search(r'>> TEASER LEG\s+(\S+) (\+[\d.]+) -> (\+[\d.]+)', blk)
+        if tl:
+            teasers.append(dict(game=gk, text=f"{tl.group(1)} {tl.group(2)} -> {tl.group(3)} (6-pt teaser leg, the only PROVEN bet type)",
+                                blocked=nv))
+        if nv:
+            blocked[gk] = nv; continue
+        p = re.search(r'>> PLAY: .*?SPREAD (\S+) ([+-][\d.]+) \(([-+\d.]+)\) edge ([\d.]+) \| TOTAL (Over|Under) ([\d.]+) \(([-+\d.]+)\) edge ([\d.]+)', blk)
+        if not p:
+            continue
+        legs.append(dict(game=gk, team=p.group(1), kind='spread', side='', score=float(p.group(4)), live=live,
+                         text=f"{p.group(1)} {p.group(2)} ({p.group(3)}), edge {p.group(4)}"))
+        legs.append(dict(game=gk, team=None, kind='total', side=p.group(5), score=float(p.group(8)), live=live,
+                         text=f"{gk} {p.group(5)} {p.group(6)} ({p.group(7)}), edge {p.group(8)}"))
+    return legs, teasers, blocked
+
+
+def prop_legs(games, today):
+    L = pd.read_csv(os.path.join(HERE, 'picks', 'props_log.csv'))
+    L = L[L.logged_at.astype(str).str.startswith(today) & L.game.isin(games)]
+    if 'exclude' in L:
+        L = L[L.exclude.fillna('').eq('')]
+    L = L[(L.nv.astype(str) == 'False') & (L.out.astype(str) == 'False') & L.stat.ne('anytime_td') & (L.chance > BE110)]
+    L = L.sort_values('logged_at').drop_duplicates(['game', 'player', 'stat'], keep='last')
+    short = {'passing_yards': 'pass yds', 'rushing_yards': 'rush yds', 'receiving_yards': 'rec yds', 'receptions': 'receptions'}
+    return [dict(game=r.game, team=r.team, kind='prop', side=r.side, score=float(r.chance), live=False,
+                 text=f"{r.player} ({r.team}) {r.side} {r.line:g} {short[r.stat]}: model {r.chance:.0%}, fair price {r.fair}"
+                      + (f"  [{r.flags}]" if isinstance(r.flags, str) and r.flags else ''))
+            for r in L.itertuples()]
+
+
+def build(legs, n):
+    pools = {k: sorted([l for l in legs if l['kind'] == k], key=lambda l: -l['score']) for k in ('total', 'spread', 'prop')}
+    used, out, games_used = set(), [], {}
+    for _ in range(n):
+        par = []
+        for k in ('total', 'spread', 'prop', 'prop', 'prop'):
+            if len(par) == 3:
+                break
+            for l in pools[k]:
+                if id(l) in used:
+                    continue
+                if l['team'] and any(x['team'] == l['team'] for x in par):
+                    continue
+                if sum(x['game'] == l['game'] for x in par) + games_used.get(l['game'], 0) >= 3:   # rule 6k: 3 bets per game, ALL parlays
+                    continue
+                par.append(l); used.add(id(l)); break
+        if len(par) < 2:
+            break
+        out.append(par)
+        for x in par:
+            games_used[x['game']] = games_used.get(x['game'], 0) + 1
+    return out
+
+
+def main(week, games, n):
+    now = datetime.now(timezone.utc); today = now.strftime('%Y-%m-%d')
+    card = os.path.join(HERE, 'cards', f"nfl_{datetime.now().strftime('%Y-%m-%d')}_gameday.txt")
+    text = subprocess.run([sys.executable, os.path.join(HERE, 'card_nfl.py'), '--week', str(week)], capture_output=True, text=True).stdout
+    open(card, 'w').write(text)
+    if not games:
+        games = {f'{a}@{h}' for a, h in re.findall(r'\n([A-Z]{2,3}) @ ([A-Z]{2,3})  ', '\n' + text)
+                 if not re.search(rf'\n{a} @ {h}  [^\n]*\n  \[STATUS_FINAL', '\n' + text)}
+    subprocess.run([sys.executable, os.path.join(HERE, 'props_card.py'), '--week', str(week), '--card', card, '--games', ','.join(sorted(games))],
+                   capture_output=True, text=True)
+    gl, teasers, blocked = game_legs(text, games)
+    legs = gl + prop_legs(games, today)
+    print(f"core NFL PARLAY card - {now:%Y-%m-%d %H:%M} UTC - games: {', '.join(sorted(games))}")
+    print("Legs come ONLY from clean card lines (rule 0). Every leg is a LEAN; DK shows the parlay price on the slip.\n")
+    for gk, why in blocked.items():
+        print(f"  {gk}: spread/total NOT used - {why[0]}" + (f" (+{len(why) - 1} more)" if len(why) > 1 else ''))
+    for t in teasers:
+        print(f"  TEASER LEG {t['game']}: {t['text']}" + (f" - NOT VERIFIED: {t['blocked'][0]}" if t['blocked'] else ''))
+    P = build(legs, n)
+    if not P:
+        print("\n  No parlay: fewer than 2 clean legs across these games.")
+    for i, par in enumerate(P, 1):
+        print(f"\nPARLAY {i}")
+        for l in par:
+            print(f"  - {l['text']}" + ('  [IN PROGRESS: pregame line, edge holds only at that line]' if l['live'] else ''))
+    ou = [l['side'] for par in P for l in par if l['side'] in ('Over', 'Under')]
+    if ou:
+        sh = ou.count('Over') / len(ou)
+        print(f"\nBIAS CHECK (rule 7b): {ou.count('Over')} Overs / {ou.count('Under')} Unders in these parlays" + ('  << past 65% one way' if max(sh, 1 - sh) > 0.65 else ''))
+    print("Prop legs: bet only if DK's price on the slip is better than the fair price (ESPN shows no DK prop prices).")
+
+
+if __name__ == '__main__':
+    ap = argparse.ArgumentParser(); ap.add_argument('--week', type=int, required=True); ap.add_argument('--games'); ap.add_argument('--n', type=int, default=3)
+    a = ap.parse_args()
+    main(a.week, set(a.games.split(',')) if a.games else None, a.n)
