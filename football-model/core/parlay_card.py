@@ -87,13 +87,18 @@ def build(legs, n, skip_cap=False):
 def main(week, games, n, skip_cap=False):
     now = datetime.now(timezone.utc); today = now.strftime('%Y-%m-%d')
     card = os.path.join(HERE, 'cards', f"nfl_{datetime.now().strftime('%Y-%m-%d')}_gameday.txt")
-    text = subprocess.run([sys.executable, os.path.join(HERE, 'card_nfl.py'), '--week', str(week)], capture_output=True, text=True).stdout
+    run = subprocess.run([sys.executable, os.path.join(HERE, 'card_nfl.py'), '--week', str(week)], capture_output=True, text=True)
+    text = run.stdout
+    if run.returncode != 0 or not re.search(r'\n[A-Z]{2,3} @ [A-Z]{2,3}  ', text):   # no card = no checks = no picks
+        sys.exit(f"STOP: core/card_nfl.py failed (rc {run.returncode}) - no game checks, so NO parlays.\n{run.stderr[-1500:]}")
     open(card, 'w').write(text)
     if not games:
         games = {f'{a}@{h}' for a, h in re.findall(r'\n([A-Z]{2,3}) @ ([A-Z]{2,3})  ', '\n' + text)
                  if not re.search(rf'\n{a} @ {h}  [^\n]*\n  \[STATUS_FINAL', '\n' + text)}
-    subprocess.run([sys.executable, os.path.join(HERE, 'props_card.py'), '--week', str(week), '--card', card, '--games', ','.join(sorted(games))],
-                   capture_output=True, text=True)
+    pr = subprocess.run([sys.executable, os.path.join(HERE, 'props_card.py'), '--week', str(week), '--card', card, '--games', ','.join(sorted(games))],
+                        capture_output=True, text=True)
+    if pr.returncode != 0:
+        sys.exit(f"STOP: core/props_card.py failed (rc {pr.returncode}) - NO parlays.\n{pr.stderr[-1500:]}")
     gl, teasers, blocked = game_legs(text, games)
     legs = gl + prop_legs(games, today)
     print(f"core NFL PARLAY card - {now:%Y-%m-%d %H:%M} UTC - games: {', '.join(sorted(games))}")

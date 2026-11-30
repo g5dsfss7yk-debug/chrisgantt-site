@@ -80,6 +80,8 @@ def main(week, card=None, games=None):
     else:
         text = subprocess.run([sys.executable, os.path.join(HERE, 'card_nfl.py'), '--week', str(week)], capture_output=True, text=True).stdout
     GF = card_flags(text)
+    if not GF:   # no card blocks = no QB/weather/injury checks -> stop (rule 6)
+        sys.exit('STOP: no core/card_nfl.py game blocks found - props need the card checks. Re-run the NFL card.')
     sb = get(f'{SITE}/scoreboard?week={week}&seasontype=2')
     ev = []
     for e in sb['events']:
