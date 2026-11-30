@@ -7,8 +7,8 @@ Model: core/props_nfl.py as tested (HP=4, fitted on 2014-19 only), run at DK's l
 receptions, anytime TD (no rush attempts - Chris's rule).
 Checks (CLAUDE.md rule 6): (a) ESPN Out/Doubtful/IR -> no prop, Questionable -> NOT VERIFIED; (b)(i) team QB Out / backup /
 changed -> that team's passing+receiving NOT VERIFIED; (c) top-2 target or lead RB teammate Out -> NOT VERIFIED (inherits);
-(d) line moved 2+ since DK's open -> CHANGE; (e) bad weather -> passing/receiving/receptions Overs NOT VERIFIED; (g) ROLE CHECK:
-projection 40%+ off this season's per-game average, or no target/carry in 25%+ of this season's games -> NOT VERIFIED;
+(d) line moved 2+ since DK's open -> CHANGE; (e) bad weather -> passing/receiving/receptions Overs NOT VERIFIED; (g) ROLE CHECK (card.role_check rule):
+projection >1.5x / <0.67x both the season and last-3 average, or no target/carry in >25% of games -> NOT VERIFIED;
 (j) model 15+ pts above the -110 break-even -> NOT VERIFIED; (k) at most 3 per game, never two from the same team.
 The game-level flags (QB, weather, dome) come from core/card_nfl.py's output (re-run or the --card file)."""
 import os, sys, re, json, argparse, subprocess, urllib.request
@@ -55,7 +55,9 @@ def card_flags(text):
         m = re.match(r'([A-Z]{2,3}) @ ([A-Z]{2,3})  ', blk)
         if not m:
             continue
-        g = dict(bad='BAD WEATHER' in blk, dome='dome/closed roof' in blk, wind_x=0.0, cold_x=0.0, wx_missing=0.0, qb={})
+        g = dict(bad='BAD WEATHER' in blk, dome='dome/closed roof' in blk, wind_x=0.0, cold_x=0.0, wx_missing=0.0, qb={}, so={})
+        for t, ps, nm in re.findall(r'\*\* ([A-Z]{2,3}) starter (\w+) (.+?): (?:Out|Doubtful|Injured Reserve)', blk):
+            g['so'].setdefault(t, []).append((re.sub(r'\d', '', ps), nm))
         w = re.search(r'forecast\): (-?\d+)F, gusts (\d+)', blk)
         if w:
             g['wind_x'] = max(float(w.group(2)) - 10, 0); g['cold_x'] = max(40 - float(w.group(1)), 0)
@@ -184,18 +186,28 @@ def main(week, card=None, games=None):
                 flags.append(f"{team} {', '.join(gf['qb'][team])} - NOT VERIFIED"); nv = True
             inh = (ko if st in ('receiving_yards', 'receptions', 'anytime_td') and pos in ('WR', 'TE', 'RB', 'FB') else []) + \
                   ([lead] if ro and st in ('rushing_yards', 'receiving_yards', 'receptions', 'anytime_td') and pos in ('RB', 'FB') else [])
+            # rule 6(c) as written: ANY depth-chart starter teammate Out (card_nfl list) -> players who inherit are NOT VERIFIED
+            for ps_, nm_ in gf.get('so', {}).get(team, []):
+                if ' '.join(P.toks(nm_)) == k or nm_ in inh:
+                    continue
+                if ps_ in ('WR', 'TE') and st in ('receiving_yards', 'receptions', 'anytime_td') and pos in ('WR', 'TE', 'RB', 'FB'):
+                    inh.append(nm_)
+                elif ps_ in ('RB', 'FB') and pos in ('RB', 'FB'):
+                    inh.append(nm_)
             if inh:
                 flags.append('teammate out (' + ', '.join(inh) + ') - may inherit targets/carries, NOT VERIFIED'); nv = True
             if abs(line - opn) >= 2 and st != 'anytime_td':
                 flags.append(f'CHANGE: DK line moved {opn:g} -> {line:g}')
             s26 = h[h.season == 2026]
-            if proj is not None and len(s26) >= 3:
-                avg = s26[st].mean()
-                vol = s26.targets if st in ('receiving_yards', 'receptions') else s26.carries if st == 'rushing_yards' else None
-                if avg > 0 and abs(proj / avg - 1) >= 0.4:
-                    flags.append(f'ROLE CHECK: projection {proj:.1f} vs {avg:.1f}/game this season - NOT VERIFIED'); nv = True
-                if vol is not None and (vol.fillna(0) == 0).mean() >= 0.25:
+            if proj is not None and len(s26) >= 3:   # card.role_check rule (Nov 26), as written
+                sa, l3 = float(s26[st].fillna(0).mean()), float(s26[st].fillna(0).tail(3).mean()); hi, lo = max(sa, l3), min(sa, l3)
+                if (hi <= 0 and proj > 0) or proj > 1.5 * hi or (lo > 0 and proj < 0.67 * lo):
+                    flags.append(f'ROLE CHECK: projection {proj:.1f} vs {sa:.1f}/game season, {l3:.1f} last 3 - NOT VERIFIED'); nv = True
+                vol = (s26.targets if st in ('receiving_yards', 'receptions') else s26.carries if st == 'rushing_yards' else None)
+                if vol is not None and (vol.fillna(0) == 0).mean() > 0.25:
                     flags.append(f'ROLE CHECK: no {"target" if st != "rushing_yards" else "carry"} in {(vol.fillna(0) == 0).mean():.0%} of games - NOT VERIFIED'); nv = True
+            elif st != 'anytime_td' and len(s26) < 3:
+                flags.append('ROLE CHECK: fewer than 3 games this season - NOT VERIFIED'); nv = True
             if st == 'anytime_td':
                 side, ch = 'Yes', p
             else:

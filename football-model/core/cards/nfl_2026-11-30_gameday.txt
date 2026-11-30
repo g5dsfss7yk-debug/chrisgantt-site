@@ -1,30 +1,7 @@
-core NFL card - 2026-11-30 00:12 UTC. DK lines/injuries/weather from ESPN.
+core NFL card - 2026-11-30 00:33 UTC. DK lines/injuries/weather from ESPN.
 PROVEN TO MAKE MONEY: only the 6-pt teaser leg on dogs +1.5..+2.5 (76.5% / 77.1%, needs 73.9%). Everything else on this card is a LEAN - a pick, not a proven edge.
 STRAIGHT-UP PICKS: the model picks the winner right about 2 of 3 times, but betting every one at the moneyline lost (-3.5% / -1.9%).
 ** Ratings use play-by-play through 2026 week 12. Totals CENTERED (amendment 22/23): recent drift +0.5 pts removed - Overs/Unders balanced.
-
-NE @ LAC  Sun Nov 29 03:05 PM CT
-  [STATUS_FINAL - not carded]
-
-WAS @ ARI  Sun Nov 29 03:25 PM CT
-  SPREAD  WAS -6.5 (-112.0)  model: WAS by 6.6, centered edge 0.3 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
-  STRAIGHT-UP PICK  WAS (-317) model chance 69%: NOT a good bet at this price (DK needs 76%, model says 69%)
-  TOTAL   Over 42.5 (-110.0)  model 43.6 - drift +0.5 = centered edge +0.6  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
-  DEFENSE WAS: pass D 19, run D 9, pass rush 25, takeaways 8, big plays allowed 9, success allowed 24 | composite +0.13 (rank 13 of 32)
-    last 3 games: pass EPA allowed +0.09 (rank 22), rush EPA allowed -0.10 (rank 10), sacks on 4% of dropbacks (rank 26), takeaways 1.3/game (rank 10), big plays 5% (rank 7) | last-3 rank 16 of 32
-  DEFENSE ARI: pass D 30, run D 10, pass rush 18, takeaways 32, big plays allowed 12, success allowed 25 | composite -0.80 (rank 25 of 32)
-    last 3 games: pass EPA allowed +0.35 (rank 30), rush EPA allowed -0.00 (rank 21), sacks on 4% of dropbacks (rank 28), takeaways 0.3/game (rank 26), big plays 5% (rank 8) | last-3 rank 29 of 32
-  DEFENSE-FIRST (live test, no record yet): WAS -6.5 (model WAS by 9.3, edge 2.8); Over 42.5 (model 43.8, edge 1.3)
-  >> PLAY: SPREAD WAS -6.5 (-112.0) edge 0.3 | TOTAL Over 42.5 (-110.0) edge 0.6  [LEAN unless it says PROVEN]
-  ** IN PROGRESS (2:00 - 4th): picks are vs the DK line ESPN shows; the model is PREGAME only - if DK's live line has moved with the score, the edge at the live price is unknown
-  ** NOT VERIFIED - BACKUP QB: Carson Beck (ARI) has 1 starts in the data (needs 4) - spread/total NOT VERIFIED
-  ** ARI starter SLB Zaven Collins: Questionable - NOT VERIFIED
-  ** QB CHANGE: ARI starter Carson Beck did not start the last game - NOT VERIFIED
-  ** WAS starter NB Amik Robertson: Out
-  ** weather: dome/closed roof
-  ** CHANGE: spread (home) moved +4.5 -> +6.5 since the opener (DK via ESPN)
-  ** CHANGE: total moved 47.5 -> 42.5 since the opener (DK via ESPN)
-  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team. Re-run ~90 min before kickoff (inactives).
 
 SEA @ SF  Sun Nov 29 03:25 PM CT
   SPREAD  SF +1.5 (-115.0)  model: SF by 0.6, centered edge 1.9 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
@@ -38,12 +15,12 @@ SEA @ SF  Sun Nov 29 03:25 PM CT
   DEFENSE-FIRST (live test, no record yet): SEA -1.5 (model SEA by 6.1, edge 4.6); Under 40.5 (model 37.3, edge 3.2)
   >> PLAY: TEASER LEG SF +1.5 -> +7.5 (the only PROVEN bet) | SPREAD SF +1.5 (-115.0) edge 1.9 | TOTAL Under 40.5 (-107.0) edge 2.7  [LEAN unless it says PROVEN]
   >> TEASER LEG  SF +1.5 -> +7.5  TESTED PICK (76.5% of 230 2011-17 / 77.1% of 402 2018-26; needs 73.9%/leg at -120 - read DK's teaser price on the slip)
-  ** IN PROGRESS (5:30 - 4th): picks are vs the DK line ESPN shows; the model is PREGAME only - if DK's live line has moved with the score, the edge at the live price is unknown
+  ** IN PROGRESS (0:15 - 4th): picks are vs the DK line ESPN shows; the model is PREGAME only - if DK's live line has moved with the score, the edge at the live price is unknown
   ** SF starter LCB Renardo Green: Questionable - NOT VERIFIED
   ** SF starter RG Dominick Puni: Questionable - NOT VERIFIED
   ** SEA starter RDE Jarran Reed: Out
   ** QB CHANGE: SEA starter Sam Darnold did not start the last game - NOT VERIFIED
-  ** weather (ESPN forecast): 65F, gusts 17 mph, precip 63% (forecast gusts used as wind - not tested) - BAD WEATHER: passing/receiving/receptions Overs NOT VERIFIED
+  ** weather (ESPN forecast): 67F, gusts 17 mph, precip 63% (forecast gusts used as wind - not tested) - BAD WEATHER: passing/receiving/receptions Overs NOT VERIFIED
   ** CHANGE: spread (home) moved -1.5 -> +1.5 since the opener (DK via ESPN)
   ** CHANGE: total moved 46.5 -> 40.5 since the opener (DK via ESPN)
   ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team. Re-run ~90 min before kickoff (inactives).
@@ -66,20 +43,28 @@ TEN @ JAX  Sun Nov 29 12:00 PM CT
 BAL @ HOU  Sun Nov 29 12:00 PM CT
   [STATUS_FINAL - not carded]
 
+NE @ LAC  Sun Nov 29 03:05 PM CT
+  [STATUS_FINAL - not carded]
+
+WAS @ ARI  Sun Nov 29 03:25 PM CT
+  [STATUS_FINAL - not carded]
+
 LV @ CLE  Sun Nov 29 07:20 PM CT
-  SPREAD  CLE -6.5 (-106.0)  model: CLE by 8.0, centered edge 1.2 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
-  STRAIGHT-UP PICK  CLE (-266) model chance 73%: good bet at this price by the model (needs 73%, value +0%) - NOT proven
-  TOTAL   Under 37.5 (-118.0)  model 37.4 - drift +0.5 = centered edge -0.6  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
+  SPREAD  CLE -6.5 (-106.0)  model: CLE by 7.9, centered edge 1.2 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
+  STRAIGHT-UP PICK  CLE (-265) model chance 73%: good bet at this price by the model (needs 73%, value +0%) - NOT proven
+  TOTAL   Over 37.5 (-102.0)  model 38.2 - drift +0.5 = centered edge +0.1  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
   DEFENSE LV: pass D 32, run D 30, pass rush 24, takeaways 19, big plays allowed 29, success allowed 32 | composite -2.14 (rank 32 of 32)
     last 3 games: pass EPA allowed +0.41 (rank 31), rush EPA allowed +0.04 (rank 29), sacks on 4% of dropbacks (rank 25), takeaways 1.0/game (rank 14), big plays 8% (rank 28) | last-3 rank 32 of 32
   DEFENSE CLE: pass D 15, run D 24, pass rush 16, takeaways 15, big plays allowed 21, success allowed 11 | composite -0.07 (rank 18 of 32)
     last 3 games: pass EPA allowed +0.00 (rank 18), rush EPA allowed +0.11 (rank 31), sacks on 6% of dropbacks (rank 22), takeaways 0.7/game (rank 19), big plays 7% (rank 25) | last-3 rank 27 of 32
     TREND: CLE defense SLIPPING (season rank 18 -> last 3 rank 27)
   DEFENSE-FIRST (live test, no record yet): CLE -6.5 (model CLE by 12.7, edge 6.2); Over 37.5 (model 41.9, edge 4.4)
-  >> PLAY: SPREAD CLE -6.5 (-106.0) edge 1.2 | TOTAL Under 37.5 (-118.0) edge 0.6  [LEAN unless it says PROVEN]
+  >> PLAY: SPREAD CLE -6.5 (-106.0) edge 1.2 | TOTAL Over 37.5 (-102.0) edge 0.1  [LEAN unless it says PROVEN]
+  ** CLE starter WR Denzel Boston: Out
   ** NOT VERIFIED - BACKUP QB: Fernando Mendoza (LV) has 2 starts in the data (needs 4) - spread/total NOT VERIFIED
+  ** LV starter NT Adam Butler: Out
   ** LV starter RDE Tonka Hemingway: Out
-  ** weather (ESPN forecast): 50F, gusts 16 mph, precip 61% (forecast gusts used as wind - not tested) - BAD WEATHER: passing/receiving/receptions Overs NOT VERIFIED
+  ** weather (ESPN forecast): 50F, gusts 15 mph, precip 77% (forecast gusts used as wind - not tested) - BAD WEATHER: passing/receiving/receptions Overs NOT VERIFIED
   ** CHANGE: spread (home) moved -2.5 -> -6.5 since the opener (DK via ESPN)
   ** CHANGE: total moved 39.5 -> 37.5 since the opener (DK via ESPN)
   ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team. Re-run ~90 min before kickoff (inactives).
@@ -116,4 +101,4 @@ CAR @ TB  Mon Nov 30 07:15 PM CT
   ** weather (ESPN forecast): 67F, gusts 10 mph, precip 47% (forecast gusts used as wind - not tested)
   ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team. Re-run ~90 min before kickoff (inactives).
 
-BIAS CHECK (rule 7b): Overs 50% of totals, favorites 75% and home teams 75% of spread picks  << past 65% one way: favorites, home teams
+BIAS CHECK (rule 7b): Overs 67% of totals, favorites 67% and home teams 100% of spread picks  << past 65% one way: Overs, favorites, home teams
