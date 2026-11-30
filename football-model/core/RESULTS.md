@@ -198,3 +198,10 @@ the legs broke rule 6(b) (QB-out props allowed by my code) and later rows were r
 ## Nov 29 2026 LV@CLE parlay - Chris chose to skip a rule
 Tool parlay: Sampson Under 19.5 rush yds + Mendoza Under 18.5 rush yds. Chris added Jeudy (CLE) Under 2.5 receptions, skipping
 the one-leg-per-team rule (6k) - his call, not a tool-built parlay; grade it separately from the parlay card.
+
+## Nov 29 2026 - props with a BACKUP QB (features HP=4; backup = first-dropback starter <4 starts; test line = last-8 mean)
+| stat | seasons | n backup | Over hit | model said | regular QB Over / model |
+| receiving_yards | 2014-19 / 2020-26 / 2024-26 | 1747 / 2086 / 640 | 37.3% / 34.7% / 34.8% | 35.9% / 35.8% / 35.8% | 38.1/37.9, 37.3/37.8, 37.2/38.0 |
+| receptions | 2014-19 / 2020-26 / 2024-26 | 1357 / 1628 / 496 | 38.0% / 36.2% / 35.3% | 37.0% / 36.5% / 37.0% | 39.7/39.7, 39.3/39.7, 39.4/40.0 |
+| passing_yards | 2014-19 / 2020-26 / 2024-26 | 107 / 126 / 40 | 72.9% / 81.7% / 75.0% | 74.5% / 74.2% / 74.4% | (test line for a backup is his own tiny average - not comparable to DK) |
+Chris chose: with a backup QB, passing, receiving, receptions and TD props are allowed (spread/total stay NOT VERIFIED).

@@ -182,8 +182,12 @@ def main(week, card=None, games=None):
             qbo = [v for v in gf['qb'].get(team, []) if v in ('QB Out', 'QB Doubtful', 'QB Injured')]
             if qbo:   # rule 6(b), handled after the side is known (Chris, Nov 29, option 3)
                 pass
-            elif st in ('passing_yards', 'receiving_yards', 'receptions') and gf['qb'].get(team):
-                flags.append(f"{team} {', '.join(gf['qb'][team])} - NOT VERIFIED"); nv = True
+            elif st in ('passing_yards', 'receiving_yards', 'receptions') and [v for v in gf['qb'].get(team, []) if v != 'backup QB']:
+                # Chris, Nov 29: a BACKUP QB no longer blocks passing/receiving/receptions/TD props (history: model as accurate
+                # with a backup, core/RESULTS.md); a QB CHANGE still does
+                flags.append(f"{team} {', '.join(v for v in gf['qb'][team] if v != 'backup QB')} - NOT VERIFIED"); nv = True
+            if 'backup QB' in gf['qb'].get(team, []) and not qbo:
+                flags.append(f"{team} backup QB - props allowed (Chris, Nov 29)")
             inh = (ko if st in ('receiving_yards', 'receptions', 'anytime_td') and pos in ('WR', 'TE', 'RB', 'FB') else []) + \
                   ([lead] if ro and st in ('rushing_yards', 'receiving_yards', 'receptions', 'anytime_td') and pos in ('RB', 'FB') else [])
             # rule 6(c) as written: ANY depth-chart starter teammate Out (card_nfl list) -> players who inherit are NOT VERIFIED
