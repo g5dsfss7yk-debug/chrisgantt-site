@@ -208,3 +208,10 @@ Chris chose: with a backup QB, passing, receiving, receptions and TD props are a
 
 ## Nov 29 2026 LV@CLE - 3 parlays with rule 6k skipped (Chris)
 Chris chose to skip the 3-bet cap and one-leg-per-team rule for this game: `parlay_card.py --skip-cap`. His call - not counted in the model record.
+
+## Nov 29 2026 NFL - day review (graded from ESPN finals; core/props_grade.py, core/scoreboard.py)
+Card game picks, all 10 games incl. SNF: winners 9-1, totals 8-2, spreads 4-6, teaser leg (SF +7.5) 1-0.
+SNF LV@CLE: card spread/total/winner were NOT VERIFIED (LV backup QB) and all lost (LV won 16-13, total 29) - the check was right.
+Props, clean lines only (not excluded): morning 47-43 O/U (Overs 17-5, Unders 30-38), TD Yes 22-81 (21%, model 17%); SNF 7-1 O/U, TD 1-10.
+Afternoon props EXCLUDED (QB-out games, my rule miss): model 60%+ props went 17-25 there vs 13-10 in the morning - supports rule 6(b).
+SNF parlays (rule 6k skipped by Chris, TD slotted into each by my parlay order): 0-3; non-TD legs 7-1, every parlay lost on a TD leg (or Mayer).
