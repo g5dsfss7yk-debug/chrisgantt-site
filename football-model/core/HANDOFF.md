@@ -45,7 +45,7 @@ Chris's bets: MIN@WIS teaser Wis -2.5 / Over 30.5, $5 at -115, WON $9.34.
 - cfbfastR 2026 play-by-play lags (ended at week 12 on Nov 27) - the card prints the last week it has.
 - Open-Meteo is rate-limited some days; v9 Miami weather re-fetch is moot (v9 retired).
 
-## Choices awaiting Chris (made by Claude, NOT approved - rule 0)
+## Tool choices APPROVED by Chris (Nov 30: "Do all 7") - change only with Chris's OK
 1. PROP PLAY: up to 2 per game, ranked by model chance vs the -110 break-even (DK prop prices are unknown).
 2. Too-good-to-be-true (6j) measured against -110 instead of DK's real price.
 3. Teammate Out (6c): who "inherits" - WR/TE out -> the team's pass catchers (rec yds, receptions, TD); RB out -> the RBs.
@@ -53,3 +53,6 @@ Chris's bets: MIN@WIS teaser Wis -2.5 / Over 30.5, $5 at -115, WON $9.34.
 5. Parlay card: O/U props need model chance above -110 break-even; TD props have no cutoff.
 6. Parlay card: the BAD WEATHER line does not block a game's spread/total (rule 6e names only prop Overs).
 7. Props grading: a player missing from ESPN's box score = 'dnp' (void), not a loss.
+
+Still open (proposed Nov 30, NOT approved): A) keep anytime TDs out of parlays (would change #4); B) totals with edge <0.5 out of
+parlays, labelled coin flip; C) test the prop Under lean on Chris's logged DK prices before any model change.
