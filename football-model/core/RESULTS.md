@@ -215,3 +215,17 @@ SNF LV@CLE: card spread/total/winner were NOT VERIFIED (LV backup QB) and all lo
 Props, clean lines only (not excluded): morning 47-43 O/U (Overs 17-5, Unders 30-38), TD Yes 22-81 (21%, model 17%); SNF 7-1 O/U, TD 1-10.
 Afternoon props EXCLUDED (QB-out games, my rule miss): model 60%+ props went 17-25 there vs 13-10 in the morning - supports rule 6(b).
 SNF parlays (rule 6k skipped by Chris, TD slotted into each by my parlay order): 0-3; non-TD legs 7-1, every parlay lost on a TD leg (or Mayer).
+
+## Nov 30 2026 - amendment 32 C: props model Under lean vs DK (Chris's logged DK prices Nov 25-27)
+    props (O/U, DK prices Chris logged Nov 25-27): 86
+    model picks Under on 79%; DK leans Under on 48%; Unders actually hit 65%
+    model Overs: 4-14 (22%)
+    model Unders: 42-26 (62%)
+    model 5+ pts MORE Under than DK: n=51, Under hit 61%, DK said Under 50%, model said 64%
+    model 5+ pts MORE Over than DK:  n=8, Over hit 0%, DK said Over 43%, model said 57%
+    Brier: model 0.2421 vs DK 0.2309
+      passing_yards    n=  4 Under hit 25%  model said 58%  DK said 51%
+      receiving_yards  n= 29 Under hit 72%  model said 56%  DK said 49%
+      receptions       n= 36 Under hit 72%  model said 59%  DK said 54%
+      rushing_yards    n= 17 Under hit 47%  model said 61%  DK said 49%
+    Nov 29 morning DK lines (no prices): model Overs 17-5, Unders 30-38. Two small samples point opposite ways - no model change (information only).

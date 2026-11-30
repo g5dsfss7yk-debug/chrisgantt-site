@@ -198,7 +198,8 @@ def main(week=None):
         dog_ = (hn, sp) if sp > 0 else (an, -sp)
         play = (f"TEASER LEG {dog_[0]} +{dog_[1]:g} -> +{dog_[1] + 6:g} (the only PROVEN bet) | " if 1.5 <= dog_[1] <= 2.5 else '')
         play += (f"SPREAD {spt} {spl:+g} ({spp}) edge {abs(edge):.1f} | "
-                 f"TOTAL {ou} {tot:g} ({ovo if ou == 'Over' else uno}) edge {abs(ce):.1f}")
+                 f"TOTAL {ou} {tot:g} ({ovo if ou == 'Over' else uno}) edge {abs(ce):.1f}"
+                 + (" (COIN FLIP: edge under 0.5 - not a parlay leg)" if abs(ce) < 0.5 else ''))   # Chris, Nov 30 (B)
         if val >= 0.03:
             play += f" | the moneyline {wt} ({wml}) is also a good price by the model"
         print(f"  >> PLAY: {play}  [LEAN unless it says PROVEN]")

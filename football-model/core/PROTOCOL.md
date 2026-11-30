@@ -345,3 +345,12 @@ early/late periods, freeze, checks a-k).
     normal win chance. Also split (information): heavy favorites (-300 or shorter), -299 to +100, underdogs; and only
     when the model chance beats the moneyline break-even (value 0+ and 3+ pts). Season by season ROI. Pass = positive
     ROI in BOTH periods, one-sided t-test p < 0.05 on profit per $1, 100+ bets each period. Else LEAN.
+
+32. (Nov 30, Chris: "Do B and C". Written BEFORE any result.)
+    B: an NFL card total with |centered edge| < 0.5 is labelled COIN FLIP and is never a parlay leg (display + parlay rule,
+       no model change).
+    C: test of the props model's Under lean against DK, on Chris's logged DK prop prices (v8/prices/dk_props.csv, logged
+       before kickoff, graded; matched by core/props_nfl.dk_check, HP=4 fit on 2014-19). For each prop: the model's side
+       (Over if model chance > 50%) and DK's no-vig chance. Report: share of Unders the model picks vs DK's lean; hit rate of
+       the model's Overs and Unders; hit rate when the model is MORE Under than DK by 5+ pts and MORE Over by 5+ pts; Brier
+       model vs DK. Information only (too few props for pass/fail); no model change unless Chris decides after seeing it.

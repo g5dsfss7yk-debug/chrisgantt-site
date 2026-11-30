@@ -39,7 +39,8 @@ def game_legs(text, games):
             continue
         legs.append(dict(game=gk, team=p.group(1), kind='spread', side='', score=float(p.group(4)), live=live,
                          text=f"{p.group(1)} {p.group(2)} ({p.group(3)}), edge {p.group(4)}"))
-        legs.append(dict(game=gk, team=None, kind='total', side=p.group(5), score=float(p.group(8)), live=live,
+        if 'COIN FLIP' not in blk.split('>> PLAY:')[1].splitlines()[0]:   # Chris, Nov 30 (B): totals with edge < 0.5 are not parlay legs
+          legs.append(dict(game=gk, team=None, kind='total', side=p.group(5), score=float(p.group(8)), live=live,
                          text=f"{gk} {p.group(5)} {p.group(6)} ({p.group(7)}), edge {p.group(8)}"))
     return legs, teasers, blocked
 
