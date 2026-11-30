@@ -4,10 +4,10 @@ python core/parlay_card.py --week 12 [--games LV@CLE,CAR@TB] [--n 3]
 Runs core/card_nfl.py and core/props_card.py, then builds parlays ONLY from legs the cards left clean:
   game legs  - the >> PLAY spread and total of a game whose card block has NO "NOT VERIFIED" line (rule 0/6);
                the proven teaser leg is listed separately (a teaser is its own bet type)
-  prop legs  - props_card lines with no NOT VERIFIED flag, not Out, not anytime TD (no DK price or line to compare),
-               model chance above the -110 break-even
+  prop legs  - props_card lines with no NOT VERIFIED flag, not Out; O/U props need model chance above the -110 break-even;
+               anytime TD props (Chris, Nov 29) ranked by model chance, listed with the fair price
 Fixed selection rule (no judgment): legs ranked within type (totals and spreads by edge, props by model chance);
-parlay k takes the best unused total, the best unused spread and the best unused prop; every leg is used once;
+parlay k takes, in order, the best unused total, spread, prop, anytime TD (first 3 that fit); every leg is used once;
 never two legs from the same team (rule 6k; a game total belongs to no team), at most 3 legs per game across ALL parlays.
 Every leg is a LEAN. DK shows the parlay price on the slip; this tool gives no parlay hit chance."""
 import os, sys, re, argparse, subprocess
@@ -49,21 +49,22 @@ def prop_legs(games, today):
     L = L[L.logged_at.astype(str).str.startswith(today) & L.game.isin(games)]
     if 'exclude' in L:
         L = L[L.exclude.fillna('').eq('')]
-    L = L[(L.nv.astype(str) == 'False') & (L.out.astype(str) == 'False') & L.stat.ne('anytime_td') & (L.chance > BE110)]
+    L = L[(L.nv.astype(str) == 'False') & (L.out.astype(str) == 'False') & ((L.stat.eq('anytime_td')) | (L.chance > BE110))]
     L = L.sort_values('logged_at').drop_duplicates(['game', 'player', 'stat'], keep='last')
     short = {'passing_yards': 'pass yds', 'rushing_yards': 'rush yds', 'receiving_yards': 'rec yds', 'receptions': 'receptions'}
-    return [dict(game=r.game, team=r.team, kind='prop', side=r.side, score=float(r.chance), live=False,
-                 text=f"{r.player} ({r.team}) {r.side} {r.line:g} {short[r.stat]}: model {r.chance:.0%}, fair price {r.fair}"
+    return [dict(game=r.game, team=r.team, kind='td' if r.stat == 'anytime_td' else 'prop', side=r.side, score=float(r.chance), live=False,
+                 text=(f"{r.player} ({r.team}) anytime TD: model {r.chance:.0%}, fair price {r.fair}" if r.stat == 'anytime_td' else
+                       f"{r.player} ({r.team}) {r.side} {r.line:g} {short[r.stat]}: model {r.chance:.0%}, fair price {r.fair}")
                       + (f"  [{r.flags}]" if isinstance(r.flags, str) and r.flags else ''))
-            for r in L.itertuples()]
+            for r in L.assign(fair=L.fair.astype(str).map(lambda v: v if v.startswith(('-', '+')) else '+' + v)).itertuples()]
 
 
 def build(legs, n):
-    pools = {k: sorted([l for l in legs if l['kind'] == k], key=lambda l: -l['score']) for k in ('total', 'spread', 'prop')}
+    pools = {k: sorted([l for l in legs if l['kind'] == k], key=lambda l: -l['score']) for k in ('total', 'spread', 'prop', 'td')}
     used, out, games_used = set(), [], {}
     for _ in range(n):
         par = []
-        for k in ('total', 'spread', 'prop', 'prop', 'prop'):
+        for k in ('total', 'spread', 'prop', 'td', 'prop', 'td'):
             if len(par) == 3:
                 break
             for l in pools[k]:
@@ -100,6 +101,11 @@ def main(week, games, n):
         print(f"  {gk}: spread/total NOT used - {why[0]}" + (f" (+{len(why) - 1} more)" if len(why) > 1 else ''))
     for t in teasers:
         print(f"  TEASER LEG {t['game']}: {t['text']}" + (f" - NOT VERIFIED: {t['blocked'][0]}" if t['blocked'] else ''))
+    tds = sorted([l for l in legs if l['kind'] == 'td'], key=lambda l: -l['score'])
+    if tds:
+        print("\nANYTIME TD (clean lines, best model chance first - bet only if DK pays MORE than the fair price):")
+        for l in tds[:6]:
+            print(f"  - {l['text']}")
     P = build(legs, n)
     if not P:
         print("\n  No parlay: fewer than 2 clean legs across these games.")
