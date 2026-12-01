@@ -284,3 +284,18 @@ parlay_card.py --skip-cap at 6:49 CT. His call - not counted in the model record
     (Overs hit only ~35% there) - treated as a likely line-data issue (rule 7f), not relied on.
     DECISION (Chris, Dec 1): "Keep current then" - props model unchanged (2014-19 fit, all players). Its Under lean stays
     (about 2 pts more Under than DK 2026 results); the card bias check keeps flagging it.
+
+## Dec 1 2026 - amendment 35 (diagnostic): does the long average sink the Under picks? (DK 2026 lines)
+    Current props model on DK 2026 lines (weeks 1-12): Under/Over picks split by LAST-3-games average vs DK line
+      passing_yards    UNDER picks last-3 ABOVE line: 46.9% of   32 | last-3 at/below: 40.8% of   76
+      passing_yards    OVER picks  last-3 ABOVE line: 46.8% of  111 | last-3 at/below: 52.4% of  103
+      rushing_yards    UNDER picks last-3 ABOVE line: 54.2% of  323 | last-3 at/below: 54.5% of  385
+      rushing_yards    OVER picks  last-3 ABOVE line: 42.9% of  189 | last-3 at/below: 48.4% of   31
+      receiving_yards  UNDER picks last-3 ABOVE line: 55.9% of  701 | last-3 at/below: 53.0% of  721
+      receiving_yards  OVER picks  last-3 ABOVE line: 45.5% of  517 | last-3 at/below: 67.2% of   67
+      receptions       UNDER picks last-3 ABOVE line: 58.6% of  572 | last-3 at/below: 55.1% of  755
+      receptions       OVER picks  last-3 ABOVE line: 52.3% of  430 | last-3 at/below: 53.7% of   95
+    ALL (rush/rec/receptions/pass) UNDER picks: last-3 above line 56.3% of 1628 | at/below 53.6% of 1937
+    share of Under picks where last-3 was ABOVE the line: 46%
+    Read: no - Under picks hit MORE often when the last-3 average was above the line (56.3% vs 53.6%); hot recent form
+    did not carry over (Over picks with last-3 above the line hit 43-52%). No model change.

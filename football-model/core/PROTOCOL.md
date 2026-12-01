@@ -372,3 +372,8 @@ early/late periods, freeze, checks a-k).
     Checked (never fitted) on REAL lines: 2025 ESPN BET lines and 2026 DK lines (weeks 1-12, games in the data).
     Per season: model Over % vs actual Over %, share of Under picks, pick hit rate, picks 55%+, Brier. Information for
     Chris; the card changes only if Chris decides.
+35. (Dec 1, MNF, Chris: "I still have a feeling averages play into it" - all 3 MNF parlays lost on Unders. Written BEFORE
+    the result. DIAGNOSTIC only, no model change.) On DK's 2026 lines (weeks 1-12, core/props_recent.py lists), current props
+    model: split its UNDER picks by the player's LAST-3-GAMES average vs DK's line (last-3 above the line = recent form says
+    Over while the longer average says Under). Report Under-pick hit rate for last-3 above vs at/below the line, per stat, and
+    the same for Over picks. If Unders lose when last-3 is above the line, the long average is the problem Chris suspects.
