@@ -367,3 +367,14 @@ parlay_card.py --skip-cap at 6:49 CT. His call - not counted in the model record
     ALL stats: follow the move 49.6% of 3001; moves of 2+: 49.0% of 1824
     Read: following DK's line move is a coin flip overall (49.6%). Receptions: when the line went UP, Overs hit only 38.1% (202);
     one season, not checked elsewhere - not a rule.
+
+## Dec 1 2026 - amendment 38 results
+    2025 ESPN BET receptions: n=1917 overall Over 44.1%
+      Over rate by move: down 2+ 0.0% (2) | down <2 52.3% (44) | no move 43.9% (1825) | up <2 41.9% (43) | up 2+ 66.7% (3)
+      FADE THE MOVE: 53.3% of 92 | line UP -> Under 56.5% of 46 | line DOWN -> Over 50.0% of 46
+      no-move props for comparison: Under 56.1% of 1825
+    2026 DK receptions: n=1852 overall Over 46.0%
+      Over rate by move: down 2+ 50.0% (2) | down <2 55.0% (131) | no move 46.1% (1510) | up <2 38.1% (202) | up 2+ 85.7% (7)
+      FADE THE MOVE: 58.2% of 342 | line UP -> Under 60.3% of 209 | line DOWN -> Over 54.9% of 133
+      no-move props for comparison: Under 53.9% of 1510
+    Read: does NOT hold in 2025 - only 92 moved props, fade 53.3% vs 56.1% Under on unmoved props. No rule.

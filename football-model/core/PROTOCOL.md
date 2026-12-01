@@ -393,3 +393,9 @@ early/late periods, freeze, checks a-k).
     Groups: down 2+, down under 2, no move, up under 2, up 2+ (2 = the CHANGE threshold already in rule 6d). Report per stat:
     Over rate per group; hit rate of FOLLOW THE MOVE (Over if the line went up, Under if it went down, moved props only);
     and the current props model's pick hit rate when its side AGREES vs DISAGREES with the move.
+38. (Dec 1, Chris: "run the receptions check on last season's lines". Written BEFORE any result.) Out-of-season check of the
+    amendment-37 receptions finding (DK 2026: line went UP -> Over 38.1% of 202; FADE the move 58.2% of 342). Same test on
+    2025 ESPN BET receptions lines (open -> last, re-pulled from ESPN): Over rate by move group, and FADE THE MOVE hit rate
+    (Under if the line went up, Over if it went down). Caveat known before running: amendment-34 Overs hit only ~35-44% on
+    2025 ESPN BET lines, so its line data may be off. It "holds" only if fading the move beats the no-move Over/Under split
+    in 2025 too; still LEAN, and no card change unless Chris decides.
