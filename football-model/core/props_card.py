@@ -22,9 +22,9 @@ import props_nfl as P, nfl
 SITE = 'https://site.api.espn.com/apis/site/v2/sports/football/nfl'
 CORE = 'https://sports.core.api.espn.com/v2/sports/football/leagues/nfl'
 ESPN2NFLV = {'LAR': 'LA', 'WSH': 'WAS', 'JAC': 'JAX'}
-TYPES = {'Total Passing Yards (incl. overtime)': 'passing_yards', 'Total Rushing Yards (incl. overtime)': 'rushing_yards',
-         'Total Receiving Yards (incl. overtime)': 'receiving_yards', 'Total Receptions (incl. overtime)': 'receptions',
-         'Anytime Touchdown Scorer': 'anytime_td'}
+# Chris, Dec 1: "Keep receptions props only, drop yards props" (amendment 39: on DK 2026 lines the model's yards chances carry
+# almost no information; receptions 60%+ picks hit 61%). Passing/rushing/receiving yards and anytime TD are no longer carded.
+TYPES = {'Total Receptions (incl. overtime)': 'receptions'}
 SHORT = {'passing_yards': 'pass yds', 'rushing_yards': 'rush yds', 'receiving_yards': 'rec yds', 'receptions': 'receptions', 'anytime_td': 'anytime TD'}
 BE110 = 110 / 210
 HP = 4

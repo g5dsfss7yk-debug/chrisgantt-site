@@ -58,3 +58,6 @@ Still open (proposed Nov 30, NOT approved): A) keep anytime TDs out of parlays (
 parlays, labelled coin flip; C) test the prop Under lean on Chris's logged DK prices before any model change.
 
 Props model (Dec 1, Chris): KEEP the current props model after amendment 34 - see core/RESULTS.md.
+
+Props scope (Dec 1, Chris): RECEPTIONS props only on the props card and in parlays; passing/rushing/receiving yards props dropped
+(amendment 39). Anytime TD props are off as well (literal reading of 'receptions props only') - Chris can turn them back on.
