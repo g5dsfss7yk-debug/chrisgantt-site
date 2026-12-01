@@ -1,0 +1,37 @@
+Amendment 36 - three non-average angles, DK 2026 lines (weeks 1-12). Over rate per group vs overall.
+
+passing_yards: n=328  overall Over 52.7%
+  (1) cleared line in last 4: signal hit 46.9% of 194 (Over signal 44%) | Over rate by count: 0/4: 57% (23.0), 1/4: 53% (86.0), 2/4: 54% (131.0), 3/4: 51% (67.0), 4/4: 39% (18.0)
+  (1) cleared line in last 6: signal hit 47.0% of 219 (Over signal 45%) | Over rate by count: 0/6: 83% (6.0), 1/6: 52% (31.0), 2/6: 53% (83.0), 3/6: 55% (105.0), 4/6: 53% (74.0), 5/6: 38% (21.0), 6/6: 25% (4.0)
+  (1) cleared line in last 8: signal hit 47.3% of 222 (Over signal 45%) | Over rate by count: 0/8: 100% (1.0), 1/8: 71% (14.0), 2/8: 46% (35.0), 3/8: 56% (71.0), 4/8: 51% (98.0), 5/8: 52% (58.0), 6/8: 49% (35.0), 7/8: 67% (6.0), 8/8: 0% (2.0)
+  (2) snap % last game: low 48.1% (79) | mid nan% (0) | high 53.8% (247)
+  (2) target/carry share last game: low nan% (0) | mid nan% (0) | high 52.7% (328)
+  (2) share ROSE last game: Over 33.3% (3) | FELL: Over 50.0% (4)
+  (3) opponent defenders out: 0 51.4% (216) | 1 56.4% (94) | 2+ 50.0% (18)
+
+rushing_yards: n=988  overall Over 44.7%
+  (1) cleared line in last 4: signal hit 48.3% of 598 (Over signal 41%) | Over rate by count: 0/4: 49% (84.0), 1/4: 48% (267.0), 2/4: 43% (366.0), 3/4: 43% (214.0), 4/4: 42% (33.0)
+  (1) cleared line in last 6: signal hit 49.8% of 643 (Over signal 40%) | Over rate by count: 0/6: 55% (33.0), 1/6: 45% (113.0), 2/6: 45% (238.0), 3/6: 45% (299.0), 4/6: 43% (175.0), 5/6: 44% (75.0), 6/6: 33% (9.0)
+  (1) cleared line in last 8: signal hit 50.0% of 704 (Over signal 41%) | Over rate by count: 0/8: 47% (15.0), 1/8: 56% (55.0), 2/8: 44% (146.0), 3/8: 43% (199.0), 4/8: 45% (221.0), 5/8: 44% (165.0), 6/8: 44% (90.0), 7/8: 35% (31.0), 8/8: 33% (3.0)
+  (2) snap % last game: low 46.4% (317) | mid 42.9% (324) | high 44.8% (330)
+  (2) target/carry share last game: low 44.1% (315) | mid 43.4% (343) | high 46.7% (330)
+  (2) share ROSE last game: Over 43.8% (504) | FELL: Over 45.4% (467)
+  (3) opponent defenders out: 0 44.2% (806) | 1 46.5% (159) | 2+ 52.2% (23)
+
+receiving_yards: n=2085  overall Over 46.1%
+  (1) cleared line in last 4: signal hit 50.6% of 1264 (Over signal 45%) | Over rate by count: 0/4: 47% (147.0), 1/4: 47% (552.0), 2/4: 44% (771.0), 3/4: 49% (459.0), 4/4: 42% (106.0)
+  (1) cleared line in last 6: signal hit 51.1% of 1357 (Over signal 43%) | Over rate by count: 0/6: 38% (48.0), 1/6: 43% (212.0), 2/6: 47% (510.0), 3/6: 45% (622.0), 4/6: 48% (391.0), 5/6: 44% (163.0), 6/6: 42% (33.0)
+  (1) cleared line in last 8: signal hit 51.8% of 1442 (Over signal 43%) | Over rate by count: 0/8: 26% (23.0), 1/8: 46% (103.0), 2/8: 44% (255.0), 3/8: 47% (445.0), 4/8: 45% (489.0), 5/8: 47% (370.0), 6/8: 51% (173.0), 7/8: 43% (61.0), 8/8: 42% (12.0)
+  (2) snap % last game: low 48.5% (647) | mid 43.7% (698) | high 46.7% (704)
+  (2) target/carry share last game: low 48.5% (682) | mid 47.1% (707) | high 42.8% (696)
+  (2) share ROSE last game: Over 45.3% (1034) | FELL: Over 47.1% (991)
+  (3) opponent defenders out: 0 45.8% (1359) | 1 46.5% (602) | 2+ 47.6% (124)
+
+receptions: n=2069  overall Over 45.7%
+  (1) cleared line in last 4: signal hit 53.3% of 1252 (Over signal 44%) | Over rate by count: 0/4: 48% (157.0), 1/4: 44% (547.0), 2/4: 43% (767.0), 3/4: 48% (449.0), 4/4: 62% (99.0)
+  (1) cleared line in last 6: signal hit 55.1% of 1422 (Over signal 41%) | Over rate by count: 0/6: 41% (64.0), 1/6: 43% (260.0), 2/6: 42% (509.0), 3/6: 44% (541.0), 4/6: 52% (401.0), 5/6: 48% (159.0), 6/6: 62% (29.0)
+  (1) cleared line in last 8: signal hit 55.6% of 1478 (Over signal 40%) | Over rate by count: 0/8: 31% (39.0), 1/8: 46% (140.0), 2/8: 38% (298.0), 3/8: 44% (410.0), 4/8: 45% (438.0), 5/8: 51% (344.0), 6/8: 50% (166.0), 7/8: 60% (72.0), 8/8: 44% (9.0)
+  (2) snap % last game: low 46.8% (669) | mid 45.2% (661) | high 45.5% (703)
+  (2) target/carry share last game: low 45.6% (686) | mid 47.8% (688) | high 43.6% (695)
+  (2) share ROSE last game: Over 46.5% (1026) | FELL: Over 45.5% (985)
+  (3) opponent defenders out: 0 45.8% (1350) | 1 46.9% (597) | 2+ 38.5% (122)

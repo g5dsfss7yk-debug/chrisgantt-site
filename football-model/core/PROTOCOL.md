@@ -377,3 +377,14 @@ early/late periods, freeze, checks a-k).
     model: split its UNDER picks by the player's LAST-3-GAMES average vs DK's line (last-3 above the line = recent form says
     Over while the longer average says Under). Report Under-pick hit rate for last-3 above vs at/below the line, per stat, and
     the same for Over picks. If Unders lose when last-3 is above the line, the long average is the problem Chris suspects.
+36. (Dec 1, Chris: "Weighted is another word for average" -> "All three side by side". Written BEFORE any result.
+    DIAGNOSTIC only - no picks come from these until Chris approves a rule.) Three non-average angles on DK's 2026 lines
+    (weeks 1-12, core/props_recent.py lists), each reported as the Over hit rate per group vs the overall Over rate:
+    (1) CLEAR COUNT: in his last N games played (N = 4, 6, 8 shown side by side), how many went over THIS DK line.
+        Signal Over if more than half, Under if fewer than half. Hit rate of the signal per N, and Over rate by count.
+    (2) ROLE NOW: his LAST game only - snap % (snap counts), target share (rec yds/receptions/pass: targets / team targets),
+        carry share (rushing). Over rate by third of last-game share (thirds cut on these DK rows), and Over rate when the
+        last-game share rose vs fell from the game before (two single games, no average).
+    (3) MATCHUP: opponent defenders on that week's injury report as Out/Doubtful who played 50%+ of defensive snaps in their
+        last game. Receiving/receptions/passing count CB, S, LB; rushing counts DE, DT, NT, LB (incl. OLB/ILB/MLB).
+        Over rate for 0, 1, 2+ such defenders out.
