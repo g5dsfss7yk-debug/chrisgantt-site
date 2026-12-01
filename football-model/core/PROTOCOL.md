@@ -399,3 +399,8 @@ early/late periods, freeze, checks a-k).
     (Under if the line went up, Over if it went down). Caveat known before running: amendment-34 Overs hit only ~35-44% on
     2025 ESPN BET lines, so its line data may be off. It "holds" only if fading the move beats the no-move Over/Under split
     in 2025 too; still LEAN, and no card change unless Chris decides.
+39. (Dec 1, Chris: "yes run that test" - reset the props chances to what happened on DK's lines. Written BEFORE any result.)
+    Method (Claude's choice, listed for Chris): per stat, a 2-number logistic recalibration of the current model's Over
+    chance (outcome ~ logit(model chance)), FITTED on DK 2026 lines weeks 1-6, CHECKED on weeks 7-12 (never fitted).
+    Report on weeks 7-12, raw vs recalibrated: chance buckets (said vs hit), Brier, share of Under picks, pick hit rate,
+    picks 55%+ (count and hit rate). Card changes only if Chris decides.

@@ -406,3 +406,29 @@ parlay_card.py --skip-cap at 6:49 CT. His call - not counted in the model record
       model said 70%-100%: Under hit 53.0% of  602  (model said 76.4%)
     Read: Unders won every week but week 1 and Nov 29 Sunday; the model is OVERCONFIDENT on Unders - its 63-70% Unders hit ~58%,
     its 70%+ Unders 53%. The parlay tool ranks legs by that inflated chance, and the fair prices shown are too steep.
+
+## Dec 1 2026 - amendment 39 results
+    Amendment 39 - props chances recalibrated on DK 2026 lines: fit weeks 1-6, CHECK weeks 7-12
+    
+    rushing_yards: fit n=500, check n=428  (recal: a=-0.20, b=0.03)
+      RAW      Brier 0.2807 | Under picks  78% | picks 49.3% | 55%+ picks 47.4% of  323 | 60%+ 44.0% of 209
+      RECAL    Brier 0.2487 | Under picks 100% | picks 54.4% | 55%+ picks 51.6% of  289 | 60%+  nan% of 0
+    
+    receiving_yards: fit n=1065, check n=941  (recal: a=-0.09, b=0.05)
+      RAW      Brier 0.2574 | Under picks  72% | picks 54.2% | 55%+ picks 53.8% of  640 | 60%+ 52.8% of 394
+      RECAL    Brier 0.2480 | Under picks 100% | picks 55.3% | 55%+ picks  0.0% of    2 | 60%+  nan% of 0
+    
+    receptions: fit n=986, check n=866  (recal: a=-0.03, b=0.24)
+      RAW      Brier 0.2490 | Under picks  73% | picks 56.8% | 55%+ picks 58.9% of  643 | 60%+ 61.2% of 459
+      RECAL    Brier 0.2459 | Under picks  79% | picks 57.3% | 55%+ picks 56.9% of  144 | 60%+ 50.0% of 10
+    
+    passing_yards: fit n=180, check n=142  (recal: a=+0.08, b=-0.23)
+      RAW      Brier 0.2699 | Under picks  35% | picks 48.6% | 55%+ picks 48.4% of   95 | 60%+ 41.7% of 48
+      RECAL    Brier 0.2511 | Under picks  30% | picks 56.3% | 55%+ picks 53.8% of   13 | 60%+ 44.4% of 9
+    
+    ALL stats, weeks 7-12: chance the model gives the side it picks -> how often that side won
+      RAW: 50%-55%: won 53% of 676 | 55%-60%: won 54% of 591 | 60%-65%: won 54% of 502 | 65%-70%: won 56% of 322 | 70%-101%: won 52% of 286
+      RECAL: 50%-55%: won 57% of 1929 | 55%-60%: won 53% of 429 | 60%-65%: won 53% of 15 | 65%-70%: won 25% of 4
+    Read: recalibration slope ~0.03-0.05 for rushing/receiving yards = the model's chance carries almost no information on DK
+    lines beyond 'Unders win ~54%'; recalibrated it would pick Under 100%. Receptions is the exception (raw 60%+ picks 61.2% of 459
+    in weeks 7-12). Passing yards: no information. Recalibration NOT applied.
