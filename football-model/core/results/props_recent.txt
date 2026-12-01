@@ -1,0 +1,36 @@
+Amendment 34 - props refit on recent seasons, players books post props for. Checked on REAL lines.
+  list ('espnbet', 2024): 7632 props, 272 games
+  list ('espnbet', 2025): 5684 props, 194 games
+  list ('dk', 2026): 6168 props, 178 games
+
+passing_yards: fit rows A (ESPN BET 2024) 495, B (DK-2026 players, 2023-24) 710
+  2025 ESPN BET lines  CURRENT    n=  365 | model Over 45.9% vs actual 43.6% | Under picks  53% | picks 68.8% | 55%+ picks 71.6% of  310 | Brier 0.1962
+  2025 ESPN BET lines  A espnbet  n=  365 | model Over 44.8% vs actual 43.6% | Under picks  57% | picks 68.5% | 55%+ picks 69.9% of  319 | Brier 0.1964
+  2025 ESPN BET lines  B dk-list  n=  365 | model Over 46.0% vs actual 43.6% | Under picks  52% | picks 68.8% | 55%+ picks 72.6% of  310 | Brier 0.1963
+  2026 DK lines        CURRENT    n=  322 | model Over 51.7% vs actual 52.2% | Under picks  34% | picks 47.2% | 55%+ picks 46.6% of  223 | Brier 0.2729
+  2026 DK lines        A espnbet  n=  322 | model Over 52.8% vs actual 52.2% | Under picks  39% | picks 49.7% | 55%+ picks 50.2% of  231 | Brier 0.2714
+  2026 DK lines        B dk-list  n=  322 | model Over 52.0% vs actual 52.2% | Under picks  39% | picks 48.8% | 55%+ picks 48.0% of  225 | Brier 0.2755
+
+rushing_yards: fit rows A (ESPN BET 2024) 1238, B (DK-2026 players, 2023-24) 2308
+  2025 ESPN BET lines  CURRENT    n=  979 | model Over 31.7% vs actual 34.7% | Under picks  78% | picks 71.2% | 55%+ picks 75.3% of  869 | Brier 0.1801
+  2025 ESPN BET lines  A espnbet  n=  979 | model Over 36.3% vs actual 34.7% | Under picks  70% | picks 72.1% | 55%+ picks 75.1% of  854 | Brier 0.1824
+  2025 ESPN BET lines  B dk-list  n=  979 | model Over 34.9% vs actual 34.7% | Under picks  73% | picks 72.6% | 55%+ picks 75.4% of  861 | Brier 0.1816
+  2026 DK lines        CURRENT    n=  928 | model Over 41.3% vs actual 45.2% | Under picks  76% | picks 51.8% | 55%+ picks 52.1% of  703 | Brier 0.2718
+  2026 DK lines        A espnbet  n=  928 | model Over 53.5% vs actual 45.2% | Under picks  39% | picks 48.2% | 55%+ picks 47.7% of  633 | Brier 0.2823
+  2026 DK lines        B dk-list  n=  928 | model Over 45.1% vs actual 45.2% | Under picks  66% | picks 51.5% | 55%+ picks 52.1% of  660 | Brier 0.2709
+
+receiving_yards: fit rows A (ESPN BET 2024) 2910, B (DK-2026 players, 2023-24) 5169
+  2025 ESPN BET lines  CURRENT    n= 2035 | model Over 34.2% vs actual 35.6% | Under picks  75% | picks 71.4% | 55%+ picks 74.6% of 1762 | Brier 0.1809
+  2025 ESPN BET lines  A espnbet  n= 2035 | model Over 37.0% vs actual 35.6% | Under picks  68% | picks 71.4% | 55%+ picks 74.8% of 1757 | Brier 0.1803
+  2025 ESPN BET lines  B dk-list  n= 2035 | model Over 36.3% vs actual 35.6% | Under picks  71% | picks 71.1% | 55%+ picks 75.3% of 1716 | Brier 0.1811
+  2026 DK lines        CURRENT    n= 2006 | model Over 43.9% vs actual 46.3% | Under picks  71% | picks 52.5% | 55%+ picks 52.7% of 1388 | Brier 0.2608
+  2026 DK lines        A espnbet  n= 2006 | model Over 53.0% vs actual 46.3% | Under picks  37% | picks 50.7% | 55%+ picks 50.3% of 1393 | Brier 0.2655
+  2026 DK lines        B dk-list  n= 2006 | model Over 48.6% vs actual 46.3% | Under picks  54% | picks 51.4% | 55%+ picks 51.8% of 1287 | Brier 0.2617
+
+receptions: fit rows A (ESPN BET 2024) 2632, B (DK-2026 players, 2023-24) 4331
+  2025 ESPN BET lines  CURRENT    n= 1917 | model Over 43.4% vs actual 44.1% | Under picks  63% | picks 64.7% | 55%+ picks 68.1% of 1644 | Brier 0.2076
+  2025 ESPN BET lines  A espnbet  n= 1917 | model Over 46.5% vs actual 44.1% | Under picks  56% | picks 65.0% | 55%+ picks 69.0% of 1577 | Brier 0.2067
+  2025 ESPN BET lines  B dk-list  n= 1917 | model Over 46.4% vs actual 44.1% | Under picks  55% | picks 65.1% | 55%+ picks 68.4% of 1610 | Brier 0.2080
+  2026 DK lines        CURRENT    n= 1852 | model Over 44.1% vs actual 46.0% | Under picks  72% | picks 55.5% | 55%+ picks 57.0% of 1398 | Brier 0.2543
+  2026 DK lines        A espnbet  n= 1852 | model Over 49.9% vs actual 46.0% | Under picks  52% | picks 54.0% | 55%+ picks 56.2% of 1254 | Brier 0.2567
+  2026 DK lines        B dk-list  n= 1852 | model Over 48.2% vs actual 46.0% | Under picks  55% | picks 53.8% | 55%+ picks 55.7% of 1299 | Brier 0.2567
