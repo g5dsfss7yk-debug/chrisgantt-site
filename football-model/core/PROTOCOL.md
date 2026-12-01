@@ -362,3 +362,13 @@ early/late periods, freeze, checks a-k).
     uses no results, so no leak. Compare raw vs centered on (1) the 312 Nov 29/SNF DK lines and (2) the 86 DK-priced props
     of Nov 25-27 (dk_check): Over/Under share, hit rate of picks, hit rate of picks 55%+, Brier. Information for Chris; the
     card changes only if Chris decides.
+34. (Dec 1, Chris: "Fit 23-24 and check 25-26. Only players DK actually post props for" + "Both, side by side". Written
+    BEFORE any result.) ESPN keeps no DK yardage/reception prop lists for 2023-2025 (checked: 2023 = DK first/last TD lists
+    only; 2024-25 = none). Two stand-ins, run side by side, same props model form as core/props_nfl.py:
+    A) ESPN BET list: fit on 2024 player-games that had an ESPN BET prop for that stat (ESPN BET's list starts in 2024,
+       so the fit is 2024 only).
+    B) Today's DK list: fit on 2023-24 player-games of players DK posted that prop for in 2026.
+    CURRENT) the card's model (2014-19 fit, all players) for comparison.
+    Checked (never fitted) on REAL lines: 2025 ESPN BET lines and 2026 DK lines (weeks 1-12, games in the data).
+    Per season: model Over % vs actual Over %, share of Under picks, pick hit rate, picks 55%+, Brier. Information for
+    Chris; the card changes only if Chris decides.
