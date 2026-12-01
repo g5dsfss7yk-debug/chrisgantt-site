@@ -340,3 +340,30 @@ parlay_card.py --skip-cap at 6:49 CT. His call - not counted in the model record
       (3) opponent defenders out: 0 45.8% (1350) | 1 46.9% (597) | 2+ 38.5% (122)
     Note: passing-yards 'share' rows are QB target share (meaningless) - ignore. Read: none of the three angles beats the
     plain base rate; on DK 2026 lines Overs hit 45-46% for rush/rec/receptions (Unders 54-55%). No rule proposed.
+
+## Dec 1 2026 - amendment 37 results (core/results/props_moves.txt)
+    Amendment 37 - DK 2026 prop line moves (open -> last), weeks 1-12. 6168 props, 100% with an opening line.
+    
+    passing_yards: n=322  overall Over 52.2%
+      Over rate by move: down 2+ 50.4% (119) | down <2 46.7% (15) | no move 56.2% (16) | up <2 53.3% (30) | up 2+ 53.5% (142)
+      FOLLOW THE MOVE (moved props): 52.0% of 306
+      model pick when it AGREES with the move: 49.3% of 146 | DISAGREES: 45.6% of 160
+    
+    rushing_yards: n=928  overall Over 45.2%
+      Over rate by move: down 2+ 43.2% (229) | down <2 39.8% (128) | no move 46.5% (202) | up <2 51.5% (132) | up 2+ 45.1% (237)
+      FOLLOW THE MOVE (moved props): 52.6% of 726
+      model pick when it AGREES with the move: 54.1% of 329 | DISAGREES: 48.6% of 397
+    
+    receiving_yards: n=2006  overall Over 46.3%
+      Over rate by move: down 2+ 47.1% (412) | down <2 43.2% (250) | no move 47.8% (379) | up <2 51.2% (289) | up 2+ 43.9% (676)
+      FOLLOW THE MOVE (moved props): 49.5% of 1627
+      model pick when it AGREES with the move: 52.8% of 612 | DISAGREES: 52.5% of 1015
+    
+    receptions: n=1852  overall Over 46.0%
+      Over rate by move: down 2+ 50.0% (2) | down <2 55.0% (131) | no move 46.1% (1510) | up <2 38.1% (202) | up 2+ 85.7% (7)
+      FOLLOW THE MOVE (moved props): 41.8% of 342
+      model pick when it AGREES with the move: 51.5% of 66 | DISAGREES: 60.5% of 276
+    
+    ALL stats: follow the move 49.6% of 3001; moves of 2+: 49.0% of 1824
+    Read: following DK's line move is a coin flip overall (49.6%). Receptions: when the line went UP, Overs hit only 38.1% (202);
+    one season, not checked elsewhere - not a rule.

@@ -29,8 +29,8 @@ def get(url):
     return None
 
 
-def fetch_list(season, provider, max_week=18):
-    p = os.path.join(CACHE, f'propslist_{provider}_{season}.parquet')
+def fetch_list(season, provider, max_week=18, tag=''):
+    p = os.path.join(CACHE, f'propslist_{provider}_{season}{tag}.parquet')
     if os.path.exists(p):
         return pd.read_parquet(p)
     g = pd.read_csv(os.path.join(CACHE, 'games.csv'))
@@ -47,7 +47,8 @@ def fetch_list(season, provider, max_week=18):
                 if st and 'athlete' in it and it.get('current', {}).get('target'):
                     out.append(dict(game_id=row.game_id, season=season, week=row.week, stat=st,
                                     athlete=it['athlete']['$ref'].split('/athletes/')[1].split('?')[0],
-                                    ref=it['athlete']['$ref'], line=float(it['current']['target']['value'])))
+                                    ref=it['athlete']['$ref'], line=float(it['current']['target']['value']),
+                                    open=float(it.get('open', {}).get('target', {}).get('value', np.nan))))
             if page >= d.get('pageCount', 1):
                 break
         return out

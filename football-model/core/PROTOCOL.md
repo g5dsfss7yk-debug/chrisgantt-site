@@ -388,3 +388,8 @@ early/late periods, freeze, checks a-k).
     (3) MATCHUP: opponent defenders on that week's injury report as Out/Doubtful who played 50%+ of defensive snaps in their
         last game. Receiving/receptions/passing count CB, S, LB; rushing counts DE, DT, NT, LB (incl. OLB/ILB/MLB).
         Over rate for 0, 1, 2+ such defenders out.
+37. (Dec 1, Chris: "yes test the line moves". Written BEFORE any result. DIAGNOSTIC - no picks change unless Chris decides.)
+    DK 2026 prop lines (weeks 1-12) re-pulled from ESPN with DK's OPENING line and its last line (current). Move = last - open.
+    Groups: down 2+, down under 2, no move, up under 2, up 2+ (2 = the CHANGE threshold already in rule 6d). Report per stat:
+    Over rate per group; hit rate of FOLLOW THE MOVE (Over if the line went up, Under if it went down, moved props only);
+    and the current props model's pick hit rate when its side AGREES vs DISAGREES with the move.
