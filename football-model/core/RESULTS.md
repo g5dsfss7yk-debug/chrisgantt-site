@@ -378,3 +378,31 @@ parlay_card.py --skip-cap at 6:49 CT. His call - not counted in the model record
       FADE THE MOVE: 58.2% of 342 | line UP -> Under 60.3% of 209 | line DOWN -> Over 54.9% of 133
       no-move props for comparison: Under 53.9% of 1510
     Read: does NOT hold in 2025 - only 92 moved props, fade 53.3% vs 56.1% Under on unmoved props. No rule.
+
+## Dec 1 2026 - Under picks by week and by model confidence (DK 2026 lines; information)
+    DK prop lines 2026 by week (rush/rec yds/receptions/pass yds; week 12.5 = Nov 29 Sunday + SNF from the card log)
+      week  1.0: n= 439  Overs hit 51.3% | model Under picks 47.8% of 268 | model Over picks 49.7% of 171
+      week  2.0: n= 446  Overs hit 44.2% | model Under picks 55.9% of 304 | model Over picks 44.4% of 142
+      week  3.0: n= 452  Overs hit 47.1% | model Under picks 55.6% of 324 | model Over picks 53.9% of 128
+      week  4.0: n= 492  Overs hit 50.2% | model Under picks 53.5% of 355 | model Over picks 59.9% of 137
+      week  5.0: n= 450  Overs hit 44.9% | model Under picks 53.4% of 313 | model Over picks 40.9% of 137
+      week  6.0: n= 452  Overs hit 46.7% | model Under picks 55.0% of 307 | model Over picks 50.3% of 145
+      week  7.0: n= 436  Overs hit 45.2% | model Under picks 57.0% of 330 | model Over picks 51.9% of 106
+      week  8.0: n= 458  Overs hit 46.5% | model Under picks 55.4% of 343 | model Over picks 52.2% of 115
+      week  9.0: n= 471  Overs hit 46.3% | model Under picks 55.5% of 330 | model Over picks 50.4% of 141
+      week 10.0: n= 449  Overs hit 43.7% | model Under picks 55.6% of 304 | model Over picks 42.1% of 145
+      week 11.0: n= 422  Overs hit 46.7% | model Under picks 56.2% of 283 | model Over picks 52.5% of 139
+      week 12.0: n= 141  Overs hit 36.2% | model Under picks 60.6% of 104 | model Over picks 27.0% of  37
+      week 12.5: n= 312  Overs hit 52.9% | model Under picks 51.1% of 219 | model Over picks 62.4% of  93
+      weeks 1-6              Overs hit 47.4% of 2731; model Under picks 53.7%
+      weeks 7-12 (thru Thu)  Overs hit 45.1% of 2377; model Under picks 56.2%
+      last 3 (10-12.5)       Overs hit 46.0% of 1324; model Under picks 55.3%
+    DK 2026 lines, model UNDER picks by how sure the model was (these top ones are what the parlay tool picks first)
+      model said 50%-55%: Under hit 54.2% of  755  (model said 52.5%)
+      model said 55%-60%: Under hit 55.4% of  793  (model said 57.5%)
+      model said 60%-63%: Under hit 54.0% of  485  (model said 61.5%)
+      model said 63%-66%: Under hit 58.4% of  399  (model said 64.3%)
+      model said 66%-70%: Under hit 58.6% of  423  (model said 67.8%)
+      model said 70%-100%: Under hit 53.0% of  602  (model said 76.4%)
+    Read: Unders won every week but week 1 and Nov 29 Sunday; the model is OVERCONFIDENT on Unders - its 63-70% Unders hit ~58%,
+    its 70%+ Unders 53%. The parlay tool ranks legs by that inflated chance, and the fair prices shown are too steep.
