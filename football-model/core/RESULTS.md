@@ -232,3 +232,13 @@ SNF parlays (rule 6k skipped by Chris, TD slotted into each by my parlay order):
 
 ## Nov 30 2026 MNF CAR@TB - 3 parlays with rule 6k skipped (Chris)
 parlay_card.py --skip-cap at 6:49 CT. His call - not counted in the model record.
+
+## Dec 1 2026 - amendment 33: props Under lean, raw vs slate-centered
+    312 graded DK lines Nov 29+SNF: model said Over 43% avg, Overs hit 53%; model Under picks 112-107 (51%, model said 63%), Over picks 58-35 (62%).
+    Nov 29 + SNF DK lines      raw      n=312 Unders 70% | picks 170-142 (54.5%) | 55%+ picks 55.0% of 220 | Brier 0.2710
+    Nov 29 + SNF DK lines      centered n=312 Unders 51% | picks 163-149 (52.2%) | 55%+ picks 58.2% of 196 | Brier 0.2664
+    Nov 25-27 DK-priced        raw      n=86 Unders 79% | picks 46-40 (53.5%) | 55%+ picks 61.0% of 59 | Brier 0.2421
+    Nov 25-27 DK-priced        centered n=86 Unders 51% | picks 50-36 (58.1%) | 55%+ picks 51.7% of 58 | Brier 0.2657
+    both                       raw      n=398 Unders 72% | picks 216-182 (54.3%) | 55%+ picks 56.3% of 279 | Brier 0.2647
+    both                       centered n=398 Unders 51% | picks 213-185 (53.5%) | 55%+ picks 56.7% of 254 | Brier 0.2662
+    Centering balances Over/Under (72% -> 51% Unders) at about the same hit rate. Not applied unless Chris decides.

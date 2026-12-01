@@ -355,3 +355,10 @@ early/late periods, freeze, checks a-k).
        the model's Overs and Unders; hit rate when the model is MORE Under than DK by 5+ pts and MORE Over by 5+ pts; Brier
        model vs DK. Information only (too few props for pass/fail); no model change unless Chris decides after seeing it.
     (Nov 30, Chris: "Add the coin flip rule to the college card too") B also applies to the college card's slate-centered totals.
+33. (Dec 1 ~7:30 PM CT, Chris: "review the under picks, the model seems ... back to leaning towards unders". Written BEFORE
+    the result.) Finding that prompted it: on 312 graded DK lines (Nov 29 + SNF) the props model said Over 43% on average,
+    Overs hit 53%; it picked Under 70% of the time. Test: SLATE-CENTERED props (same idea as college totals, amendment 24):
+    for each day's slate and stat, shift every model Over chance by (0.5 - median model Over chance on that slate's DK lines);
+    uses no results, so no leak. Compare raw vs centered on (1) the 312 Nov 29/SNF DK lines and (2) the 86 DK-priced props
+    of Nov 25-27 (dk_check): Over/Under share, hit rate of picks, hit rate of picks 55%+, Brier. Information for Chris; the
+    card changes only if Chris decides.
