@@ -282,3 +282,5 @@ parlay_card.py --skip-cap at 6:49 CT. His call - not counted in the model record
       2026 DK lines        B dk-list  n= 1852 | model Over 48.2% vs actual 46.0% | Under picks  55% | picks 53.8% | 55%+ picks 55.7% of 1299 | Brier 0.2567
     Read: 2026 DK lines (Chris's book, weeks 1-12, 6168 props) are the main check. 2025 ESPN BET hit rates (~70%) look too good
     (Overs hit only ~35% there) - treated as a likely line-data issue (rule 7f), not relied on.
+    DECISION (Chris, Dec 1): "Keep current then" - props model unchanged (2014-19 fit, all players). Its Under lean stays
+    (about 2 pts more Under than DK 2026 results); the card bias check keeps flagging it.

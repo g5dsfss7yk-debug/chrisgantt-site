@@ -56,3 +56,5 @@ Chris's bets: MIN@WIS teaser Wis -2.5 / Over 30.5, $5 at -115, WON $9.34.
 
 Still open (proposed Nov 30, NOT approved): A) keep anytime TDs out of parlays (would change #4); B) totals with edge <0.5 out of
 parlays, labelled coin flip; C) test the prop Under lean on Chris's logged DK prices before any model change.
+
+Props model (Dec 1, Chris): KEEP the current props model after amendment 34 - see core/RESULTS.md.
