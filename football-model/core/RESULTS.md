@@ -229,3 +229,6 @@ SNF parlays (rule 6k skipped by Chris, TD slotted into each by my parlay order):
       receptions       n= 36 Under hit 72%  model said 59%  DK said 54%
       rushing_yards    n= 17 Under hit 47%  model said 61%  DK said 49%
     Nov 29 morning DK lines (no prices): model Overs 17-5, Unders 30-38. Two small samples point opposite ways - no model change (information only).
+
+## Nov 30 2026 MNF CAR@TB - 3 parlays with rule 6k skipped (Chris)
+parlay_card.py --skip-cap at 6:49 CT. His call - not counted in the model record.
