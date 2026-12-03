@@ -456,3 +456,10 @@ fav + Over 24.8% / 23.1% / 26.3%; dog + Over 24.8% / 25.8% / 26.6%; fav + Under 
 Same-game teasers (dog 1.5..2.5 +6 with total 6): + Under 55.8% / 50.1% / 47.2%; + Over 48.2% / 51.6% / 54.9%.
 Compare: 2-team teaser of two rule-T dogs in DIFFERENT games 58.2% / 62.2% / 63.3% (amendment 41).
 Verdict: none passes in both periods at the 2-team -120 teaser bar (54.5%); dog + total teasers are weaker than dog + dog.
+
+## Rule T dog teaser legs by total (amendment 43, Dec 3; core/results/teaser_lowtotal.txt). Needs 73.9%.
+- total <= 44: 77.8% of 99 / 78.7% of 178 / 78.9% of 76 (2024-26) - "fails" only on count (99, one short of 100).
+- total > 44: 75.6% of 131 / 76.0% of 225 / 78.2% of 87 - PASSES. All legs: 76.5% / 77.2% - PASSES.
+- 2-team same-week, both legs: <= 44 65.6% of 32 / 71.2% of 111 / 77.0% of 61; > 44 52.9% of 70 / 61.7% of 133 / 60.0% of 60 (small counts).
+- Diagnostic 40.5-44 (KC@LA 43.5): 79.7% / 78.9% / 80.4%. 48.5+: 66.0% / 72.2% / 82.9%.
+Verdict: no change - both splits clear 73.9% per leg; low totals a little higher, not enough games to make it its own rule.

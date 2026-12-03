@@ -423,3 +423,9 @@ early/late periods, freeze, checks a-k).
     Report: both-hit rate, the rate if the legs were unrelated (product of each leg's rate) and the lift, and the price the
     combo breaks even at (American odds). DK's same-game prices are NOT assumed - Chris reads them on the slip.
     Verdict: a combo is worth betting only at a DK price above its break-even in BOTH periods. Card changes only if Chris decides.
+43. (Dec 3 ~6:10 PM CT, Chris: "Test 2 too, dog teaser with low totals". Written BEFORE any result.)
+    Rule T legs (NFL dog +1.5..+2.5 at the closing line, teased 6), split by closing total <= 44 vs > 44 (44 = the
+    cut the retired v2 dig used; not re-chosen). Periods 2011-17 / 2018-26 as rule T, last 3 seasons 2024-26, season by
+    season. Pass = 73.9% per leg both periods, 100+ each, pushes out. Also: 2-team same-week combos with both legs <= 44.
+    Diagnostic only (not a pass rule): total bands <=40, 40.5-44, 44.5-48, 48.5+.
+    If <= 44 passes and > 44 fails, Chris decides whether the card's teaser leg changes. Card changes only if Chris decides.
