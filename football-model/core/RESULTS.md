@@ -463,3 +463,10 @@ Verdict: none passes in both periods at the 2-team -120 teaser bar (54.5%); dog 
 - 2-team same-week, both legs: <= 44 65.6% of 32 / 71.2% of 111 / 77.0% of 61; > 44 52.9% of 70 / 61.7% of 133 / 60.0% of 60 (small counts).
 - Diagnostic 40.5-44 (KC@LA 43.5): 79.7% / 78.9% / 80.4%. 48.5+: 66.0% / 72.2% / 82.9%.
 Verdict: no change - both splits clear 73.9% per leg; low totals a little higher, not enough games to make it its own rule.
+
+## Moneyline parlays of the card's winner picks (amendment 44, Dec 3; core/results/ml_parlays.txt)
+Closing moneylines (nflverse, not DK), same-week combos. ROI per $1, 2011-17 / 2018-26 / 2024-26. ALL FAIL.
+- All picks: singles -0.7% / -3.0% / -1.9%; 2-leg -2.4% / -6.0% / -3.4%; 3-leg -4.6% / -9.1% / -4.3%.
+- Model chance 60%+: 2-leg +0.4% / -3.5% / +2.8%; 3-leg +1.9% / -4.4% / +5.9% (2018-26 loses).
+- Model chance 70%+: 2-leg +1.6% / -3.4% / -12.9%; 3-leg +6.5% / -7.1% / -20.1%.
+Parlaying picks that lose singly loses more. Winner picks hit ~67% (72-79% at 60%+/70%+), but the price already covers it.

@@ -429,3 +429,11 @@ early/late periods, freeze, checks a-k).
     season. Pass = 73.9% per leg both periods, 100+ each, pushes out. Also: 2-team same-week combos with both legs <= 44.
     Diagnostic only (not a pass rule): total bands <=40, 40.5-44, 44.5-48, 48.5+.
     If <= 44 passes and > 44 fails, Chris decides whether the card's teaser leg changes. Card changes only if Chris decides.
+44. (Dec 3 ~6:15 PM CT, Chris: "No 4 but do 5" - moneyline parlays of the card's winner picks. Written BEFORE any result.)
+    Picks = the card's STRAIGHT-UP PICK (walk-forward model, H from nfl_test.json, side with model chance > 50%), priced at
+    the nflverse closing moneyline. Parlays = every 2-leg and every 3-leg combination of picks in the SAME week; payout =
+    product of the legs' decimal odds; a tied game drops the combo. Periods EARLY 2011-17 / LATE 2018-26 + last 3 seasons
+    2024-26 + season by season. Report hit rate and ROI per $1. Singles shown for reference.
+    Subsets (Claude's choice, listed for Chris): model chance 60%+ and 70%+ on every leg.
+    Verdict: ROI > 0 in BOTH periods with 100+ combos each. Combos share games, so no p-value is claimed. DK's own parlay
+    prices are NOT assumed. Card changes only if Chris decides.
