@@ -1,18 +1,18 @@
-core NFL card - 2026-12-03 20:56 UTC. DK lines/injuries/weather from ESPN.
+core NFL card - 2026-12-03 23:48 UTC. DK lines/injuries/weather from ESPN.
 PROVEN TO MAKE MONEY: only the 6-pt teaser leg on dogs +1.5..+2.5 (76.5% / 77.1%, needs 73.9%). Everything else on this card is a LEAN - a pick, not a proven edge.
 STRAIGHT-UP PICKS: the model picks the winner right about 2 of 3 times, but betting every one at the moneyline lost (-3.5% / -1.9%).
 ** Ratings use play-by-play through 2026 week 12. Totals CENTERED (amendment 22/23): recent drift +0.5 pts removed - Overs/Unders balanced.
 
 KC @ LA  Thu Dec 03 07:15 PM CT
-  SPREAD  LA +1.5 (-121.0)  model: KC by 1.1, centered edge 0.2 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
-  STRAIGHT-UP PICK  KC (-113) model chance 53%: good bet at this price by the model (needs 53%, value +0%) - NOT proven
-  TOTAL   Over 43.5 (-107.0)  model 46.6 - drift +0.5 = centered edge +2.6  LEAN (centered: 55.4% 2021-23 / 50.6% 2024-26)
+  SPREAD  LA +1.5 (-127.0)  model: KC by 1.1, centered edge 0.2 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
+  STRAIGHT-UP PICK  KC (-108) model chance 53%: good bet at this price by the model (needs 52%, value +1%) - NOT proven
+  TOTAL   Over 43.5 (-102.0)  model 46.6 - drift +0.5 = centered edge +2.6  LEAN (centered: 55.4% 2021-23 / 50.6% 2024-26)
   DEFENSE KC: pass D 10, run D 1, pass rush 17, takeaways 23, big plays allowed 1, success allowed 7 | composite +1.21 (rank 4 of 32)
     last 3 games: pass EPA allowed -0.27 (rank 3), rush EPA allowed -0.17 (rank 2), sacks on 10% of dropbacks (rank 11), takeaways 0.7/game (rank 16), big plays 2% (rank 1) | last-3 rank 2 of 32
   DEFENSE LA: pass D 3, run D 3, pass rush 22, takeaways 3, big plays allowed 17, success allowed 6 | composite +1.24 (rank 3 of 32)
     last 3 games: pass EPA allowed -0.34 (rank 1), rush EPA allowed -0.17 (rank 4), sacks on 12% of dropbacks (rank 6), takeaways 2.3/game (rank 2), big plays 6% (rank 17) | last-3 rank 1 of 32
   DEFENSE-FIRST (live test, no record yet): LA +1.5 (model KC by 1.4, edge 0.1); Under 43.5 (model 38.6, edge 4.9)
-  >> PLAY: TEASER LEG LA +1.5 -> +7.5 (the only PROVEN bet) | SPREAD LA +1.5 (-121.0) edge 0.2 | TOTAL Over 43.5 (-107.0) edge 2.6  [LEAN unless it says PROVEN]
+  >> PLAY: TEASER LEG LA +1.5 -> +7.5 (the only PROVEN bet) | SPREAD LA +1.5 (-127.0) edge 0.2 | TOTAL Over 43.5 (-102.0) edge 2.6  [LEAN unless it says PROVEN]
   >> TEASER LEG  LA +1.5 -> +7.5  TESTED PICK (76.5% of 230 2011-17 / 77.1% of 402 2018-26; needs 73.9%/leg at -120 - read DK's teaser price on the slip)
   ** KC starter RG Trey Smith: Out
   ** KC starter RT Jaylon Moore: Out
@@ -22,8 +22,8 @@ KC @ LA  Thu Dec 03 07:15 PM CT
   ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team. Re-run ~90 min before kickoff (inactives).
 
 DET @ ATL  Sun Dec 06 12:00 PM CT
-  SPREAD  DET -5.5 (-105.0)  model: DET by 5.3, centered edge 0.0 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
-  STRAIGHT-UP PICK  DET (-250) model chance 66%: NOT a good bet at this price (DK needs 71%, model says 66%)
+  SPREAD  ATL +5.5 (-115.0)  model: DET by 5.2, centered edge 0.1 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
+  STRAIGHT-UP PICK  DET (-247) model chance 66%: NOT a good bet at this price (DK needs 71%, model says 66%)
   TOTAL   Over 54.5 (-114.0)  model 56.0 - drift +0.5 = centered edge +1.0  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
   DEFENSE DET: pass D 18, run D 25, pass rush 3, takeaways 26, big plays allowed 18, success allowed 19 | composite -0.08 (rank 20 of 32)
     last 3 games: pass EPA allowed -0.09 (rank 12), rush EPA allowed +0.04 (rank 26), sacks on 13% of dropbacks (rank 3), takeaways 0.7/game (rank 16), big plays 4% (rank 7) | last-3 rank 12 of 32
@@ -32,11 +32,10 @@ DET @ ATL  Sun Dec 06 12:00 PM CT
     last 3 games: pass EPA allowed +0.28 (rank 29), rush EPA allowed +0.09 (rank 32), sacks on 2% of dropbacks (rank 30), takeaways 0.3/game (rank 24), big plays 7% (rank 23) | last-3 rank 31 of 32
     TREND: ATL defense SLIPPING (season rank 25 -> last 3 rank 31)
   DEFENSE-FIRST (live test, no record yet): DET -5.5 (model DET by 7.3, edge 1.8); Over 54.5 (model 56.1, edge 1.6)
-  >> PLAY: SPREAD DET -5.5 (-105.0) edge 0.0 | TOTAL Over 54.5 (-114.0) edge 1.0  [LEAN unless it says PROVEN]
+  >> PLAY: SPREAD ATL +5.5 (-115.0) edge 0.1 | TOTAL Over 54.5 (-114.0) edge 1.0  [LEAN unless it says PROVEN]
   ** ATL starter WLB Cameron Thomas: Questionable - NOT VERIFIED
   ** ATL starter LILB Kendal Daniels: Questionable - NOT VERIFIED
   ** ATL starter SLB James Pearce Jr.: Questionable - NOT VERIFIED
-  ** ATL starter SS DeMarcco Hellams: Questionable - NOT VERIFIED
   ** DET starter LDE Derrick Moore: Questionable - NOT VERIFIED
   ** DET starter MLB Malcolm Rodriguez: Questionable - NOT VERIFIED
   ** DET starter SS Brian Branch: Questionable - NOT VERIFIED
@@ -47,9 +46,9 @@ DET @ ATL  Sun Dec 06 12:00 PM CT
   ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team. Re-run ~90 min before kickoff (inactives).
 
 JAX @ CHI  Sun Dec 06 12:00 PM CT
-  SPREAD  CHI -3 (-110.0)  model: CHI by 3.5, centered edge 0.3 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
-  STRAIGHT-UP PICK  CHI (-160) model chance 60%: NOT a good bet at this price (DK needs 62%, model says 60%)
-  TOTAL   Under 44.5 (-109.0)  model 44.0 - drift +0.5 = centered edge -1.0  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
+  SPREAD  CHI -3 (-113.0)  model: CHI by 3.3, centered edge 0.1 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
+  STRAIGHT-UP PICK  CHI (-164) model chance 60%: NOT a good bet at this price (DK needs 62%, model says 60%)
+  TOTAL   Under 44.5 (-109.0)  model 44.1 - drift +0.5 = centered edge -0.9  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
   DEFENSE JAX: pass D 11, run D 2, pass rush 26, takeaways 21, big plays allowed 2, success allowed 13 | composite +0.68 (rank 10 of 32)
     last 3 games: pass EPA allowed +0.12 (rank 23), rush EPA allowed -0.02 (rank 20), sacks on 4% of dropbacks (rank 27), takeaways 0.3/game (rank 24), big plays 4% (rank 6) | last-3 rank 25 of 32
     TREND: JAX defense SLIPPING (season rank 10 -> last 3 rank 25)
@@ -57,30 +56,28 @@ JAX @ CHI  Sun Dec 06 12:00 PM CT
     last 3 games: pass EPA allowed -0.16 (rank 6), rush EPA allowed +0.05 (rank 27), sacks on 8% of dropbacks (rank 17), takeaways 1.7/game (rank 6), big plays 7% (rank 24) | last-3 rank 19 of 32
     TREND: CHI defense SLIPPING (season rank 13 -> last 3 rank 19)
   DEFENSE-FIRST (live test, no record yet): JAX +3 (model CHI by 1.8, edge 1.2); Under 44.5 (model 42.6, edge 1.9)
-  >> PLAY: SPREAD CHI -3 (-110.0) edge 0.3 | TOTAL Under 44.5 (-109.0) edge 1.0  [LEAN unless it says PROVEN]
+  >> PLAY: SPREAD CHI -3 (-113.0) edge 0.1 | TOTAL Under 44.5 (-109.0) edge 0.9  [LEAN unless it says PROVEN]
   ** CHI starter NB Kyler Gordon: Questionable - NOT VERIFIED
   ** CHI starter RT Darnell Wright: Questionable - NOT VERIFIED
   ** JAX starter WR Parker Washington: Questionable - NOT VERIFIED
-  ** JAX starter RT Wyatt Milum: Questionable - NOT VERIFIED
   ** JAX starter TE Brenton Strange: Questionable - NOT VERIFIED
   ** JAX starter RB Bhayshul Tuten: Questionable - NOT VERIFIED
-  ** weather (ESPN forecast): 49F, gusts 14 mph, precip 80% (forecast gusts used as wind - not tested) - BAD WEATHER: passing/receiving/receptions Overs NOT VERIFIED
+  ** weather (ESPN forecast): 50F, gusts 14 mph, precip 80% (forecast gusts used as wind - not tested) - BAD WEATHER: passing/receiving/receptions Overs NOT VERIFIED
   ** CHANGE: total moved 47.5 -> 44.5 since the opener (DK via ESPN)
   ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team. Re-run ~90 min before kickoff (inactives).
 
 CIN @ CLE  Sun Dec 06 12:00 PM CT
-  SPREAD  CIN -7 (-112.0)  model: CIN by 8.2, centered edge 1.4 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
-  STRAIGHT-UP PICK  CIN (-353) model chance 73%: NOT a good bet at this price (DK needs 78%, model says 73%)
-  TOTAL   Under 42.5 (-104.0)  model 38.4 - drift +0.5 = centered edge -4.7  LEAN (centered: 55.4% 2021-23 / 50.6% 2024-26)
+  SPREAD  CIN -7 (-112.0)  model: CIN by 8.1, centered edge 1.3 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
+  STRAIGHT-UP PICK  CIN (-354) model chance 73%: NOT a good bet at this price (DK needs 78%, model says 73%)
+  TOTAL   Under 42.5 (-104.0)  model 38.3 - drift +0.5 = centered edge -4.7  LEAN (centered: 55.4% 2021-23 / 50.6% 2024-26)
   DEFENSE CIN: pass D 16, run D 18, pass rush 10, takeaways 25, big plays allowed 22, success allowed 9 | composite -0.06 (rank 19 of 32)
     last 3 games: pass EPA allowed -0.16 (rank 7), rush EPA allowed -0.14 (rank 6), sacks on 10% of dropbacks (rank 12), takeaways 0.3/game (rank 24), big plays 4% (rank 5) | last-3 rank 8 of 32
     TREND: CIN defense IMPROVING (season rank 19 -> last 3 rank 8)
   DEFENSE CLE: pass D 17, run D 22, pass rush 4, takeaways 17, big plays allowed 27, success allowed 10 | composite +0.24 (rank 14 of 32)
     last 3 games: pass EPA allowed +0.00 (rank 18), rush EPA allowed -0.13 (rank 8), sacks on 12% of dropbacks (rank 4), takeaways 0.7/game (rank 16), big plays 6% (rank 18) | last-3 rank 9 of 32
   DEFENSE-FIRST (live test, no record yet): CLE +7 (model CIN by 6.1, edge 0.9); Under 42.5 (model 42.1, edge 0.4)
-  >> PLAY: SPREAD CIN -7 (-112.0) edge 1.4 | TOTAL Under 42.5 (-104.0) edge 4.7  [LEAN unless it says PROVEN]
+  >> PLAY: SPREAD CIN -7 (-112.0) edge 1.3 | TOTAL Under 42.5 (-104.0) edge 4.7  [LEAN unless it says PROVEN]
   ** CLE starter LDT Mason Graham: Questionable - NOT VERIFIED
-  ** CLE starter SS Grant Delpit: Questionable - NOT VERIFIED
   ** CLE starter WR Denzel Boston: Questionable - NOT VERIFIED
   ** CLE starter TE Harold Fannin Jr.: Questionable - NOT VERIFIED
   ** QB CHANGE: CLE starter Shedeur Sanders did not start the last game - NOT VERIFIED
@@ -91,27 +88,28 @@ CIN @ CLE  Sun Dec 06 12:00 PM CT
 
 WAS @ TEN  Sun Dec 06 12:00 PM CT
   SPREAD  WAS -3.5 (-112.0)  model: WAS by 4.0, centered edge 0.7 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
-  STRAIGHT-UP PICK  WAS (-209) model chance 62%: NOT a good bet at this price (DK needs 68%, model says 62%)
-  TOTAL   Under 43.5 (-113.0)  model 40.2 - drift +0.5 = centered edge -3.8  LEAN (centered: 55.4% 2021-23 / 50.6% 2024-26)
+  STRAIGHT-UP PICK  WAS (-212) model chance 62%: NOT a good bet at this price (DK needs 68%, model says 62%)
+  TOTAL   Under 43.5 (-113.0)  model 40.1 - drift +0.5 = centered edge -3.9  LEAN (centered: 55.4% 2021-23 / 50.6% 2024-26)
   DEFENSE WAS: pass D 8, run D 10, pass rush 32, takeaways 2, big plays allowed 8, success allowed 25 | composite +0.53 (rank 12 of 32)
     last 3 games: pass EPA allowed -0.14 (rank 10), rush EPA allowed -0.17 (rank 3), sacks on 3% of dropbacks (rank 28), takeaways 2.0/game (rank 3), big plays 6% (rank 15) | last-3 rank 6 of 32
     TREND: WAS defense IMPROVING (season rank 12 -> last 3 rank 6)
   DEFENSE TEN: pass D 31, run D 29, pass rush 30, takeaways 15, big plays allowed 31, success allowed 32 | composite -2.36 (rank 32 of 32)
     last 3 games: pass EPA allowed +0.53 (rank 32), rush EPA allowed +0.08 (rank 30), sacks on 2% of dropbacks (rank 31), takeaways 0.3/game (rank 24), big plays 11% (rank 31) | last-3 rank 32 of 32
   DEFENSE-FIRST (live test, no record yet): WAS -3.5 (model WAS by 12.2, edge 8.7); Over 43.5 (model 47.2, edge 3.7)
-  >> PLAY: SPREAD WAS -3.5 (-112.0) edge 0.7 | TOTAL Under 43.5 (-113.0) edge 3.8  [LEAN unless it says PROVEN]
+  >> PLAY: SPREAD WAS -3.5 (-112.0) edge 0.7 | TOTAL Under 43.5 (-113.0) edge 3.9  [LEAN unless it says PROVEN]
   ** TEN starter LDT John Franklin-Myers: Questionable - NOT VERIFIED
-  ** TEN starter NB Alontae Taylor: Questionable - NOT VERIFIED
   ** TEN starter WR Carnell Tate: Questionable - NOT VERIFIED
-  ** weather (ESPN forecast): 64F, gusts 24 mph, precip 49% (forecast gusts used as wind - not tested) - BAD WEATHER: passing/receiving/receptions Overs NOT VERIFIED
+  ** TEN starter LT Dan Moore Jr.: Questionable - NOT VERIFIED
+  ** WAS starter NB Amik Robertson: Questionable - NOT VERIFIED
+  ** weather (ESPN forecast): 68F, gusts 24 mph, precip 49% (forecast gusts used as wind - not tested) - BAD WEATHER: passing/receiving/receptions Overs NOT VERIFIED
   ** CHANGE: spread (home) moved +1.5 -> +3.5 since the opener (DK via ESPN)
   ** CHANGE: total moved 46.5 -> 43.5 since the opener (DK via ESPN)
   ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team. Re-run ~90 min before kickoff (inactives).
 
 GB @ NO  Sun Dec 06 12:00 PM CT
-  SPREAD  GB -5.5 (-122.0)  model: GB by 5.5, centered edge 0.3 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
-  STRAIGHT-UP PICK  GB (-278) model chance 66%: NOT a good bet at this price (DK needs 74%, model says 66%)
-  TOTAL   Over 43.5 (-109.0)  model 45.3 - drift +0.5 = centered edge +1.2  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
+  SPREAD  GB -5.5 (-122.0)  model: GB by 5.7, centered edge 0.4 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
+  STRAIGHT-UP PICK  GB (-278) model chance 67%: NOT a good bet at this price (DK needs 74%, model says 67%)
+  TOTAL   Over 43.5 (-109.0)  model 45.4 - drift +0.5 = centered edge +1.4  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
   DEFENSE GB: pass D 12, run D 14, pass rush 19, takeaways 7, big plays allowed 5, success allowed 16 | composite +0.79 (rank 8 of 32)
     last 3 games: pass EPA allowed -0.05 (rank 14), rush EPA allowed +0.00 (rank 22), sacks on 7% of dropbacks (rank 19), takeaways 1.7/game (rank 6), big plays 7% (rank 22) | last-3 rank 18 of 32
     TREND: GB defense SLIPPING (season rank 8 -> last 3 rank 18)
@@ -119,56 +117,54 @@ GB @ NO  Sun Dec 06 12:00 PM CT
   RUN-D MISMATCH: NO run defense (top 25%) vs GB run offense (worst 25%)
     last 3 games: pass EPA allowed -0.01 (rank 16), rush EPA allowed -0.07 (rank 11), sacks on 8% of dropbacks (rank 16), takeaways 0.7/game (rank 16), big plays 5% (rank 8) | last-3 rank 15 of 32
   DEFENSE-FIRST (live test, no record yet): GB -5.5 (model GB by 7.4, edge 1.9); Under 43.5 (model 41.6, edge 1.9)
-  >> PLAY: SPREAD GB -5.5 (-122.0) edge 0.3 | TOTAL Over 43.5 (-109.0) edge 1.2  [LEAN unless it says PROVEN]
+  >> PLAY: SPREAD GB -5.5 (-122.0) edge 0.4 | TOTAL Over 43.5 (-109.0) edge 1.4  [LEAN unless it says PROVEN]
   ** NOT VERIFIED: NO QB Tyler Shough is Out on ESPN - QB inputs use him
+  ** NO starter RCB Martin Emerson Jr.: Questionable - NOT VERIFIED
   ** NO starter LG David Edwards: Questionable - NOT VERIFIED
   ** NO starter TE Juwan Johnson: Questionable - NOT VERIFIED
-  ** GB starter SLB Micah Parsons: Questionable - NOT VERIFIED
-  ** GB starter WR Christian Watson: Questionable - NOT VERIFIED
+  ** GB starter LCB Keisean Nixon: Questionable - NOT VERIFIED
+  ** GB starter NB Javon Bullard: Questionable - NOT VERIFIED
   ** GB starter RB Josh Jacobs: Questionable - NOT VERIFIED
   ** weather: dome/closed roof
   ** CHANGE: total moved 45.5 -> 43.5 since the opener (DK via ESPN)
   ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team. Re-run ~90 min before kickoff (inactives).
 
 SF @ NYG  Sun Dec 06 12:00 PM CT
-  SPREAD  SF -6.5 (-112.0)  model: SF by 7.5, centered edge 1.2 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
-  STRAIGHT-UP PICK  SF (-311) model chance 72%: NOT a good bet at this price (DK needs 76%, model says 72%)
-  TOTAL   Under 46.5 (-115.0)  model 43.0 - drift +0.5 = centered edge -4.0  LEAN (centered: 55.4% 2021-23 / 50.6% 2024-26)
+  SPREAD  SF -6.5 (-115.0)  model: SF by 7.3, centered edge 1.0 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
+  STRAIGHT-UP PICK  SF (-314) model chance 71%: NOT a good bet at this price (DK needs 76%, model says 71%)
+  TOTAL   Under 46.5 (-115.0)  model 42.9 - drift +0.5 = centered edge -4.2  LEAN (centered: 55.4% 2021-23 / 50.6% 2024-26)
   DEFENSE SF: pass D 9, run D 19, pass rush 16, takeaways 6, big plays allowed 16, success allowed 18 | composite +0.55 (rank 11 of 32)
     last 3 games: pass EPA allowed -0.11 (rank 11), rush EPA allowed +0.03 (rank 25), sacks on 9% of dropbacks (rank 14), takeaways 1.7/game (rank 6), big plays 6% (rank 20) | last-3 rank 14 of 32
   DEFENSE NYG: pass D 15, run D 21, pass rush 29, takeaways 9, big plays allowed 25, success allowed 15 | composite -0.24 (rank 21 of 32)
     last 3 games: pass EPA allowed -0.00 (rank 17), rush EPA allowed -0.03 (rank 19), sacks on 3% of dropbacks (rank 29), takeaways 1.7/game (rank 6), big plays 8% (rank 28) | last-3 rank 23 of 32
   DEFENSE-FIRST (live test, no record yet): SF -6.5 (model SF by 8.9, edge 2.4); Under 46.5 (model 45.9, edge 0.6)
-  >> PLAY: SPREAD SF -6.5 (-112.0) edge 1.2 | TOTAL Under 46.5 (-115.0) edge 4.0  [LEAN unless it says PROVEN]
-  ** NYG starter SLB Abdul Carter: Questionable - NOT VERIFIED
+  >> PLAY: SPREAD SF -6.5 (-115.0) edge 1.0 | TOTAL Under 46.5 (-115.0) edge 4.2  [LEAN unless it says PROVEN]
   ** NYG starter WR Malik Nabers: Questionable - NOT VERIFIED
   ** NYG starter RB Cam Skattebo: Questionable - NOT VERIFIED
-  ** SF starter RDT DeForest Buckner: Questionable - NOT VERIFIED
-  ** SF starter NB Upton Stout: Questionable - NOT VERIFIED
+  ** SF starter FS Ji'Ayir Brown: Questionable - NOT VERIFIED
+  ** SF starter WR Mike Evans: Questionable - NOT VERIFIED
   ** QB CHANGE: SF starter Brock Purdy did not start the last game - NOT VERIFIED
-  ** weather (ESPN forecast): 46F, gusts 24 mph, precip 5% (forecast gusts used as wind - not tested) - BAD WEATHER: passing/receiving/receptions Overs NOT VERIFIED
+  ** weather (ESPN forecast): 47F, gusts 24 mph, precip 5% (forecast gusts used as wind - not tested) - BAD WEATHER: passing/receiving/receptions Overs NOT VERIFIED
   ** CHANGE: spread (home) moved +3 -> +6.5 since the opener (DK via ESPN)
   ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team. Re-run ~90 min before kickoff (inactives).
 
 LAC @ TB  Sun Dec 06 12:00 PM CT
-  SPREAD  TB -6 (-113.0)  model: TB by 6.3, centered edge 0.1 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
-  STRAIGHT-UP PICK  TB (-297) model chance 68%: NOT a good bet at this price (DK needs 75%, model says 68%)
-  TOTAL   Under 40.5 (-109.0)  model 41.0 - drift +0.5 = centered edge -0.0  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
+  SPREAD  TB -6 (-110.0)  model: TB by 6.3, centered edge 0.1 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
+  STRAIGHT-UP PICK  TB (-291) model chance 68%: NOT a good bet at this price (DK needs 74%, model says 68%)
+  TOTAL   Under 41.5 (-114.0)  model 41.8 - drift +0.5 = centered edge -0.2  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
   DEFENSE LAC: pass D 27, run D 32, pass rush 27, takeaways 14, big plays allowed 20, success allowed 30 | composite -1.51 (rank 29 of 32)
     last 3 games: pass EPA allowed +0.20 (rank 27), rush EPA allowed +0.07 (rank 28), sacks on 6% of dropbacks (rank 22), takeaways 1.0/game (rank 12), big plays 6% (rank 16) | last-3 rank 27 of 32
   DEFENSE TB: pass D 4, run D 9, pass rush 28, takeaways 1, big plays allowed 11, success allowed 20 | composite +0.85 (rank 7 of 32)
   TURNOVER MISMATCH: TB takeaways (top 25%) vs LAC giveaways (worst 25%)
     last 3 games: pass EPA allowed -0.30 (rank 2), rush EPA allowed -0.10 (rank 10), sacks on 2% of dropbacks (rank 32), takeaways 3.0/game (rank 1), big plays 5% (rank 12) | last-3 rank 3 of 32
-  DEFENSE-FIRST (live test, no record yet): TB -6 (model TB by 13.1, edge 7.1); Over 40.5 (model 41.8, edge 1.3)
-  >> PLAY: SPREAD TB -6 (-113.0) edge 0.1 | TOTAL Under 40.5 (-109.0) edge 0.0 (COIN FLIP: edge under 0.5 - not a parlay leg)  [LEAN unless it says PROVEN]
-  ** TB starter LDE Calijah Kancey: Questionable - NOT VERIFIED
+  DEFENSE-FIRST (live test, no record yet): TB -6 (model TB by 13.1, edge 7.1); Over 41.5 (model 42.8, edge 1.3)
+  >> PLAY: SPREAD TB -6 (-110.0) edge 0.1 | TOTAL Under 41.5 (-114.0) edge 0.2 (COIN FLIP: edge under 0.5 - not a parlay leg)  [LEAN unless it says PROVEN]
   ** TB starter FS Antoine Winfield Jr.: Questionable - NOT VERIFIED
-  ** LAC starter WLB Tuli Tuipulotu: Questionable - NOT VERIFIED
   ** LAC starter LILB Daiyan Henley: Questionable - NOT VERIFIED
   ** QB CHANGE: LAC starter Justin Herbert did not start the last game - NOT VERIFIED
-  ** weather (ESPN forecast): 83F, gusts 14 mph, precip 1% (forecast gusts used as wind - not tested)
+  ** weather (ESPN forecast): 84F, gusts 14 mph, precip 1% (forecast gusts used as wind - not tested)
   ** CHANGE: spread (home) moved +1.5 -> -6 since the opener (DK via ESPN)
-  ** CHANGE: total moved 46.5 -> 40.5 since the opener (DK via ESPN)
+  ** CHANGE: total moved 46.5 -> 41.5 since the opener (DK via ESPN)
   ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team. Re-run ~90 min before kickoff (inactives).
 
 MIA @ DEN  Sun Dec 06 03:05 PM CT
@@ -190,14 +186,14 @@ MIA @ DEN  Sun Dec 06 03:05 PM CT
   ** MIA starter RCB JuJu Brents: Questionable - NOT VERIFIED
   ** MIA starter NB Chris Johnson: Questionable - NOT VERIFIED
   ** MIA starter RT Austin Jackson: Questionable - NOT VERIFIED
-  ** weather (ESPN forecast): 33F, gusts 1 mph, precip 51% (forecast gusts used as wind - not tested) - BAD WEATHER: passing/receiving/receptions Overs NOT VERIFIED
+  ** weather (ESPN forecast): 34F, gusts 1 mph, precip 49% (forecast gusts used as wind - not tested)
   ** CHANGE: spread (home) moved -9.5 -> -16.5 since the opener (DK via ESPN)
   ** CHANGE: total moved 42.5 -> 36.5 since the opener (DK via ESPN)
   ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team. Re-run ~90 min before kickoff (inactives).
 
 PHI @ ARI  Sun Dec 06 03:05 PM CT
-  SPREAD  ARI +4.5 (-110.0)  model: PHI by 3.4, centered edge 0.9 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
-  STRAIGHT-UP PICK  PHI (-219) model chance 60%: NOT a good bet at this price (DK needs 69%, model says 60%)
+  SPREAD  ARI +4.5 (-110.0)  model: PHI by 3.6, centered edge 0.7 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
+  STRAIGHT-UP PICK  PHI (-216) model chance 61%: NOT a good bet at this price (DK needs 68%, model says 61%)
   TOTAL   Over 38.5 (-104.0)  model 39.5 - drift +0.5 = centered edge +0.5  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
   DEFENSE PHI: pass D 26, run D 5, pass rush 15, takeaways 28, big plays allowed 14, success allowed 8 | composite +0.01 (rank 18 of 32)
   RUN-D MISMATCH: PHI run defense (top 25%) vs ARI run offense (worst 25%)
@@ -205,13 +201,12 @@ PHI @ ARI  Sun Dec 06 03:05 PM CT
   DEFENSE ARI: pass D 29, run D 15, pass rush 24, takeaways 30, big plays allowed 6, success allowed 24 | composite -0.71 (rank 26 of 32)
     last 3 games: pass EPA allowed +0.27 (rank 28), rush EPA allowed +0.02 (rank 24), sacks on 4% of dropbacks (rank 26), takeaways 0.7/game (rank 16), big plays 5% (rank 10) | last-3 rank 28 of 32
   DEFENSE-FIRST (live test, no record yet): PHI -4.5 (model PHI by 6.7, edge 2.2); Over 38.5 (model 39.9, edge 1.4)
-  >> PLAY: SPREAD ARI +4.5 (-110.0) edge 0.9 | TOTAL Over 38.5 (-104.0) edge 0.5 (COIN FLIP: edge under 0.5 - not a parlay leg)  [LEAN unless it says PROVEN]
+  >> PLAY: SPREAD ARI +4.5 (-110.0) edge 0.7 | TOTAL Over 38.5 (-104.0) edge 0.5 (COIN FLIP: edge under 0.5 - not a parlay leg)  [LEAN unless it says PROVEN]
   ** NOT VERIFIED: ARI QB Carson Beck is Doubtful on ESPN - QB inputs use him
   ** NOT VERIFIED - BACKUP QB: Carson Beck (ARI) has 1 starts in the data (needs 4) - spread/total NOT VERIFIED
+  ** ARI starter SLB Zaven Collins: Questionable - NOT VERIFIED
   ** QB CHANGE: ARI starter Carson Beck did not start the last game - NOT VERIFIED
   ** NOT VERIFIED - BACKUP QB: Joe Milton III (PHI) has 3 starts in the data (needs 4) - spread/total NOT VERIFIED
-  ** PHI starter LCB Jonathan Jones: Questionable - NOT VERIFIED
-  ** PHI starter NB Cooper DeJean: Questionable - NOT VERIFIED
   ** PHI starter WR DeVonta Smith: Questionable - NOT VERIFIED
   ** PHI starter TE Dallas Goedert: Doubtful
   ** PHI starter RB Saquon Barkley: Questionable - NOT VERIFIED
@@ -221,19 +216,19 @@ PHI @ ARI  Sun Dec 06 03:05 PM CT
   ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team. Re-run ~90 min before kickoff (inactives).
 
 CAR @ MIN  Sun Dec 06 03:25 PM CT
-  SPREAD  MIN -7 (-108.0)  model: MIN by 8.2, centered edge 1.0 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
-  STRAIGHT-UP PICK  MIN (-317) model chance 73%: NOT a good bet at this price (DK needs 76%, model says 73%)
-  TOTAL   Over 44.5 (-103.0)  model 46.7 - drift +0.5 = centered edge +1.7  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
+  SPREAD  MIN -7 (-107.0)  model: MIN by 8.1, centered edge 0.9 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
+  STRAIGHT-UP PICK  MIN (-316) model chance 73%: NOT a good bet at this price (DK needs 76%, model says 73%)
+  TOTAL   Over 44.5 (-107.0)  model 46.6 - drift +0.5 = centered edge +1.6  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
   DEFENSE CAR: pass D 24, run D 12, pass rush 31, takeaways 8, big plays allowed 9, success allowed 27 | composite -0.26 (rank 22 of 32)
     last 3 games: pass EPA allowed +0.04 (rank 21), rush EPA allowed -0.19 (rank 1), sacks on 5% of dropbacks (rank 25), takeaways 2.0/game (rank 3), big plays 5% (rank 9) | last-3 rank 5 of 32
     TREND: CAR defense IMPROVING (season rank 22 -> last 3 rank 5)
   DEFENSE MIN: pass D 7, run D 17, pass rush 1, takeaways 4, big plays allowed 4, success allowed 17 | composite +1.72 (rank 1 of 32)
     last 3 games: pass EPA allowed +0.02 (rank 20), rush EPA allowed -0.07 (rank 12), sacks on 14% of dropbacks (rank 2), takeaways 2.0/game (rank 3), big plays 6% (rank 14) | last-3 rank 4 of 32
   DEFENSE-FIRST (live test, no record yet): MIN -7 (model MIN by 12.9, edge 5.9); Under 44.5 (model 41.6, edge 2.9)
-  >> PLAY: SPREAD MIN -7 (-108.0) edge 1.0 | TOTAL Over 44.5 (-103.0) edge 1.7  [LEAN unless it says PROVEN]
-  ** MIN starter RDE Jalen Redmond: Questionable - NOT VERIFIED
+  >> PLAY: SPREAD MIN -7 (-107.0) edge 0.9 | TOTAL Over 44.5 (-107.0) edge 1.6  [LEAN unless it says PROVEN]
   ** MIN starter RILB Blake Cashman: Questionable - NOT VERIFIED
   ** MIN starter LCB Isaiah Rodgers: Questionable - NOT VERIFIED
+  ** MIN starter LT Christian Darrisaw: Questionable - NOT VERIFIED
   ** CAR starter RILB Bobby Okereke: Questionable - NOT VERIFIED
   ** CAR starter SLB Jaelan Phillips: Questionable - NOT VERIFIED
   ** CAR starter LT Rasheed Walker: Questionable - NOT VERIFIED
@@ -244,9 +239,9 @@ CAR @ MIN  Sun Dec 06 03:25 PM CT
   ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team. Re-run ~90 min before kickoff (inactives).
 
 BUF @ NE  Sun Dec 06 03:25 PM CT
-  SPREAD  BUF -8.5 (-113.0)  model: BUF by 9.1, centered edge 0.8 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
-  STRAIGHT-UP PICK  BUF (-481) model chance 76%: NOT a good bet at this price (DK needs 83%, model says 76%)
-  TOTAL   Over 44.5 (-102.0)  model 45.1 - drift +0.5 = centered edge +0.0  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
+  SPREAD  BUF -8.5 (-113.0)  model: BUF by 9.2, centered edge 0.9 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
+  STRAIGHT-UP PICK  BUF (-478) model chance 76%: NOT a good bet at this price (DK needs 83%, model says 76%)
+  TOTAL   Under 44.5 (-117.0)  model 44.9 - drift +0.5 = centered edge -0.1  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
   DEFENSE BUF: pass D 1, run D 23, pass rush 23, takeaways 5, big plays allowed 7, success allowed 5 | composite +0.87 (rank 6 of 32)
   TURNOVER MISMATCH: BUF takeaways (top 25%) vs NE giveaways (worst 25%)
     last 3 games: pass EPA allowed -0.22 (rank 4), rush EPA allowed -0.05 (rank 17), sacks on 6% of dropbacks (rank 21), takeaways 1.3/game (rank 11), big plays 5% (rank 13) | last-3 rank 10 of 32
@@ -254,20 +249,21 @@ BUF @ NE  Sun Dec 06 03:25 PM CT
     last 3 games: pass EPA allowed +0.18 (rank 26), rush EPA allowed +0.01 (rank 23), sacks on 10% of dropbacks (rank 8), takeaways 1.0/game (rank 12), big plays 10% (rank 30) | last-3 rank 26 of 32
     TREND: NE defense SLIPPING (season rank 17 -> last 3 rank 26)
   DEFENSE-FIRST (live test, no record yet): BUF -8.5 (model BUF by 10.9, edge 2.4); Under 44.5 (model 42.6, edge 1.9)
-  >> PLAY: SPREAD BUF -8.5 (-113.0) edge 0.8 | TOTAL Over 44.5 (-102.0) edge 0.0 (COIN FLIP: edge under 0.5 - not a parlay leg)  [LEAN unless it says PROVEN]
+  >> PLAY: SPREAD BUF -8.5 (-113.0) edge 0.9 | TOTAL Under 44.5 (-117.0) edge 0.1 (COIN FLIP: edge under 0.5 - not a parlay leg)  [LEAN unless it says PROVEN]
   ** NE starter LDE Christian Barmore: Questionable - NOT VERIFIED
   ** NE starter LILB Christian Elliss: Questionable - NOT VERIFIED
   ** NE starter LCB Carlton Davis III: Questionable - NOT VERIFIED
+  ** NE starter C Jared Wilson: Questionable - NOT VERIFIED
   ** BUF starter LDE T.J. Sanders: Questionable - NOT VERIFIED
   ** BUF starter LCB Christian Benford: Questionable - NOT VERIFIED
   ** BUF starter RB James Cook III: Questionable - NOT VERIFIED
-  ** weather (ESPN forecast): 41F, gusts 8 mph, precip 4% (forecast gusts used as wind - not tested)
+  ** weather (ESPN forecast): 43F, gusts 8 mph, precip 4% (forecast gusts used as wind - not tested)
   ** CHANGE: spread (home) moved -1.5 -> +8.5 since the opener (DK via ESPN)
   ** CHANGE: total moved 48.5 -> 44.5 since the opener (DK via ESPN)
   ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team. Re-run ~90 min before kickoff (inactives).
 
 HOU @ PIT  Sun Dec 06 07:20 PM CT
-  SPREAD  PIT +2.5 (-105.0)  model: HOU by 1.7, centered edge 0.6 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
+  SPREAD  PIT +2.5 (-105.0)  model: HOU by 1.8, centered edge 0.5 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
   STRAIGHT-UP PICK  HOU (-133) model chance 55%: NOT a good bet at this price (DK needs 57%, model says 55%)
   TOTAL   Under 37.5 (-107.0)  model 36.2 - drift +0.5 = centered edge -1.8  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
   DEFENSE HOU: pass D 13, run D 16, pass rush 14, takeaways 22, big plays allowed 28, success allowed 2 | composite +0.13 (rank 16 of 32)
@@ -278,35 +274,34 @@ HOU @ PIT  Sun Dec 06 07:20 PM CT
     last 3 games: pass EPA allowed -0.17 (rank 5), rush EPA allowed -0.06 (rank 15), sacks on 8% of dropbacks (rank 18), takeaways 0.7/game (rank 16), big plays 4% (rank 4) | last-3 rank 11 of 32
     TREND: PIT defense SLIPPING (season rank 5 -> last 3 rank 11)
   DEFENSE-FIRST (live test, no record yet): PIT +2.5 (model PIT by 0.5, edge 3.0); Under 37.5 (model 35.0, edge 2.5)
-  >> PLAY: TEASER LEG PIT +2.5 -> +8.5 (the only PROVEN bet) | SPREAD PIT +2.5 (-105.0) edge 0.6 | TOTAL Under 37.5 (-107.0) edge 1.8  [LEAN unless it says PROVEN]
+  >> PLAY: TEASER LEG PIT +2.5 -> +8.5 (the only PROVEN bet) | SPREAD PIT +2.5 (-105.0) edge 0.5 | TOTAL Under 37.5 (-107.0) edge 1.8  [LEAN unless it says PROVEN]
   >> TEASER LEG  PIT +2.5 -> +8.5  TESTED PICK (76.5% of 230 2011-17 / 77.1% of 402 2018-26; needs 73.9%/leg at -120 - read DK's teaser price on the slip)
   ** PIT starter WR DK Metcalf: Questionable - NOT VERIFIED
   ** PIT starter TE Pat Freiermuth: Questionable - NOT VERIFIED
-  ** HOU starter LDE Will Anderson Jr.: Questionable - NOT VERIFIED
   ** HOU starter RB David Montgomery: Questionable - NOT VERIFIED
-  ** weather (ESPN forecast): 54F, gusts 21 mph, precip 49% (forecast gusts used as wind - not tested) - BAD WEATHER: passing/receiving/receptions Overs NOT VERIFIED
+  ** weather (ESPN forecast): 52F, gusts 21 mph, precip 49% (forecast gusts used as wind - not tested) - BAD WEATHER: passing/receiving/receptions Overs NOT VERIFIED
   ** CHANGE: total moved 41.5 -> 37.5 since the opener (DK via ESPN)
   ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team. Re-run ~90 min before kickoff (inactives).
 
 DAL @ SEA  Mon Dec 07 07:15 PM CT
-  SPREAD  DAL +6.5 (-105.0)  model: SEA by 5.4, centered edge 1.3 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
+  SPREAD  DAL +6.5 (-105.0)  model: SEA by 5.5, centered edge 1.2 (drift +0.2 removed)  LEAN (tested 49.5% of 1817 2011-17 / 50.9% of 2336 2018-26)
   STRAIGHT-UP PICK  SEA (-289) model chance 66%: NOT a good bet at this price (DK needs 74%, model says 66%)
-  TOTAL   Under 51.5 (-105.0)  model 51.6 - drift +0.5 = centered edge -0.4  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
+  TOTAL   Under 51.5 (-105.0)  model 51.9 - drift +0.5 = centered edge -0.1  LEAN (centered: 51.2% 2021-23 / 51.7% 2024-26)
   DEFENSE DAL: pass D 30, run D 30, pass rush 2, takeaways 24, big plays allowed 32, success allowed 29 | composite -1.56 (rank 30 of 32)
   PASS-RUSH MISMATCH: DAL pass rush (top 25%) vs SEA line that gives up sacks (worst 25%)
     last 3 games: pass EPA allowed +0.35 (rank 31), rush EPA allowed -0.01 (rank 21), sacks on 16% of dropbacks (rank 1), takeaways 0.3/game (rank 24), big plays 12% (rank 32) | last-3 rank 29 of 32
   DEFENSE SEA: pass D 2, run D 4, pass rush 13, takeaways 19, big plays allowed 3, success allowed 1 | composite +1.43 (rank 2 of 32)
     last 3 games: pass EPA allowed -0.15 (rank 8), rush EPA allowed -0.13 (rank 9), sacks on 10% of dropbacks (rank 10), takeaways 0.3/game (rank 24), big plays 4% (rank 3) | last-3 rank 7 of 32
   DEFENSE-FIRST (live test, no record yet): SEA -6.5 (model SEA by 15.5, edge 9.0); Over 51.5 (model 51.7, edge 0.2)
-  >> PLAY: SPREAD DAL +6.5 (-105.0) edge 1.3 | TOTAL Under 51.5 (-105.0) edge 0.4 (COIN FLIP: edge under 0.5 - not a parlay leg)  [LEAN unless it says PROVEN]
-  ** SEA starter RDE Jarran Reed: Questionable - NOT VERIFIED
-  ** SEA starter LG Quenton Nelson: Questionable - NOT VERIFIED
-  ** SEA starter RT Abraham Lucas: Questionable - NOT VERIFIED
+  >> PLAY: SPREAD DAL +6.5 (-105.0) edge 1.2 | TOTAL Under 51.5 (-105.0) edge 0.1 (COIN FLIP: edge under 0.5 - not a parlay leg)  [LEAN unless it says PROVEN]
+  ** SEA starter LDE Leonard Williams: Questionable - NOT VERIFIED
+  ** SEA starter RILB Ernest Jones IV: Questionable - NOT VERIFIED
+  ** SEA starter SLB Uchenna Nwosu: Questionable - NOT VERIFIED
   ** DAL starter LDE Quinnen Williams: Questionable - NOT VERIFIED
   ** DAL starter TE Jake Ferguson: Questionable - NOT VERIFIED
-  ** weather (ESPN forecast): 46F, gusts 10 mph, precip 7% (forecast gusts used as wind - not tested)
+  ** weather (ESPN forecast): 48F, gusts 10 mph, precip 20% (forecast gusts used as wind - not tested)
   ** CHANGE: spread (home) moved -4.5 -> -6.5 since the opener (DK via ESPN)
   ** CHANGE: total moved 48.5 -> 51.5 since the opener (DK via ESPN)
   ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team. Re-run ~90 min before kickoff (inactives).
 
-BIAS CHECK (rule 7b): Overs 50% of totals, favorites 71% and home teams 50% of spread picks  << past 65% one way: favorites
+BIAS CHECK (rule 7b): Overs 43% of totals, favorites 64% and home teams 57% of spread picks
