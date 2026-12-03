@@ -404,3 +404,12 @@ early/late periods, freeze, checks a-k).
     chance (outcome ~ logit(model chance)), FITTED on DK 2026 lines weeks 1-6, CHECKED on weeks 7-12 (never fitted).
     Report on weeks 7-12, raw vs recalibrated: chance buckets (said vs hit), Brier, share of Under picks, pick hit rate,
     picks 55%+ (count and hit rate). Card changes only if Chris decides.
+40. (Dec 3 ~6:00 PM CT, Chris: "You picked the over why not tease it with that?". Written BEFORE any result.)
+    NFL 6-point teaser leg on the GAME TOTAL. Pass = 73.9% per leg (2-team, -120, same as rule T) in BOTH periods,
+    100+ legs each, pushes out. Periods 2021-23 / 2024-26 (same as the centered-total test, amendment 22), plus
+    season by season (rule 7c). Graded at the nflverse closing total.
+    (A) The card's total pick (CENTERED edge, OLS, previous-100-game median, exactly balance.py), teased 6 points
+        its way (Over L -> Over L-6, Under L -> Under L+6). Also by centered edge 2+ (tonight's Over is edge 2.6).
+    (B) No model: every Over teased 6, every Under teased 6.
+    Diagnostic only (Claude's choice, not a pass rule): totals 41-46 (tonight's 43.5 sits there).
+    Card changes only if Chris decides.

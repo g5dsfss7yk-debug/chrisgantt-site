@@ -432,3 +432,11 @@ parlay_card.py --skip-cap at 6:49 CT. His call - not counted in the model record
     Read: recalibration slope ~0.03-0.05 for rushing/receiving yards = the model's chance carries almost no information on DK
     lines beyond 'Unders win ~54%'; recalibrated it would pick Under 100%. Receptions is the exception (raw 60%+ picks 61.2% of 459
     in weeks 7-12). Passing yards: no information. Recalibration NOT applied.
+
+## NFL 6-pt teaser leg on the game total (amendment 40, Dec 3; core/results/teaser_totals.txt). Needs 73.9% per leg.
+2021-23 / 2024-26, closing total, pushes out. FAILS everywhere - the total is NOT a tested teaser leg.
+- Card's total pick teased 6: 68.5% of 842 / 71.4% of 731. Edge 2+: 71.0% of 100 / 72.3% of 83.
+- Card pick Over teased down 6: 66.9% / 74.0%. Over with edge 2+ (tonight's KC@LA case): 68.4% of 38 / 77.1% of 35 (too few, fails early).
+- Card pick Under teased up 6: 70.3% / 68.8%. No model: every Over 64.8% / 71.1%, every Under 69.6% / 67.3%.
+- Diagnostic, totals 41-46: card pick 67.5% / 68.8%. 2026 so far: card pick 67.9% of 168.
+Note: includes playoff games (as balance.py did). Only the dog +1.5..+2.5 spread leg remains a tested teaser leg.
