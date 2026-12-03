@@ -440,3 +440,11 @@ parlay_card.py --skip-cap at 6:49 CT. His call - not counted in the model record
 - Card pick Under teased up 6: 70.3% / 68.8%. No model: every Over 64.8% / 71.1%, every Under 69.6% / 67.3%.
 - Diagnostic, totals 41-46: card pick 67.5% / 68.8%. 2026 so far: card pick 67.9% of 168.
 Note: includes playoff games (as balance.py did). Only the dog +1.5..+2.5 spread leg remains a tested teaser leg.
+
+## NFL 3-team 6-pt teasers from rule T legs (amendment 41, Dec 3; core/results/teaser3.txt)
+Same-week combos of dog +1.5..+2.5 legs, closing line, pushes out.
+- 3-team: 47.4% of 116 (2011-17) / 47.7% of 373 (2018-26) / 49.2% of 242 (2024-26). Breaks even at +111 / +110 / +103.
+- 2-team (comparison): 58.2% / 62.2% / 63.3%. Breaks even at -139 / -165 / -173.
+- Weeks with 3+ legs: 37 of 147 / 72 of 185 / 29 of 56. Season by season swings widely (3-team 35-61% in full seasons).
+Verdict rule: a 3-team teaser is a tested bet only if DK pays MORE than +111 (both periods). DK's price NOT checked by a tool.
+Week 13 (Dec 3): only 2 legs on the card (LA +7.5 clean, PIT +8.5 NOT VERIFIED) - no 3-team teaser possible yet.

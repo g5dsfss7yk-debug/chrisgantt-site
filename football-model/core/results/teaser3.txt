@@ -1,0 +1,22 @@
+Amendment 41 - NFL 3-team 6-pt teasers from rule T legs (dog +1.5..+2.5, closing line). Same-week combos, pushes out.
+A teaser is worth betting only if DK pays MORE than the break-even price shown (read DK's price on the slip).
+  EARLY 2011-17  legs 76.5% of 230 | 2-team 58.2% of 208 (breaks even at -139) | 3-team 47.4% of 116 (breaks even at +111) | weeks with 3+ legs 37 of 147
+  LATE 2018-26   legs 77.2% of 403 | 2-team 62.2% of 474 (breaks even at -165) | 3-team 47.7% of 373 (breaks even at +110) | weeks with 3+ legs 72 of 185
+  LAST 3 2024-26 legs 78.5% of 163 | 2-team 63.3% of 248 (breaks even at -173) | 3-team 49.2% of 242 (breaks even at +103) | weeks with 3+ legs 29 of 56
+By season:
+  2011           legs 80.0% of 20 | 2-team 72.2% of 18 (breaks even at -260) | 3-team 83.3% of 12 (breaks even at -500) | weeks with 3+ legs 3 of 21
+  2012           legs 76.2% of 21 | 2-team 58.8% of 17 (breaks even at -143) | 3-team 33.3% of 9 (breaks even at +200) | weeks with 3+ legs 3 of 21
+  2013           legs 73.3% of 30 | 2-team 41.2% of 17 (breaks even at +143) | 3-team 0.0% of 3 (breaks even at n/a) | weeks with 3+ legs 3 of 21
+  2014           legs 67.6% of 34 | 2-team 42.9% of 28 (breaks even at +133) | 3-team 35.7% of 14 (breaks even at +180) | weeks with 3+ legs 5 of 21
+  2015           legs 76.2% of 42 | 2-team 52.6% of 38 (breaks even at -111) | 3-team 35.3% of 17 (breaks even at +183) | weeks with 3+ legs 8 of 21
+  2016           legs 83.3% of 42 | 2-team 63.0% of 46 (breaks even at -171) | 3-team 42.4% of 33 (breaks even at +136) | weeks with 3+ legs 8 of 21
+  2017           legs 78.0% of 41 | 2-team 68.2% of 44 (breaks even at -214) | 3-team 60.7% of 28 (breaks even at -155) | weeks with 3+ legs 7 of 21
+  2018           legs 72.2% of 36 | 2-team 59.3% of 27 (breaks even at -145) | 3-team 55.6% of 9 (breaks even at -125) | weeks with 3+ legs 6 of 21
+  2019           legs 77.8% of 27 | 2-team 71.4% of 14 (breaks even at -250) | 3-team 66.7% of 3 (breaks even at -200) | weeks with 3+ legs 3 of 21
+  2020           legs 78.8% of 33 | 2-team 61.5% of 26 (breaks even at -160) | 3-team 36.4% of 11 (breaks even at +175) | weeks with 3+ legs 5 of 21
+  2021           legs 82.9% of 35 | 2-team 60.5% of 38 (breaks even at -153) | 3-team 35.0% of 40 (breaks even at +186) | weeks with 3+ legs 3 of 22
+  2022           legs 68.1% of 47 | 2-team 52.3% of 44 (breaks even at -110) | 3-team 37.5% of 16 (breaks even at +167) | weeks with 3+ legs 13 of 22
+  2023           legs 79.0% of 62 | 2-team 64.9% of 77 (breaks even at -185) | 3-team 53.8% of 52 (breaks even at -117) | weeks with 3+ legs 13 of 22
+  2024           legs 82.7% of 52 | 2-team 71.0% of 62 (breaks even at -244) | 3-team 57.1% of 49 (breaks even at -133) | weeks with 3+ legs 9 of 22
+  2025           legs 75.7% of 74 | 2-team 59.8% of 132 (breaks even at -149) | 3-team 44.6% of 148 (breaks even at +124) | weeks with 3+ legs 12 of 22
+  2026           legs 78.4% of 37 | 2-team 63.0% of 54 (breaks even at -170) | 3-team 55.6% of 45 (breaks even at -125) | weeks with 3+ legs 8 of 12
