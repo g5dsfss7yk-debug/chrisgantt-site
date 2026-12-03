@@ -1,0 +1,37 @@
+Amendment 42 - same-game combos (closing spread/total, pushes out). both-hit | if unrelated | breaks even at.
+Worth betting only if DK pays MORE than the break-even price (read DK's same-game price on the slip).
+1 dog + Under, every dog
+   2011-17: both 25.5% of 1794 | unrelated 25.3% (lift +0.1%) | breaks even at +293
+   2018-26: both 26.0% of 2325 | unrelated 26.5% (lift -0.5%) | breaks even at +285
+   2024-26: both 22.5% of 734 | unrelated 23.1% (lift -0.6%) | breaks even at +345
+   by season: 2011 26%/253 | 2012 25%/260 | 2013 22%/255 | 2014 29%/258 | 2015 29%/252 | 2016 23%/260 | 2017 25%/256 | 2018 29%/255 | 2019 29%/256 | 2020 25%/264 | 2021 29%/278 | 2022 30%/271 | 2023 24%/267 | 2024 22%/278 | 2025 24%/284 | 2026 20%/172
+2 dog + Under, dog +1.5..2.5
+   2011-17: both 26.4% of 227 | unrelated 25.7% (lift +0.8%) | breaks even at +278
+   2018-26: both 25.6% of 399 | unrelated 27.3% (lift -1.7%) | breaks even at +291
+   2024-26: both 22.7% of 163 | unrelated 25.3% (lift -2.6%) | breaks even at +341
+   by season: 2011 30%/20 | 2012 24%/21 | 2013 29%/28 | 2014 22%/32 | 2015 34%/41 | 2016 21%/43 | 2017 26%/42 | 2018 31%/36 | 2019 22%/27 | 2020 30%/33 | 2021 30%/33 | 2022 20%/46 | 2023 31%/61 | 2024 21%/52 | 2025 20%/74 | 2026 30%/37
+3 favorite + Over, every game
+   2011-17: both 24.8% of 1794 | unrelated 24.7% (lift +0.1%) | breaks even at +303
+   2018-26: both 23.1% of 2325 | unrelated 23.6% (lift -0.5%) | breaks even at +334
+   2024-26: both 26.3% of 734 | unrelated 26.9% (lift -0.6%) | breaks even at +280
+   by season: 2011 25%/253 | 2012 23%/260 | 2013 27%/255 | 2014 24%/258 | 2015 23%/252 | 2016 30%/260 | 2017 23%/256 | 2018 21%/255 | 2019 23%/256 | 2020 20%/264 | 2021 22%/278 | 2022 20%/271 | 2023 23%/267 | 2024 28%/278 | 2025 25%/284 | 2026 26%/172
+4 dog + Over, every dog
+   2011-17: both 24.8% of 1794 | unrelated 24.9% (lift -0.1%) | breaks even at +303
+   2018-26: both 25.8% of 2325 | unrelated 25.3% (lift +0.5%) | breaks even at +287
+   2024-26: both 26.6% of 734 | unrelated 25.9% (lift +0.6%) | breaks even at +276
+   by season: 2011 26%/253 | 2012 27%/260 | 2013 25%/255 | 2014 23%/258 | 2015 25%/252 | 2016 24%/260 | 2017 23%/256 | 2018 25%/255 | 2019 25%/256 | 2020 30%/264 | 2021 24%/278 | 2022 25%/271 | 2023 24%/267 | 2024 26%/278 | 2025 27%/284 | 2026 27%/172
+5 favorite + Under, every game
+   2011-17: both 24.9% of 1794 | unrelated 25.1% (lift -0.1%) | breaks even at +301
+   2018-26: both 25.1% of 2325 | unrelated 24.6% (lift +0.5%) | breaks even at +298
+   2024-26: both 24.7% of 734 | unrelated 24.0% (lift +0.6%) | breaks even at +306
+   by season: 2011 24%/253 | 2012 24%/260 | 2013 26%/255 | 2014 24%/258 | 2015 23%/252 | 2016 23%/260 | 2017 29%/256 | 2018 25%/255 | 2019 23%/256 | 2020 24%/264 | 2021 25%/278 | 2022 25%/271 | 2023 29%/267 | 2024 24%/278 | 2025 24%/284 | 2026 27%/172
+6 TEASE dog+6 & Under+6 (dog 1.5..2.5)
+   2011-17: both 55.8% of 226 | unrelated 54.2% (lift +1.5%) | breaks even at -126
+   2018-26: both 50.1% of 399 | unrelated 52.4% (lift -2.3%) | breaks even at -101
+   2024-26: both 47.2% of 161 | unrelated 50.5% (lift -3.3%) | breaks even at +112
+   by season: 2011 63%/19 | 2012 62%/21 | 2013 61%/28 | 2014 47%/34 | 2015 54%/41 | 2016 57%/42 | 2017 54%/41 | 2018 49%/35 | 2019 44%/27 | 2020 45%/33 | 2021 56%/34 | 2022 51%/47 | 2023 60%/62 | 2024 52%/50 | 2025 46%/74 | 2026 43%/37
+7 TEASE dog+6 & Over-6 (dog 1.5..2.5)
+   2011-17: both 48.2% of 228 | unrelated 50.5% (lift -2.3%) | breaks even at +107
+   2018-26: both 51.6% of 399 | unrelated 50.7% (lift +0.9%) | breaks even at -107
+   2024-26: both 54.9% of 162 | unrelated 55.2% (lift -0.2%) | breaks even at -122
+   by season: 2011 65%/20 | 2012 45%/20 | 2013 52%/29 | 2014 41%/34 | 2015 48%/42 | 2016 52%/42 | 2017 41%/41 | 2018 47%/36 | 2019 54%/26 | 2020 55%/31 | 2021 51%/35 | 2022 47%/47 | 2023 47%/62 | 2024 57%/51 | 2025 54%/74 | 2026 54%/37

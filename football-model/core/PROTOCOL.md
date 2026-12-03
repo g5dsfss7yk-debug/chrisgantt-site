@@ -413,3 +413,13 @@ early/late periods, freeze, checks a-k).
     (B) No model: every Over teased 6, every Under teased 6.
     Diagnostic only (Claude's choice, not a pass rule): totals 41-46 (tonight's 43.5 sits there).
     Card changes only if Chris decides.
+42. (Dec 3 ~6:05 PM CT, Chris: "Test 1 too, dog + under combos". Written BEFORE any result.)
+    Same-game 2-leg combos, NFL regular+playoff games, closing spread and total, periods 2011-17 / 2018-26, last 3
+    seasons 2024-26, and season by season (rule 7c). A combo with a pushed leg is left out.
+    Combos: (1) dog + Under, every dog; (2) dog + Under, dogs +1.5..+2.5 (rule T games); (3) favorite + Over (mirror);
+    (4) dog + Over and (5) favorite + Under (the other two pairings, for comparison);
+    (6) same-game TEASER: dog +1.5..+2.5 teased 6 + Under teased 6; (7) dog +1.5..+2.5 teased 6 + Over teased 6 (tonight's
+    Rams +7.5 / Over 37.5 idea).
+    Report: both-hit rate, the rate if the legs were unrelated (product of each leg's rate) and the lift, and the price the
+    combo breaks even at (American odds). DK's same-game prices are NOT assumed - Chris reads them on the slip.
+    Verdict: a combo is worth betting only at a DK price above its break-even in BOTH periods. Card changes only if Chris decides.

@@ -448,3 +448,11 @@ Same-week combos of dog +1.5..+2.5 legs, closing line, pushes out.
 - Weeks with 3+ legs: 37 of 147 / 72 of 185 / 29 of 56. Season by season swings widely (3-team 35-61% in full seasons).
 Verdict rule: a 3-team teaser is a tested bet only if DK pays MORE than +111 (both periods). DK's price NOT checked by a tool.
 Week 13 (Dec 3): only 2 legs on the card (LA +7.5 clean, PIT +8.5 NOT VERIFIED) - no 3-team teaser possible yet.
+
+## Same-game combos (amendment 42, Dec 3; core/results/combos.txt). 2011-17 / 2018-26 / 2024-26, pushes out.
+No pairing is linked: both-hit is within ~1-3 pts of the unrelated rate everywhere (noise), so same-game combos are
+just two coin-flip-ish legs. dog + Under 25.5% / 26.0% / 22.5%; dog 1.5..2.5 + Under 26.4% / 25.6% / 22.7%;
+fav + Over 24.8% / 23.1% / 26.3%; dog + Over 24.8% / 25.8% / 26.6%; fav + Under 24.9% / 25.1% / 24.7%.
+Same-game teasers (dog 1.5..2.5 +6 with total 6): + Under 55.8% / 50.1% / 47.2%; + Over 48.2% / 51.6% / 54.9%.
+Compare: 2-team teaser of two rule-T dogs in DIFFERENT games 58.2% / 62.2% / 63.3% (amendment 41).
+Verdict: none passes in both periods at the 2-team -120 teaser bar (54.5%); dog + total teasers are weaker than dog + dog.
