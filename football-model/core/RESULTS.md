@@ -502,3 +502,4 @@ P2 Downs U/Rice O LOST, P3 Gray O/E. Johnson O WON. One game - no model change f
 Correction (Chris, Dec 4): grade by BET, not by leg. Tonight's bets: 3 parlays + 1 teaser = 1-3 (25%). The teaser LOST
 (Rams +7.5 leg won, the second leg did not). I first reported the teaser leg as a "win" - misleading. From now on every
 review leads with bets won/lost (and money when the slip is logged), legs second.
+Dec 4: Chris declined early-week cards (injuries/non-starters unknown that far out). Opener result stays a finding only.

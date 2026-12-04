@@ -44,6 +44,7 @@ Chris's bets: MIN@WIS teaser Wis -2.5 / Over 30.5, $5 at -115, WON $9.34.
 - Ideas not yet tried: drive-by-drive simulation for totals.
 - Dec 4 (Chris: "Do all three"): (1) OPENING-LINE test (amendment 46): NFL spreads vs the opener 54.3% (2024-25 ESPN BET) /
   64.9% (2026 DK), passes; leak check clean for QB/line moves, injuries not checked; 2025 lost - PROMISING, NOT PROVEN.
+  Chris DECLINED early-week cards (Dec 4: too far ahead for injuries and non-starters). Do NOT propose early cards again.
   (2) Chris's LIVE bets and (3) his READS are logged with `python core/log_entry.py live|read ...` into core/picks/log.csv
   (markets live_spread/live_total/live_winner, chris_read on any market); core/scoreboard.py grades them with profit per $1.
 - cfbfastR 2026 play-by-play lags (ended at week 12 on Nov 27) - the card prints the last week it has.
