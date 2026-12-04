@@ -468,3 +468,30 @@ early/late periods, freeze, checks a-k).
     opener, centered edge 0+, on (a) games with no QB change and no backup QB on either team, (b) games whose spread moved
     less than 1.5 pts open->close (little news), (c) both (a) and (b). If the hit rate falls to ~50% there, the pass is
     the leak, not an edge, and test 46 is recorded as NOT shown.
+47. (Dec 4, Chris: "Run all 6" - how teams PLAY, style vs style, not averages. Written BEFORE any result.)
+    Data: full nflverse play-by-play 2010-26 (pass_oe, air_yards, score, clock) + nflverse participation 2016-25 (pass rushers,
+    pressure, man/zone; no 2026 file exists). Style numbers per team = its LAST 16 GAMES BEFORE this game (crosses seasons;
+    needs 8+), raw (not opponent-adjusted). Neutral plays = win prob 0.2-0.8, quarters 1-3, pass or rush. Top/bottom 25% =
+    percentile among all teams as of that week (Claude's choice, listed for Chris). Graded vs nflverse CLOSING spread/total,
+    pushes out. If both teams in a game flag with opposite spread bets, the game's spread bet is skipped.
+    1 PRESSURE: defense pressure rate with 4 or fewer rushers top 25% AND opponent offense EPA per pressured dropback bottom
+      25% -> that defense's team spread; total Under. Periods 2016-20 / 2021-25, last 3 = 2023-25.
+    2 DEEP: (a) offense 20+ air-yard throw rate top 25% vs defense 20+ yd pass plays allowed top 25% (worst) -> offense spread,
+      Over. (b) same offense vs defense big pass plays allowed bottom 25% (best) -> defense's team spread, Under.
+    3 RUN/PASS MISMATCH: (a) run-heavy offense (pass rate over expected bottom 25%) vs defense rush EPA allowed top 25% (worst)
+      and pass EPA allowed bottom 50% -> offense spread, Over. (b) pass-heavy offense (top 25%) vs defense pass EPA allowed top
+      25% and rush EPA allowed bottom 50% -> offense spread, Over.
+    4 COVERAGE: defense man-coverage rate top 25% vs offense EPA per dropback against man top 25% -> offense spread, Over.
+      Periods: first season with man/zone data through 2021 / 2022-25.
+    5 PACE: (a) both offenses' neutral pace (median seconds between snaps, same drive) in the fastest 25% -> Over.
+      (b) both in the slowest 25% AND both pass rate over expected bottom 50% -> Under.
+    6 GAME SCRIPT (favorites by 3+): (a) favorite's pass rate over expected when LEADING by 8+ in quarters 3-4 top 25%
+      (keeps throwing) -> favorite spread; (b) bottom 25% (sits on the lead) -> underdog spread.
+    Tests 2, 3, 5, 6: periods 2011-17 / 2018-26, last 3 = 2024-26.
+    PASS = 52.4%+ in BOTH periods, 100+ bets each, p < 0.05 combined, AND 52.4%+ in the last 3 seasons (extra bar because
+    ~18 bet lines are tested at once - about 1 could pass p < 0.05 by luck). Season by season shown. Card changes only if Chris decides.
+    47b. (Written BEFORE running, after 6b passed - 1 of 16 lines, could be luck.) Robustness of 6b only, no new bet rule chosen
+    from it: (i) cutoff bottom 20% and bottom 33% instead of 25%; (ii) favorite by 3-6.5 vs 7+; (iii) home vs road favorite;
+    (iv) leak check: lead_proe uses only games before the week; nflverse pass_oe comes from nflverse's expected-pass model
+    (fitted by nflverse on many seasons) - a model input, not a result. 6b stays a finding unless it holds in (i)-(iii) in
+    both periods; Chris decides any card use.

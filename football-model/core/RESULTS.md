@@ -503,3 +503,14 @@ Correction (Chris, Dec 4): grade by BET, not by leg. Tonight's bets: 3 parlays +
 (Rams +7.5 leg won, the second leg did not). I first reported the teaser leg as a "win" - misleading. From now on every
 review leads with bets won/lost (and money when the slip is logged), legs second.
 Dec 4: Chris declined early-week cards (injuries/non-starters unknown that far out). Opener result stays a finding only.
+
+## Style vs style matchups (amendment 47 + 47b, Dec 4; core/results/style_tests.txt). Closing lines, pre-game style (last 16 games).
+15 of 16 bet lines FAIL: pressure D vs pressure-weak O (46-51%), deep O vs leaky/stingy pass D (42-57%, flips by period),
+run/pass mismatches (44-55%), man-heavy D vs man-beating O (47-54%), pace both fast -> Over (57.3% / 48.0%), both slow -> Under
+(57.9% of 19 / 33.3%), favorite that keeps throwing when ahead -> favorite (51.3% / 47.5%).
+PASSES: 6b favorite (3+) that SITS ON THE LEAD (pass rate over expected when up 8+ in Q3-4, bottom 25%) -> UNDERDOG spread:
+57.8% of 192 / 57.5% of 318 / 53.3% of 105 (2024-26), p=0.010. 2024 lost (43%).
+47b robustness: bottom 20% 56.8% / 58.7% PASSES; bottom 33% 54.8% / 55.1% (p=0.085); favorite 3-6.5 56.3% / 59.7% PASSES;
+favorite 7+ 62.0% of 50 / 52.6% of 97; HOME favorite 61.5% / 58.7% PASSES; ROAD favorite 46.9% of 49 / 55.5% of 110 - fails early.
+Status: FINDING (does not hold for road favorites 2011-17, so 47b's bar is not fully met; 1 of 16 lines could be luck).
+Not on the card unless Chris decides.
