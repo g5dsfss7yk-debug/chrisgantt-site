@@ -481,3 +481,13 @@ TEST 1 (pass 52.4%+ both periods, 100+, p<.05) - ALL FAIL:
 TEST 2: main centered total 50.2% / 50.8% / 52.1%; defense-first total 48.7% / 49.1% / 52.1%; when they disagree,
 defense-first right 48.5% of 820 / 48.6% of 1353 / 50.0% of 428. Verdict: defense-first does NOT replace the main total.
 Neither total method beats the closing line - every NFL total pick stays a LEAN (near coin flip).
+
+## Card NFL model vs OPENING lines (amendment 46 + 46b leak check, Dec 4; core/results/openers.txt)
+Openers: 2024-25 ESPN BET, 2026 DraftKings (ESPN core odds API; closes match nflverse within 1 pt 98%).
+- SPREAD, centered, all games: 54.3% of 396 (2024-25) / 64.9% of 168 (2026), p=0.009 - PASSES the amendment-46 rule.
+  By season 59.3% / 49.0% / 64.9% (2025 lost). Bigger edges did NOT do better (edge 1+: 49.2% / 62.5%) - edge size is
+  not informative. Line moved toward the pick 62% / 61% of the time.
+  46b leak check (game-week QB news): no QB change/backup 55.0% / 64.5%; spread moved < 1.5 pts 54.1% / 65.6%; both
+  56.9% / 60.8%. The QB/line-move leak does NOT explain it. NOT checked: injury inputs (game-week report) - still a
+  possible leak. Status: PROMISING, NOT PROVEN - only 3 seasons, one losing; needs a live early-week log.
+- TOTAL, centered: 52.9% of 401 / 57.1% of 168, p=0.216 - fails. Edge 2+: 61.9% of 42 / 69.6% of 23 (p=0.032, too few).

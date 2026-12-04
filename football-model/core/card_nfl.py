@@ -235,7 +235,7 @@ def main(week=None):
         os.makedirs(os.path.dirname(LOG), exist_ok=True)
         new = pd.DataFrame(rows)
         if os.path.exists(LOG):
-            old = pd.read_csv(LOG, dtype={'event': str}); old = old[~old.event.isin(set(new.event)) | old.market.eq('chris_read')]   # Chris's reads are never replaced
+            old = pd.read_csv(LOG, dtype={'event': str}); old = old[~old.event.isin(set(new.event)) | old.market.isin(['chris_read', 'live_spread', 'live_total', 'live_winner'])]   # Chris's reads and live bets are never replaced
             new = pd.concat([old, new], ignore_index=True)
         new.to_csv(LOG, index=False)
 

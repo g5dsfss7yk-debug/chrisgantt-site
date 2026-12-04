@@ -41,7 +41,11 @@ Chris's bets: MIN@WIS teaser Wis -2.5 / Over 30.5, $5 at -115, WON $9.34.
   ENABLED and points at the retired v5/gameday.py (disabling was blocked by the session's permission check) -
   it will only print RETIRED until Chris disables it or approves repointing it to core/card_nfl.py.
 - B (sharp-price comparison): needs env var ODDS_API_KEY in the cloud environment settings (credits were 0 Nov 26).
-- Ideas not yet tried: log Chris's game-day reads next to picks; drive-by-drive simulation for totals.
+- Ideas not yet tried: drive-by-drive simulation for totals.
+- Dec 4 (Chris: "Do all three"): (1) OPENING-LINE test (amendment 46): NFL spreads vs the opener 54.3% (2024-25 ESPN BET) /
+  64.9% (2026 DK), passes; leak check clean for QB/line moves, injuries not checked; 2025 lost - PROMISING, NOT PROVEN.
+  (2) Chris's LIVE bets and (3) his READS are logged with `python core/log_entry.py live|read ...` into core/picks/log.csv
+  (markets live_spread/live_total/live_winner, chris_read on any market); core/scoreboard.py grades them with profit per $1.
 - cfbfastR 2026 play-by-play lags (ended at week 12 on Nov 27) - the card prints the last week it has.
 - Open-Meteo is rate-limited some days; v9 Miami weather re-fetch is moot (v9 retired).
 

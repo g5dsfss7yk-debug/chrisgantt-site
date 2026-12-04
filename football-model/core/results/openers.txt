@@ -1,0 +1,32 @@
+Amendment 46 - card NFL model vs OPENING lines (pushes out). Pass = 52.4%+ both, 100+ each, p < 0.05.
+games: 632 (2024: 271, 2025: 193, 2026: 168)
+
+SPREAD
+  centered (as card) edge 0+ | 2024-25 (ESPN BET open) 54.3% of 396 (vs close 54.4% | line moved toward pick 62% of 299) | 2026 (DK open) 64.9% of 168 (vs close 60.9% | line moved toward pick 61% of 144) | p=0.009 | PASSES
+  centered (as card) edge 1+ | 2024-25 (ESPN BET open) 49.2% of 120 (vs close 47.5% | line moved toward pick 69% of 95) | 2026 (DK open) 62.5% of 40 (vs close 51.3% | line moved toward pick 79% of 33) | p=0.522 | fails
+  centered (as card) edge 2+ | 2024-25 (ESPN BET open) 37.5% of 16 (vs close 37.5% | line moved toward pick 85% of 13) | 2026 (DK open) 33.3% of 3 (vs close 33.3% | line moved toward pick 100% of 2) | p=0.944 | fails
+  raw                edge 0+ | 2024-25 (ESPN BET open) 52.0% of 454 (vs close 51.6% | line moved toward pick 62% of 347) | 2026 (DK open) 61.9% of 168 (vs close 57.8% | line moved toward pick 62% of 144) | p=0.138 | fails
+  raw                edge 1+ | 2024-25 (ESPN BET open) 47.0% of 151 (vs close 45.7% | line moved toward pick 62% of 117) | 2026 (DK open) 54.8% of 42 (vs close 43.9% | line moved toward pick 77% of 35) | p=0.864 | fails
+  raw                edge 2+ | 2024-25 (ESPN BET open) 40.0% of 15 (vs close 40.0% | line moved toward pick 82% of 11) | 2026 (DK open) 50.0% of 2 (vs close 50.0% | line moved toward pick 100% of 1) | p=0.879 | fails
+  centered by season vs opener: 2024 59.3% of 204 | 2025 49.0% of 192 | 2026 64.9% of 168
+
+TOTAL
+  centered (as card) edge 0+ | 2024-25 (ESPN BET open) 52.9% of 401 (vs close 52.0% | line moved toward pick 55% of 304) | 2026 (DK open) 57.1% of 168 (vs close 50.0% | line moved toward pick 64% of 152) | p=0.216 | fails
+  centered (as card) edge 1+ | 2024-25 (ESPN BET open) 51.6% of 159 (vs close 49.0% | line moved toward pick 60% of 121) | 2026 (DK open) 58.1% of 86 (vs close 51.2% | line moved toward pick 63% of 79) | p=0.345 | fails
+  centered (as card) edge 2+ | 2024-25 (ESPN BET open) 61.9% of 42 (vs close 57.1% | line moved toward pick 79% of 34) | 2026 (DK open) 69.6% of 23 (vs close 52.2% | line moved toward pick 82% of 22) | p=0.032 | fails
+  raw                edge 0+ | 2024-25 (ESPN BET open) 53.0% of 464 (vs close 52.3% | line moved toward pick 55% of 362) | 2026 (DK open) 53.6% of 168 (vs close 48.8% | line moved toward pick 54% of 152) | p=0.365 | fails
+  raw                edge 1+ | 2024-25 (ESPN BET open) 51.8% of 220 (vs close 51.4% | line moved toward pick 52% of 172) | 2026 (DK open) 54.2% of 96 (vs close 50.0% | line moved toward pick 61% of 87) | p=0.504 | fails
+  raw                edge 2+ | 2024-25 (ESPN BET open) 50.8% of 61 (vs close 48.3% | line moved toward pick 58% of 48) | 2026 (DK open) 62.5% of 32 (vs close 62.5% | line moved toward pick 59% of 32) | p=0.357 | fails
+  centered by season vs opener: 2024 47.6% of 208 | 2025 58.5% of 193 | 2026 57.1% of 168
+
+46b LEAK CHECK (centered edge 0+, vs opener):
+  SPREAD all games                      2024-25 (ESPN BET open) 54.3% of 396 | 2026 (DK open) 64.9% of 168
+  SPREAD (a) no QB change/backup        2024-25 (ESPN BET open) 55.0% of 289 | 2026 (DK open) 64.5% of 124
+  SPREAD (b) line moved < 1.5           2024-25 (ESPN BET open) 54.1% of 283 | 2026 (DK open) 65.6% of 64
+  SPREAD (c) both                       2024-25 (ESPN BET open) 56.9% of 211 | 2026 (DK open) 60.8% of 51
+  SPREAD line moved 1.5+ (news games)   2024-25 (ESPN BET open) 54.9% of 113 | 2026 (DK open) 64.4% of 104
+  TOTAL  all games                      2024-25 (ESPN BET open) 52.9% of 401 | 2026 (DK open) 57.1% of 168
+  TOTAL  (a) no QB change/backup        2024-25 (ESPN BET open) 54.0% of 291 | 2026 (DK open) 55.6% of 124
+  TOTAL  (b) line moved < 1.5           2024-25 (ESPN BET open) 53.7% of 268 | 2026 (DK open) 50.9% of 53
+  TOTAL  (c) both                       2024-25 (ESPN BET open) 55.6% of 205 | 2026 (DK open) 47.6% of 42
+  TOTAL  line moved 1.5+ (news games)   2024-25 (ESPN BET open) 51.1% of 133 | 2026 (DK open) 60.0% of 115

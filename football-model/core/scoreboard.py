@@ -11,7 +11,8 @@ ESPN = {'cfb': 'https://site.api.espn.com/apis/site/v2/sports/football/college-f
         'nfl': 'https://site.api.espn.com/apis/site/v2/sports/football/nfl'}
 NAMES = {'spread': 'Spread (main card)', 'winner': 'Winner (main card)', 'total': 'Total (main card)',
          'df_spread': 'Spread (defense-first live test)', 'df_total': 'Total (defense-first live test)',
-         'teaser_leg': 'NFL teaser leg (TESTED PICK)', 'chris_read': "Chris's game-day reads"}
+         'teaser_leg': 'NFL teaser leg (TESTED PICK)', 'chris_read': "Chris's game-day reads",
+         'live_spread': "Chris's LIVE bets - spread", 'live_total': "Chris's LIVE bets - total", 'live_winner': "Chris's LIVE bets - winner"}
 
 
 def final(league, eid, cache):
@@ -31,7 +32,15 @@ def final(league, eid, cache):
 
 
 def grade_row(r, hs, as_):
-    if r.market in ('spread', 'df_spread', 'teaser_leg'):
+    has_line = str(r.line) not in ('', 'nan', 'None')
+    if r.market in ('chris_read', 'live_spread', 'live_total', 'live_winner'):          # Dec 4: reads/live bets on any market
+        if r.side in ('over', 'under'):
+            res = (hs + as_ - float(r.line)) * (1 if r.side == 'over' else -1)
+        elif has_line and r.market != 'live_winner':
+            res = ((hs - as_) if r.side == 'home' else (as_ - hs)) + float(r.line)
+        else:
+            res = (hs - as_) * (1 if r.side == 'home' else -1)
+    elif r.market in ('spread', 'df_spread', 'teaser_leg'):
         res = ((hs - as_) if r.side == 'home' else (as_ - hs)) + float(r.line)
     elif r.market in ('total', 'df_total'):
         res = (hs + as_ - float(r.line)) * (1 if r.side == 'over' else -1)
@@ -66,7 +75,7 @@ def main(day=None):
         if x.empty:
             continue
         print(f"{'COLLEGE' if lg == 'cfb' else 'NFL'}")
-        for mk in ('spread', 'winner', 'total', 'teaser_leg', 'df_spread', 'df_total', 'chris_read'):
+        for mk in ('spread', 'winner', 'total', 'teaser_leg', 'df_spread', 'df_total', 'chris_read', 'live_spread', 'live_total', 'live_winner'):
             y = x[x.market == mk]
             if y.empty:
                 continue
@@ -75,6 +84,11 @@ def main(day=None):
                 extra = f"   Overs {rec(y[y.side == 'over'].result)} | Unders {rec(y[y.side == 'under'].result)}"
             elif mk in ('spread', 'df_spread'):
                 extra = f"   home {rec(y[y.side == 'home'].result)} | away {rec(y[y.side == 'away'].result)}"
+            if mk.startswith('live_') or mk == 'chris_read':                  # profit per $1 at the logged price
+                pr = pd.to_numeric(y.price, errors='coerce')
+                pay = pr.map(lambda v: 100 / -v if v < 0 else v / 100 if v == v else 100 / 110)
+                u = (y.result == 'win') * pay - (y.result == 'loss') * 1.0
+                extra += f"   profit per $1 {u.mean():+.2f} ({len(y)} graded)"
             print(f"  {NAMES[mk]:34s} {rec(y.result):14s}{extra}")
         print()
     if os.path.exists(BETS):

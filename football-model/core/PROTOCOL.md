@@ -452,3 +452,19 @@ early/late periods, freeze, checks a-k).
     pick (balance.py / amendment 22). Report each one's hit rate, Over/Under share, and the record when they DISAGREE.
     Verdict rule (Chris decides): defense-first REPLACES the main total on the card only if it hits higher than main in
     BOTH periods AND 52.4%+ in both. Otherwise no card change unless Chris says so.
+46. (Dec 4, Chris: "Do all three, test 1 now" - is the edge at the OPENING line? Written BEFORE any result.)
+    Openers from ESPN's core odds API: 2024-25 = ESPN BET (provider 58; ESPN has no DK history for those seasons),
+    2026 = DraftKings (provider 100). Regular season, games with an opening spread and total.
+    Model = the card's NFL model (walk-forward fit on earlier seasons, closing-line rows, H from nfl_test.json), but at
+    prediction the line inputs are the OPENERS (that is what is known when the opener is bet). Pick = side of the model vs
+    the opener; CENTERED as the card (edge minus median of model-minus-opener over the previous 100 games); raw shown too.
+    Graded vs the OPENER (pushes out). Also: the same picks graded vs the CLOSE, and how often the line moved toward the
+    pick (opener -> close).
+    Known limit: the model's injury/QB/weather inputs are game-week values, more than is known when lines open.
+    Pass = 52.4%+ in 2024-25 AND in 2026, 100+ each, p < 0.05 combined - spreads and totals separately; edge 1+/2+ shown.
+    If it passes, Chris decides whether to bet earlier. No card change from this test.
+    46b. (Rule 7f check, written BEFORE running it, after the spread edge-0+ "PASSES" looked too good: 2026 64.9%, while
+    edge 1+/2+ did worse.) Suspected leak: game-week QB/injury inputs that were NOT known at the open. Same picks, vs the
+    opener, centered edge 0+, on (a) games with no QB change and no backup QB on either team, (b) games whose spread moved
+    less than 1.5 pts open->close (little news), (c) both (a) and (b). If the hit rate falls to ~50% there, the pass is
+    the leak, not an edge, and test 46 is recorded as NOT shown.
