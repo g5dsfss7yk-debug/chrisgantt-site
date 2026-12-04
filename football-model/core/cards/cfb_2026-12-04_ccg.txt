@@ -1,0 +1,106 @@
+core COLLEGE card - 2026-12-04 20:42 UTC. DK lines from ESPN (DraftKings).
+PROVEN TO MAKE MONEY: nothing in college. Every pick on this card is a LEAN - a pick, not a proven edge.
+STRAIGHT-UP PICKS: the model picks the winner right about 3 of 4 times, but betting every one at the moneyline lost (-1.2% / -3.1%).
+** Ratings use play-by-play through 2026 week 12 only (the free data has not added later weeks).
+** In-season recalibration: margin +0.37 pts (from 1470 games this season), amendment 19.
+** Spreads are CENTERED (amendment 29, Chris's call): the model's recent home lean of +0.2 pts vs DK is removed.
+** No college injury list exists (ESPN: none) - injuries and starting lineups are NOT checked by any tool: check by hand.
+
+** Totals are SLATE-CENTERED (amendment 24/25): median model-vs-DK gap across these 5 games = +1.9 pts, removed so Overs/Unders are balanced. Run the card on the WHOLE day's slate.
+
+Jacksonville State @ Liberty  Fri Dec 04 05:00 PM CT
+  SPREAD  Liberty -11.5 (-112.0)  model: Liberty by 12.7, centered edge 1.0  LEAN (under 2 pts off: 51.9% 2020-22 / 52.7% 2023-26 - not proven)
+  STRAIGHT-UP PICK  Liberty (-500) model chance 79%: NOT a good bet at this price (DK needs 83%, model says 79%)
+  TOTAL   Over 50.5 (-118.0)  model 53.1, slate gap +1.9 -> edge +0.7  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
+  >> PLAY: SPREAD Liberty -11.5 (-112.0) edge 1.0 | TOTAL Over 50.5 (-118.0) edge 0.7  [LEAN - nothing in college is proven]
+  DEFENSE Jacksonville State: pass D 28, run D 95, pass rush 62, takeaways 31, big plays allowed 2, success allowed 48 | composite +0.74 (rank 29 of 138)
+    last 3 games: pass EPA allowed -0.19 (rank 26), rush EPA allowed +0.03 (rank 48), sacks on 9% of dropbacks (rank 26), takeaways 1.7/game (rank 19), big plays 2% (rank 2) | last-3 rank 15 of 138
+  DEFENSE Liberty: pass D 41, run D 8, pass rush 17, takeaways 97, big plays allowed 26, success allowed 12 | composite +1.13 (rank 22 of 138)
+    last 3 games: pass EPA allowed -0.01 (rank 63), rush EPA allowed -0.21 (rank 8), sacks on 11% of dropbacks (rank 12), takeaways 1.0/game (rank 74), big plays 4% (rank 16) | last-3 rank 19 of 138
+  DEFENSE-FIRST (live test, no record yet): Liberty -11.5 (model Liberty by 12.7, edge 1.2); Under 50.5 (model 46.8, edge 3.7)
+  inputs: QB value +0.150/+0.129, Elo 1515/1834, talent 603/633, rest 6/6 days, travel 443 mi (away/home)
+  ** Liberty QB: Deshawn Purdie (most passes in last game: Liberty Flames at Missouri State Bears; 18 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** Jacksonville State QB: Caden Creel (most passes in last game: Jacksonville State Gamecocks at Delaware Blue Hens; 13 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** CHANGE: total moved 52.5 -> 50.5 since the opener (DK via ESPN)
+  ** weather (ESPN forecast): 57F, gusts 5 mph, precip 49%
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+Louisiana Tech @ Georgia Southern  Fri Dec 04 06:00 PM CT
+  SPREAD  Georgia Southern -3.5 (-102.0)  model: Georgia Southern by 3.9, centered edge 0.2  LEAN (under 2 pts off: 51.9% 2020-22 / 52.7% 2023-26 - not proven)
+  STRAIGHT-UP PICK  Georgia Southern (-170) model chance 60%: NOT a good bet at this price (DK needs 63%, model says 60%)
+  TOTAL   Over 50.5 (-110.0)  model 52.7, slate gap +1.9 -> edge +0.3  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
+  >> PLAY: SPREAD Georgia Southern -3.5 (-102.0) edge 0.2 | TOTAL Over 50.5 (-110.0) edge 0.3 (COIN FLIP: edge under 0.5 - not a parlay leg)  [LEAN - nothing in college is proven]
+  DEFENSE Louisiana Tech: pass D 17, run D 6, pass rush 19, takeaways 12, big plays allowed 58, success allowed 14 | composite +1.64 (rank 9 of 138)
+  RUN-D MISMATCH: Louisiana Tech run defense (top 25%) vs Georgia Southern run offense (worst 25%)
+    last 3 games: pass EPA allowed -0.54 (rank 5), rush EPA allowed -0.29 (rank 5), sacks on 8% of dropbacks (rank 46), takeaways 2.0/game (rank 6), big plays 4% (rank 19) | last-3 rank 7 of 138
+  DEFENSE Georgia Southern: pass D 10, run D 38, pass rush 23, takeaways 108, big plays allowed 52, success allowed 19 | composite +0.84 (rank 27 of 138)
+  PASS-RUSH MISMATCH: Georgia Southern pass rush (top 25%) vs Louisiana Tech line that gives up sacks (worst 25%)
+    last 3 games: pass EPA allowed -0.52 (rank 6), rush EPA allowed -0.08 (rank 20), sacks on 9% of dropbacks (rank 33), takeaways 1.0/game (rank 74), big plays 7% (rank 74) | last-3 rank 23 of 138
+  DEFENSE-FIRST (live test, no record yet): Louisiana Tech +3.5 (model Georgia Southern by 1.1, edge 2.4); Under 50.5 (model 45.6, edge 4.9)
+  inputs: QB value +0.124/+0.153, Elo 1475/1526, talent 543/634, rest 6/6 days, travel 633 mi (away/home)
+  ** Georgia Southern QB: Max Johnson (most passes in last game: Louisiana Tech Bulldogs at Georgia Southern Eagles; 34 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** Louisiana Tech QB: Blake Baker (most passes in last game: Louisiana Tech Bulldogs at Georgia Southern Eagles; 13 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** weather (ESPN forecast): 73F, gusts 7 mph, precip 25%
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+Texas Tech @ Utah  Fri Dec 04 07:00 PM CT
+  SPREAD  Utah -1.5 (-105.0)  model: Utah by 3.9, centered edge 2.1  LEAN (2+ pts off the line: 53.2% 2020-22 / 53.5% 2023-26 - not proven)
+  STRAIGHT-UP PICK  Utah (-120) model chance 60%: good bet at this price by the model (needs 55%, value +5%) - NOT proven
+  TOTAL   Under 62.5 (-112.0)  model 62.2, slate gap +1.9 -> edge -2.2  LEAN (slate-centered, 2+ pts off: 52.0% 2020-22 / 55.7% 2023-26)
+  >> PLAY: SPREAD Utah -1.5 (-105.0) edge 2.1 | TOTAL Under 62.5 (-112.0) edge 2.2; the moneyline Utah (-120) is also a good price by the model  [LEAN - nothing in college is proven]
+  DEFENSE Texas Tech: pass D 38, run D 3, pass rush 52, takeaways 5, big plays allowed 29, success allowed 15 | composite +1.61 (rank 10 of 138)
+    last 3 games: pass EPA allowed +0.38 (rank 124), rush EPA allowed -0.19 (rank 10), sacks on 7% of dropbacks (rank 55), takeaways 1.7/game (rank 19), big plays 7% (rank 93) | last-3 rank 54 of 138
+    TREND: Texas Tech defense SLIPPING (season rank 10 -> last 3 rank 54)
+  DEFENSE Utah: pass D 33, run D 65, pass rush 72, takeaways 22, big plays allowed 90, success allowed 26 | composite +0.44 (rank 37 of 138)
+    last 3 games: pass EPA allowed -0.19 (rank 28), rush EPA allowed +0.24 (rank 116), sacks on 6% of dropbacks (rank 69), takeaways 1.7/game (rank 19), big plays 5% (rank 41) | last-3 rank 56 of 138
+  DEFENSE-FIRST (live test, no record yet): Texas Tech +1.5 (model Texas Tech by 2.0, edge 3.5); Under 62.5 (model 58.4, edge 4.1)
+  inputs: QB value +0.123/+0.219, Elo 1864/1913, talent 768/696, rest 8/7 days, travel 739 mi (away/home)
+  ** Utah QB: Devon Dampier (most passes in last game: West Virginia Mountaineers at Utah Utes; 29 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** Texas Tech QB: Thomas Castellanos (most passes in last game: TCU Horned Frogs at Texas Tech Red Raiders; 24 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** CHANGE: total moved 56.5 -> 62.5 since the opener (DK via ESPN)
+  ** weather: AT&T Stadium is a dome (ESPN/CFBD) - not a factor
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+San Diego State @ Boise State  Fri Dec 04 07:00 PM CT
+  SPREAD  Boise State -17.5 (-105.0)  model: Boise State by 18.1, centered edge 0.4  LEAN (under 2 pts off: 51.9% 2020-22 / 52.7% 2023-26 - not proven)
+  STRAIGHT-UP PICK  Boise State (-850) model chance 88%: NOT a good bet at this price (DK needs 89%, model says 88%)
+  TOTAL   Under 57.5 (-110.0)  model 59.4, slate gap +1.9 -> edge +0.0  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
+  >> PLAY: SPREAD Boise State -17.5 (-105.0) edge 0.4 | TOTAL Under 57.5 (-110.0) edge 0.0 (COIN FLIP: edge under 0.5 - not a parlay leg)  [LEAN - nothing in college is proven]
+  DEFENSE San Diego State: pass D 61, run D 61, pass rush 82, takeaways 11, big plays allowed 95, success allowed 104 | composite +0.05 (rank 62 of 138)
+    last 3 games: pass EPA allowed -0.08 (rank 52), rush EPA allowed -0.05 (rank 28), sacks on 4% of dropbacks (rank 96), takeaways 2.0/game (rank 6), big plays 6% (rank 67) | last-3 rank 37 of 138
+    TREND: San Diego State defense IMPROVING (season rank 62 -> last 3 rank 37)
+  DEFENSE Boise State: pass D 80, run D 94, pass rush 110, takeaways 105, big plays allowed 112, success allowed 49 | composite -0.60 (rank 106 of 138)
+    last 3 games: pass EPA allowed +0.18 (rank 105), rush EPA allowed +0.30 (rank 130), sacks on 3% of dropbacks (rank 116), takeaways 0.7/game (rank 102), big plays 10% (rank 124) | last-3 rank 128 of 138
+  DEFENSE-FIRST (live test, no record yet): San Diego State +17.5 (model Boise State by 15.6, edge 1.9); Over 57.5 (model 58.6, edge 1.1)
+  inputs: QB value +0.124/+0.183, Elo 1313/1714, talent 609/641, rest 6/6 days, travel 749 mi (away/home)
+  ** Boise State QB: Maddux Madsen (most passes in last game: Boise State Broncos at Colorado State Rams; 32 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** San Diego State QB: Stone Saunders (most passes in last game: San Diego State Aztecs at Washington State Cougars; 4 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** CHANGE: spread (home) moved -15.5 -> -17.5 since the opener (DK via ESPN)
+  ** weather (ESPN forecast): 42F, gusts 21 mph, precip 34% - BAD WEATHER: passing/receiving/receptions Overs NOT VERIFIED
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+North Dakota State @ New Mexico  Fri Dec 04 08:00 PM CT
+  SPREAD  New Mexico -9.5 (-115.0)  model: New Mexico by 10.7, centered edge 1.0  LEAN (under 2 pts off: 51.9% 2020-22 / 52.7% 2023-26 - not proven)
+  STRAIGHT-UP PICK  New Mexico (-355) model chance 76%: NOT a good bet at this price (DK needs 78%, model says 76%)
+  TOTAL   Under 38.5 (-112.0)  model 38.9, slate gap +1.9 -> edge -1.5  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
+  >> PLAY: SPREAD New Mexico -9.5 (-115.0) edge 1.0 | TOTAL Under 38.5 (-112.0) edge 1.5  [LEAN - nothing in college is proven]
+  DEFENSE North Dakota State: pass D 3, run D 15, pass rush 1, takeaways 13, big plays allowed 51, success allowed 4 | composite +2.09 (rank 4 of 138)
+  PASS-RUSH MISMATCH: North Dakota State pass rush (top 25%) vs New Mexico line that gives up sacks (worst 25%)
+  TURNOVER MISMATCH: North Dakota State takeaways (top 25%) vs New Mexico giveaways (worst 25%)
+    last 3 games: pass EPA allowed -0.43 (rank 7), rush EPA allowed -0.06 (rank 26), sacks on 17% of dropbacks (rank 1), takeaways 2.0/game (rank 6), big plays 6% (rank 55) | last-3 rank 5 of 138
+  DEFENSE New Mexico: pass D 14, run D 7, pass rush 10, takeaways 14, big plays allowed 7, success allowed 2 | composite +2.16 (rank 2 of 138)
+  TURNOVER MISMATCH: New Mexico takeaways (top 25%) vs North Dakota State giveaways (worst 25%)
+  RUN-D MISMATCH: New Mexico run defense (top 25%) vs North Dakota State run offense (worst 25%)
+    last 3 games: pass EPA allowed -0.23 (rank 19), rush EPA allowed -0.19 (rank 9), sacks on 9% of dropbacks (rank 30), takeaways 1.0/game (rank 74), big plays 4% (rank 12) | last-3 rank 17 of 138
+  DEFENSE-FIRST (live test, no record yet): New Mexico -9.5 (model New Mexico by 9.7, edge 0.2); Under 38.5 (model 30.0, edge 8.5)
+  inputs: QB value -0.022/+0.039, Elo 1628/1688, talent 516/568, rest 7/7 days, travel 963 mi (away/home)
+  ** New Mexico QB: Luke Moga (most passes in last game: Air Force Falcons at New Mexico Lobos; 1 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** NOT VERIFIED - BACKUP QB: Luke Moga has 1 starts in the data (needs 4) - spread/total NOT VERIFIED
+  ** North Dakota State QB: Preston Brown (most passes in last game: North Dakota State Bison at San José State Spartans; 1 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** NOT VERIFIED - BACKUP QB: Preston Brown has 1 starts in the data (needs 4) - spread/total NOT VERIFIED
+  ** CHANGE: spread (home) moved -7.5 -> -9.5 since the opener (DK via ESPN)
+  ** CHANGE: total moved 43.5 -> 38.5 since the opener (DK via ESPN)
+  ** weather (ESPN forecast): 46F, gusts 10 mph, precip 0%
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+BIAS CHECK (rule 7b): Overs 40% of totals, favorites 100% and home teams 100% of spread picks  << past 65% one way: favorites, home teams
