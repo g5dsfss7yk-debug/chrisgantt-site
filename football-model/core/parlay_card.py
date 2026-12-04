@@ -1,5 +1,10 @@
 """core NFL PARLAY card (Chris, Nov 29: parlays built by the tool, not by hand - CLAUDE.md rule 0).
-python core/parlay_card.py --week 12 [--games LV@CLE,CAR@TB] [--n 3]
+python core/parlay_card.py --week 12 [--games LV@CLE,CAR@TB] [--n 3] [--no-read GAME,...]
+
+READ GATE (Chris, Dec 4: "Yes, add the read gate"; rule 6h/7d): no parlays until Chris's read is logged for EVERY game
+(python core/log_entry.py read ...), or the game is passed in --no-read (Chris gave no read). A leg the read contradicts is
+NOT VERIFIED and never a leg: total read Over/Under blocks the opposite total; a spread/winner read on one team blocks the
+other team's spread leg and teaser leg.
 
 Runs core/card_nfl.py and core/props_card.py, then builds parlays ONLY from legs the cards left clean:
   game legs  - the >> PLAY spread and total of a game whose card block has NO "NOT VERIFIED" line (rule 0/6);
@@ -60,6 +65,24 @@ def prop_legs(games, today):
             for r in L.assign(fair=L.fair.astype(str).map(lambda v: v if v.startswith(('-', '+')) else '+' + v)).itertuples()]
 
 
+def reads_for(games, text):
+    """Chris's reads (log.csv, market chris_read) for these games at this card's kickoff."""
+    L = pd.read_csv(os.path.join(HERE, 'picks', 'log.csv'), dtype={'event': str})
+    card = L[L.game.isin(games) & L.market.eq('spread')].sort_values('logged_at').drop_duplicates('game', keep='last')
+    ko = dict(zip(card.game, card.kickoff))
+    R = L[L.market.eq('chris_read') & L.game.isin(games)]
+    return {gk: R[(R.game == gk) & (R.kickoff == ko.get(gk))] for gk in games}
+
+
+def contradicts(leg, gk, rd):
+    """True if Chris's read rd (a log row) contradicts this leg (rule 6h)."""
+    home = gk.split('@')[1]
+    if rd.side in ('over', 'under'):
+        return leg['kind'] == 'total' and leg['side'].lower() != rd.side
+    read_team = home if rd.side == 'home' else gk.split('@')[0]
+    return leg['kind'] in ('spread', 'teaser') and leg['team'] != read_team
+
+
 def build(legs, n, skip_cap=False):
     pools = {k: sorted([l for l in legs if l['kind'] == k], key=lambda l: -l['score']) for k in ('total', 'spread', 'prop', 'td')}
     used, out, games_used = set(), [], {}
@@ -84,7 +107,7 @@ def build(legs, n, skip_cap=False):
     return out
 
 
-def main(week, games, n, skip_cap=False):
+def main(week, games, n, skip_cap=False, no_read=frozenset()):
     now = datetime.now(timezone.utc); today = now.strftime('%Y-%m-%d')
     card = os.path.join(HERE, 'cards', f"nfl_{datetime.now().strftime('%Y-%m-%d')}_gameday.txt")
     run = subprocess.run([sys.executable, os.path.join(HERE, 'card_nfl.py'), '--week', str(week)], capture_output=True, text=True)
@@ -100,9 +123,35 @@ def main(week, games, n, skip_cap=False):
     if pr.returncode != 0:
         sys.exit(f"STOP: core/props_card.py failed (rc {pr.returncode}) - NO parlays.\n{pr.stderr[-1500:]}")
     gl, teasers, blocked = game_legs(text, games)
+    RD = reads_for(games, text)
+    missing = sorted(gk for gk in games if RD[gk].empty and gk not in no_read)
+    if missing:
+        sys.exit("STOP - READ GATE (rule 6h/7d): no read from Chris logged for " + ', '.join(missing) + ". Ask Chris for his read, log it:\n"
+                 "  python core/log_entry.py read --game A@H --market total|spread|winner --side over|under|home|away --line X --note \"...\"\n"
+                 "or, if Chris has no read for a game, re-run with --no-read " + ','.join(missing) + ". NO parlays until then.")
+    read_lines, keep = [], []
+    for l in gl:
+        hit = [r for _, r in RD[l['game']].iterrows() if contradicts(l, l['game'], r)]
+        if hit:
+            read_lines.append(f"  {l['game']}: {l['kind']} {l['text']} - contradicts Chris's read ({hit[0].pick} {'' if pd.isna(hit[0].line) else hit[0].line}) - NOT VERIFIED, not a leg")
+        else:
+            keep.append(l)
+    gl = keep
+    for t in teasers:
+        tm = t['text'].split()[0]
+        hit = [r for _, r in RD[t['game']].iterrows() if contradicts(dict(kind='teaser', team=tm, side=''), t['game'], r)]
+        if hit:
+            t['blocked'] = [f"contradicts Chris's read ({hit[0].pick})"] + t['blocked']
     legs = gl + prop_legs(games, today)
     print(f"core NFL PARLAY card - {now:%Y-%m-%d %H:%M} UTC - games: {', '.join(sorted(games))}")
     print("Legs come ONLY from clean card lines (rule 0). Every leg is a LEAN; DK shows the parlay price on the slip.\n")
+    for gk in sorted(games):
+        if gk in no_read:
+            print(f"  READ: {gk} - Chris gave no read (--no-read)")
+        for _, r in RD[gk].iterrows():
+            print(f"  READ: {gk} - {r.label} ({r.pick}{'' if pd.isna(r.line) else ' ' + format(r.line, 'g')})")
+    for x in read_lines:
+        print(x)
     for gk, why in blocked.items():
         print(f"  {gk}: spread/total NOT used - {why[0]}" + (f" (+{len(why) - 1} more)" if len(why) > 1 else ''))
     for t in teasers:
@@ -130,5 +179,6 @@ def main(week, games, n, skip_cap=False):
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(); ap.add_argument('--week', type=int, required=True); ap.add_argument('--games'); ap.add_argument('--n', type=int, default=3); ap.add_argument('--skip-cap', action='store_true')
+    ap.add_argument('--no-read', default='')
     a = ap.parse_args()
-    main(a.week, set(a.games.split(',')) if a.games else None, a.n, a.skip_cap)
+    main(a.week, set(a.games.split(',')) if a.games else None, a.n, a.skip_cap, frozenset(x for x in a.no_read.split(',') if x))

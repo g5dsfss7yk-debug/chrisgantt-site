@@ -66,3 +66,5 @@ Props model (Dec 1, Chris): KEEP the current props model after amendment 34 - se
 
 Props scope (Dec 1, Chris): RECEPTIONS props only on the props card and in parlays; passing/rushing/receiving yards props dropped
 (amendment 39). Anytime TD props are off as well (literal reading of 'receptions props only') - Chris can turn them back on.
+
+- READ GATE (Chris approved Dec 4). OPEN choices (Claude's, for Chris to confirm): a total read blocks only the opposite total; a spread/winner read on a team blocks the OTHER team's spread and teaser leg; reads do not block props (no prop reads yet); any logged read for that game's kickoff counts.
