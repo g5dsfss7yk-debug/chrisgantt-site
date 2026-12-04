@@ -499,3 +499,6 @@ ordinary game" - right; it was not asked for before kickoff (rule 7d) - process 
 Clean receptions props 5-2: Worthy O1.5 (3) W, Rice O3.5 (4) W, Gray O1.5 (2) W, E. Johnson O2.5 (3) W, Walker O2.5 (3) W,
 Downs U3.5 (8) L, Kelce O3.5 (3) L. Parlays (cap skipped - Chris's call, not model record): P1 Over/LA+1.5/Worthy LOST,
 P2 Downs U/Rice O LOST, P3 Gray O/E. Johnson O WON. One game - no model change from it (rule 7f).
+Correction (Chris, Dec 4): grade by BET, not by leg. Tonight's bets: 3 parlays + 1 teaser = 1-3 (25%). The teaser LOST
+(Rams +7.5 leg won, the second leg did not). I first reported the teaser leg as a "win" - misleading. From now on every
+review leads with bets won/lost (and money when the slip is logged), legs second.
