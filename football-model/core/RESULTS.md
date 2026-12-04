@@ -491,3 +491,11 @@ Openers: 2024-25 ESPN BET, 2026 DraftKings (ESPN core odds API; closes match nfl
   56.9% / 60.8%. The QB/line-move leak does NOT explain it. NOT checked: injury inputs (game-week report) - still a
   possible leak. Status: PROMISING, NOT PROVEN - only 3 seasons, one losing; needs a live early-week log.
 - TOTAL, centered: 52.9% of 401 / 57.1% of 168, p=0.216 - fails. Edge 2+: 61.9% of 42 / 69.6% of 23 (p=0.032, too few).
+
+## Dec 3 TNF review - KC 17 @ LA 10 (total 27)
+Card: teaser leg LA +7.5 WIN (KC by 7), winner KC WIN, spread LA +1.5 loss, total Over 43.5 loss.
+Defense-first test: Under 43.5 WIN, LA +1.5 loss. Chris (after kickoff, not logged as a read): "2 top teams, not an
+ordinary game" - right; it was not asked for before kickoff (rule 7d) - process miss.
+Clean receptions props 5-2: Worthy O1.5 (3) W, Rice O3.5 (4) W, Gray O1.5 (2) W, E. Johnson O2.5 (3) W, Walker O2.5 (3) W,
+Downs U3.5 (8) L, Kelce O3.5 (3) L. Parlays (cap skipped - Chris's call, not model record): P1 Over/LA+1.5/Worthy LOST,
+P2 Downs U/Rice O LOST, P3 Gray O/E. Johnson O WON. One game - no model change from it (rule 7f).
