@@ -470,3 +470,14 @@ Closing moneylines (nflverse, not DK), same-week combos. ROI per $1, 2011-17 / 2
 - Model chance 60%+: 2-leg +0.4% / -3.5% / +2.8%; 3-leg +1.9% / -4.4% / +5.9% (2018-26 loses).
 - Model chance 70%+: 2-leg +1.6% / -3.4% / -12.9%; 3-leg +6.5% / -7.1% / -20.1%.
 Parlaying picks that lose singly loses more. Winner picks hit ~67% (72-79% at 60%+/70%+), but the price already covers it.
+
+## Defense matchups and totals (amendment 45, Dec 4; core/results/defense_totals.txt). Ranks known before kickoff.
+TEST 1 (pass 52.4%+ both periods, 100+, p<.05) - ALL FAIL:
+- Both defenses top 8 -> Under 50.0% of 106 / 51.7% of 149 / 59.6% of 47 (2024-26). Last-3 rank: 53.2% / 50.7% / 48.8%.
+  Season AND last-3: 54.1% of 37 / 49.2% of 65. Top-8 D vs bottom-8 O -> Under 57.3% / 49.8% / 44.3%.
+  Both defenses bottom 8 -> Over 37.3% / 48.5% / 51.4% (odd, not a pre-stated rule - not chased).
+- Why: the closing total already prices the defenses. Both-top-8 games close at 43.5 on average and score 43.6;
+  all games close 45.2 and score 45.7 (closing lines, nflverse).
+TEST 2: main centered total 50.2% / 50.8% / 52.1%; defense-first total 48.7% / 49.1% / 52.1%; when they disagree,
+defense-first right 48.5% of 820 / 48.6% of 1353 / 50.0% of 428. Verdict: defense-first does NOT replace the main total.
+Neither total method beats the closing line - every NFL total pick stays a LEAN (near coin flip).

@@ -437,3 +437,18 @@ early/late periods, freeze, checks a-k).
     Subsets (Claude's choice, listed for Chris): model chance 60%+ and 70%+ on every leg.
     Verdict: ROI > 0 in BOTH periods with 100+ combos each. Combos share games, so no p-value is claimed. DK's own parlay
     prices are NOT assumed. Card changes only if Chris decides.
+45. (Dec 4, Chris: "Top 8, run both tests" - after "this is not an ordinary game, these are 2 top teams". Written BEFORE any result.)
+    Defense ranks known BEFORE kickoff: for every NFL week, the card's own ratings (cfb.ratings_for_slate, H from
+    nfl_test.json, games before that week only) -> defense.build composite rank among all teams (1 = best; = the card's
+    season defense rank). Also the card's last-3-games defense rank (defense.last3, games before that week; teams with
+    3+ games this season only). Graded at the nflverse closing total, pushes out. Periods 2011-17 / 2018-26, last 3
+    seasons 2024-26, season by season. Pass for any total rule = 52.4%+ both periods, 100+ each, p < 0.05 (as rule T/P/W).
+    TEST 1 - MATCHUP: games where BOTH defenses are top 8 (season rank). Under hit rate (and Over = 1 - Under). Also shown
+    (Claude's choices, listed for Chris): both top 8 by last-3 rank; both top 8 by season AND last-3; both defenses bottom 8;
+    one top-8 defense vs an offense in the bottom 8 (offense composite = mean z of the same six ratings on offense, sign so
+    higher = better offense: pass EPA, rush EPA, success, big plays, fewer sacks taken, fewer giveaways).
+    TEST 2 - DEFENSE-FIRST vs MAIN TOTAL on the same games: defense-first total pick (amendment 28: line - 2.0 x (home
+    composite + away composite); Under when the two defenses' composites sum above 0) vs the card's main CENTERED total
+    pick (balance.py / amendment 22). Report each one's hit rate, Over/Under share, and the record when they DISAGREE.
+    Verdict rule (Chris decides): defense-first REPLACES the main total on the card only if it hits higher than main in
+    BOTH periods AND 52.4%+ in both. Otherwise no card change unless Chris says so.
