@@ -495,3 +495,16 @@ early/late periods, freeze, checks a-k).
     (iv) leak check: lead_proe uses only games before the week; nflverse pass_oe comes from nflverse's expected-pass model
     (fitted by nflverse on many seasons) - a model input, not a result. 6b stays a finding unless it holds in (i)-(iii) in
     both periods; Chris decides any card use.
+48. (Dec 5, Chris on Toledo@Buffalo: "Toledo kept running the ball and killing the clock" - a team that sits on a lead kills
+    the total. Written BEFORE any result.) GAME SCRIPT -> TOTALS, the totals version of 47 test 6 (same definitions, no new
+    thresholds): favorite by 3+ at the closing line; its LEAD RUN RATE = run share of its run+pass plays (sacks = pass) when
+    LEADING by 8+ in quarters 3-4, over its last 16 games before this game (crosses seasons; needs 8+ games and 20+ such plays);
+    percentile among all teams with a value as of that week.
+    (a) favorite SITS ON THE LEAD (lead run rate top 25%) -> UNDER. (b) favorite KEEPS THROWING (bottom 25%) -> OVER.
+    College: raw run share (the college play-by-play has no expected-pass model - Claude's choice, listed). Lines and periods as
+      the college protocol: EARLY 2017-22 median closing total, LATE 2023-26 DraftKings closing total; last 3 = 2024-26.
+    NFL: 1 - pass rate over expected (nflverse pass_oe), exactly 47's 6b number; closing total; periods 2011-17 / 2018-26,
+      last 3 = 2024-26.
+    PASS = 52.4%+ both periods, 100+ bets each, p < 0.05 combined, AND 52.4%+ last 3 seasons. Season by season shown, plus the
+    Over/Under share (the two lines are opposite sides on purpose - no Under-only fix). Robustness printed, not used to pass:
+    cutoff 20% / 33%, favorite 3-6.5 vs 7+. Leak check: only games before this one feed the rate. Card changes only if Chris decides.
