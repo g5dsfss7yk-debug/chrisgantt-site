@@ -207,7 +207,7 @@ def nfl_schedules(force=False):
 def _nfl_release(kind, name, y, cols=None, force=False):
     os.makedirs(NFL, exist_ok=True)
     out = os.path.join(NFL, f'{kind}_{y}.parquet')
-    if os.path.exists(out) and not force:
+    if os.path.exists(out) and not force and not _stale(out, y):
         return out
     raw = os.path.join(NFL, 'raw'); os.makedirs(raw, exist_ok=True)
     rp = os.path.join(raw, f'{kind}_{y}.parquet')

@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 from math import erf, sqrt
 import numpy as np, pandas as pd
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
-import data, nfl, cfb, defense
+import data, nfl, cfb, defense, gamescript
 
 E = 'https://site.api.espn.com/apis/site/v2/sports/football/nfl'
 LOG = os.path.join(HERE, 'picks', 'log.csv')
@@ -77,6 +77,8 @@ def main(week=None):
     print(f"core NFL card - {now:%Y-%m-%d %H:%M} UTC. DK lines/injuries/weather from ESPN.")
     print("PROVEN TO MAKE MONEY: only the 6-pt teaser leg on dogs +1.5..+2.5 (76.5% / 77.1%, needs 73.9%). Everything else on this card is a LEAN - a pick, not a proven edge.")
     print("STRAIGHT-UP PICKS: the model picks the winner right about 2 of 3 times, but betting every one at the moneyline lost (-3.5% / -1.9%).")
+    LP, gswk = gamescript.lead_pct(); GSREC = gamescript.record()
+    print(f"** Game-script finding (amendment 47 6b) uses play-by-play through 2026 week {gswk}.")
     print(f"** Ratings use play-by-play through 2026 week {lastwk}. Totals CENTERED (amendment 22/23): recent drift {tmed:+.1f} pts removed - Overs/Unders balanced.\n")
     rows, bias = [], dict(over=0, total=0, fav=0, spread=0, home=0)
     for e in sb.get('events', []):
@@ -203,6 +205,20 @@ def main(week=None):
         if val >= 0.03:
             play += f" | the moneyline {wt} ({wml}) is also a good price by the model"
         print(f"  >> PLAY: {play}  [LEAN unless it says PROVEN]")
+        # amendment 47 6b (Chris, Dec 5: "Add it to the NFL card as a lean") - separate FINDING LEAN, not in >> PLAY (open choice)
+        gd, gl, gf, gp = gamescript.flag(hn, an, sp, LP)
+        if gd:
+            gprice = hsp if gd == hn else asp
+            clash = '  << OPPOSITE the >> PLAY spread' if gd != spt else ''
+            print(f"  GAME-SCRIPT LEAN (finding, NOT proven): {gd} +{gl:g} ({gprice}) - favorite {gf} SITS ON THE LEAD (pass rate over expected "
+                  f"when up 8+ in Q3-4: bottom {gp:.0%} of teams). Tested {GSREC}; failed for road favorites 2011-17.{clash}")
+            rows.append(dict(league='nfl', event=e['id'], kickoff=comp['date'], game=f'{an}@{hn}', market='gs_spread', side='home' if gd == hn else 'away',
+                             pick=gd, line=gl, price=gprice, label='GAME-SCRIPT FINDING LEAN (47 6b)', model=round(gp, 3),
+                             logged_at=now.isoformat(timespec='seconds'), result=None))
+        elif gf:
+            print(f"  game script: favorite {gf} lead pass rate percentile {'unknown (too few plays)' if gp is None else f'{gp:.0%}'} - no game-script lean")
+        else:
+            print("  game script: no favorite by 3+ - no game-script lean")
         # teaser leg: dog +1.5..+2.5
         dog = (hn, sp) if sp > 0 else (an, -sp)
         tz = json.load(open(os.path.join(HERE, 'results', 'nfl_test.json')))['results']['T']

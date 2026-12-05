@@ -10,7 +10,7 @@ LOG = os.path.join(HERE, 'picks', 'log.csv'); BETS = os.path.join(HERE, 'picks',
 ESPN = {'cfb': 'https://site.api.espn.com/apis/site/v2/sports/football/college-football',
         'nfl': 'https://site.api.espn.com/apis/site/v2/sports/football/nfl'}
 NAMES = {'spread': 'Spread (main card)', 'winner': 'Winner (main card)', 'total': 'Total (main card)',
-         'df_spread': 'Spread (defense-first live test)', 'df_total': 'Total (defense-first live test)',
+         'df_spread': 'Spread (defense-first live test)', 'gs_spread': 'Spread (game-script finding lean)', 'df_total': 'Total (defense-first live test)',
          'teaser_leg': 'NFL teaser leg (TESTED PICK)', 'chris_read': "Chris's game-day reads",
          'live_spread': "Chris's LIVE bets - spread", 'live_total': "Chris's LIVE bets - total", 'live_winner': "Chris's LIVE bets - winner"}
 
@@ -40,7 +40,7 @@ def grade_row(r, hs, as_):
             res = ((hs - as_) if r.side == 'home' else (as_ - hs)) + float(r.line)
         else:
             res = (hs - as_) * (1 if r.side == 'home' else -1)
-    elif r.market in ('spread', 'df_spread', 'teaser_leg'):
+    elif r.market in ('spread', 'df_spread', 'gs_spread', 'teaser_leg'):
         res = ((hs - as_) if r.side == 'home' else (as_ - hs)) + float(r.line)
     elif r.market in ('total', 'df_total'):
         res = (hs + as_ - float(r.line)) * (1 if r.side == 'over' else -1)
@@ -75,14 +75,14 @@ def main(day=None):
         if x.empty:
             continue
         print(f"{'COLLEGE' if lg == 'cfb' else 'NFL'}")
-        for mk in ('spread', 'winner', 'total', 'teaser_leg', 'df_spread', 'df_total', 'chris_read', 'live_spread', 'live_total', 'live_winner'):
+        for mk in ('spread', 'winner', 'total', 'teaser_leg', 'df_spread', 'gs_spread', 'df_total', 'chris_read', 'live_spread', 'live_total', 'live_winner'):
             y = x[x.market == mk]
             if y.empty:
                 continue
             extra = ''
             if mk in ('total', 'df_total'):
                 extra = f"   Overs {rec(y[y.side == 'over'].result)} | Unders {rec(y[y.side == 'under'].result)}"
-            elif mk in ('spread', 'df_spread'):
+            elif mk in ('spread', 'df_spread', 'gs_spread'):
                 extra = f"   home {rec(y[y.side == 'home'].result)} | away {rec(y[y.side == 'away'].result)}"
             if mk.startswith('live_') or mk == 'chris_read':                  # profit per $1 at the logged price
                 pr = pd.to_numeric(y.price, errors='coerce')

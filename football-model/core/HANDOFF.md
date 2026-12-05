@@ -71,3 +71,11 @@ Props scope (Dec 1, Chris): RECEPTIONS props only on the props card and in parla
 (amendment 39). Anytime TD props are off as well (literal reading of 'receptions props only') - Chris can turn them back on.
 
 - READ GATE (Chris approved Dec 4). OPEN choices (Claude's, for Chris to confirm): a total read blocks only the opposite total; a spread/winner read on a team blocks the OTHER team's spread and teaser leg; reads do not block props (no prop reads yet); any logged read for that game's kickoff counts.
+
+## Dec 5: game-script FINDING LEAN on the NFL card (Chris: "Add it to the NFL card as a lean")
+core/gamescript.py + card_nfl.py: favorite by 3+ whose lead pass rate over expected (up 8+, Q3-4, last 16 games) is in the bottom
+25% -> prints "GAME-SCRIPT LEAN (finding, NOT proven)" on the UNDERDOG with the 47 record read from results/style_tests.txt;
+logged as market gs_spread, graded by scoreboard.py. OPEN CHOICES (Claude's, listed for Chris - not yet approved):
+it is a separate line, NOT in >> PLAY and NOT a parlay leg; when it is opposite the >> PLAY spread the card says so and keeps
+both; it counts toward the 3-bet cap if Chris bets it; road favorites are not excluded (6b failed for them 2011-17).
+NFL nflverse files (pbp etc.) now also refresh every 6 h for the current season (same stale-cache bug as college).
