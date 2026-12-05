@@ -35,7 +35,9 @@ Betting work: football-model/core/HANDOFF.md (the old v3 README is retired). Sta
    yards props dropped after amendment 39; anytime TD off too) (DK lines via ESPN, all rule-6
    checks; ESPN has no DK prop PRICES - give the fair price, Chris compares to his slip). Props test: core/props_nfl.py - every prop is a LEAN (DK's prices beat the
    model on 119 logged prices); log every DK price Chris sends (Overs and Unders). Chris's placed bets go in
-   core/picks/bets.csv with the real stake and DK slip; card picks in core/picks/log.csv.
+   core/picks/bets.csv with the real stake and DK slip; card picks in core/picks/log.csv. LIVE BETS (Chris, Dec 5: "Yes, log my live bets"): log EVERY live bet Chris
+   reports, same turn, with core/log_entry.py live (game, market, side, DK live line, price, real stake, game clock/score and his reason
+   in --note, e.g. "clock-killing") - graded by core/scoreboard.py; ask for any missing detail, never fill it in.
 6. **Pre-bet checks - built into the tools, never skipped, carried into ANY rebuild (Chris has asked for these repeatedly).**
    Before any pick or prop, the tool output must show: (a) ESPN injury list - players Out/Doubtful/IR get NO prop and no
    parlay leg; Questionable = NOT VERIFIED; (b) starting QB checked against ESPN (Out/IR -> NOT VERIFIED for that team's picks and props, EXCEPT RB rushing OVERS, which are allowed - Chris, Nov 29: a QB out lifts the run game; RB rushing UNDERS on that team are NOT VERIFIED. Tested history does not show the lift: core/RESULTS.md); (c) teammates
