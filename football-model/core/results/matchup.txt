@@ -1,0 +1,28 @@
+Amendment 49 - how-teams-play matchup model, NO line in the model (core/PROTOCOL.md 49). Closing lines, pushes out.
+PASS = 52.4%+ both periods, 100+ each, p < 0.05, AND 52.4%+ last 3 seasons (winner: ROI > 0 in all three).
+
+COLLEGE (EARLY median close, LATE DK close): 8649 games with a prediction and a closing line
+  spread edge 0+  2017-22 48.8% of 4763 | 2023-26 50.5% of 3746 | 2024-26 50.3% of 3117 | p=1.000 | favorites 23%, home 53% | fails
+      by season: 2017 48%/746 | 2018 51%/772 | 2019 45%/781 | 2020 52%/520 | 2021 47%/799 | 2022 50%/1145 | 2023 51%/629 | 2024 51%/794 | 2025 48%/798 | 2026 51%/1525
+  spread edge 2+  2017-22 48.9% of 3848 | 2023-26 50.3% of 3067 | 2024-26 50.0% of 2563 | p=1.000 | favorites 18%, home 53% | fails
+  spread edge 4+  2017-22 48.8% of 3066 | 2023-26 50.5% of 2469 | 2024-26 50.0% of 2082 | p=1.000 | favorites 13%, home 53% | fails
+  total  edge 0+  2017-22 50.5% of 4794 | 2023-26 48.9% of 3776 | 2024-26 48.6% of 3146 | p=1.000 | Overs 65% | fails
+      by season: 2017 49%/755 | 2018 50%/782 | 2019 50%/781 | 2020 56%/524 | 2021 47%/803 | 2022 52%/1149 | 2023 50%/630 | 2024 52%/795 | 2025 46%/810 | 2026 48%/1541
+  total  edge 2+  2017-22 50.3% of 3694 | 2023-26 48.7% of 2844 | 2024-26 48.2% of 2395 | p=1.000 | Overs 69% | fails
+  total  edge 4+  2017-22 50.1% of 2705 | 2023-26 47.8% of 1976 | 2024-26 47.3% of 1658 | p=1.000 | Overs 72% | fails
+  winner 3%+ value  2017-22 ROI -1.2% of 1146 | 2023-26 ROI -11.9% of 2902 | 2024-26 ROI -11.7% of 2424 | fails
+  accuracy: margin squared error 350.5 (closing line 238.7); total squared error 301.5 (closing line 260.1)
+
+NFL (nflverse close): 3746 games with a prediction and a closing line
+  spread edge 0+  2012-17 50.4% of 1335 | 2018-26 49.9% of 2316 | 2024-26 46.7% of 738 | p=0.997 | favorites 26%, home 55% | fails
+      by season: 2012 50%/216 | 2013 48%/214 | 2014 53%/217 | 2015 50%/212 | 2016 49%/231 | 2017 52%/245 | 2018 53%/242 | 2019 49%/241 | 2020 52%/269 | 2021 49%/281 | 2022 54%/274 | 2023 51%/271 | 2024 46%/281 | 2025 49%/284 | 2026 43%/173
+  spread edge 2+  2012-17 49.1% of 752 | 2018-26 50.4% of 1352 | 2024-26 46.3% of 451 | p=0.988 | favorites 15%, home 57% | fails
+  spread edge 4+  2012-17 50.0% of 356 | 2018-26 52.6% of 686 | 2024-26 47.6% of 248 | p=0.679 | favorites 8%, home 59% | fails
+  total  edge 0+  2012-17 52.4% of 1360 | 2018-26 49.3% of 2354 | 2024-26 49.9% of 747 | p=0.992 | Overs 54% | fails
+      by season: 2012 55%/219 | 2013 48%/216 | 2014 56%/220 | 2015 53%/218 | 2016 51%/236 | 2017 52%/251 | 2018 52%/249 | 2019 52%/250 | 2020 48%/264 | 2021 51%/282 | 2022 49%/281 | 2023 43%/281 | 2024 51%/282 | 2025 51%/285 | 2026 47%/180
+  total  edge 2+  2012-17 51.5% of 678 | 2018-26 50.0% of 1259 | 2024-26 50.5% of 426 | p=0.956 | Overs 57% | fails
+  total  edge 4+  2012-17 54.7% of 245 | 2018-26 51.8% of 525 | 2024-26 54.1% of 183 | p=0.442 | Overs 61% | fails
+  winner 3%+ value  2012-17 ROI -6.6% of 991 | 2018-26 ROI -8.2% of 1686 | 2024-26 ROI -11.8% of 542 | fails
+  accuracy: margin squared error 182.0 (closing line 166.1); total squared error 187.7 (closing line 176.3)
+
+SUMMARY: 0 of 14 bet lines pass.

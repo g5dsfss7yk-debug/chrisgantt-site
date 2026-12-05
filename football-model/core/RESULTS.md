@@ -528,3 +528,17 @@ NFL sits on lead -> Under 55.9% of 202 / 44.3% of 323 / 45.8% of 107; keeps thro
 Robustness (20%/33% cutoffs, favorite 3-6.5 vs 7+) all fail. Toledo's 2026 lead-run percentile was 66% (not top 25%), so the
 rule would not have flagged today's game. Reading: a team's PAST game-script habit is already in the closing total; what Chris
 saw was in-game. His live reads are logged (log_entry.py live) and graded by scoreboard.py - that is where that read gets tested.
+
+## How-teams-play matchup model, NO line in the model (amendment 49, Dec 5; core/results/matchup.txt). Chris chose "A".
+Offense mix x (its run/pass EPA + defense's run/pass EPA allowed), big plays vs big plays allowed, success vs success allowed,
+pace, game script, site; last 16 games; refit weekly on earlier games only. ALL 14 LINES FAIL:
+| | College 2017-22 / 2023-26 / 2024-26 | NFL 2012-17 / 2018-26 / 2024-26 |
+|---|---|---|
+| Spread, all games | 48.8% / 50.5% / 50.3% (favorites 23%) | 50.4% / 49.9% / 46.7% (favorites 26%) |
+| Spread, edge 4+ | 48.8% / 50.5% / 50.0% | 50.0% / 52.6% / 47.6% |
+| Total, all games | 50.5% / 48.9% / 48.6% (Overs 65%) | 52.4% / 49.3% / 49.9% (Overs 54%) |
+| Total, edge 4+ | 50.1% / 47.8% / 47.3% | 54.7% of 245 / 51.8% of 525 / 54.1% of 183 |
+| Winner 3%+ value ROI | -1.2% / -11.9% / -11.7% | -6.6% / -8.2% / -11.8% |
+Squared error vs the closing line: college margin 350.5 vs 238.7, total 301.5 vs 260.1; NFL margin 182.0 vs 166.1, total
+187.7 vs 176.3. Biases: picks the underdog ~75% of the time; college totals 65-72% Overs. Raw (not schedule-adjusted) college
+numbers mislead badly (FCS and weak schedules). Second line-free model to fail (amendment 12 was the first).
