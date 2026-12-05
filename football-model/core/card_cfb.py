@@ -117,7 +117,7 @@ def main(ids):
     print(f"core COLLEGE card - {now:%Y-%m-%d %H:%M} UTC. DK lines from ESPN (DraftKings).")
     print("PROVEN TO MAKE MONEY: nothing in college. Every pick on this card is a LEAN - a pick, not a proven edge.")
     print("STRAIGHT-UP PICKS: the model picks the winner right about 3 of 4 times, but betting every one at the moneyline lost (-1.2% / -3.1%).")
-    print(f"** Ratings use play-by-play through 2026 week {lastwk} only (the free data has not added later weeks).")
+    print(f"** Ratings use play-by-play through 2026 week {lastwk} only (cfbfastR data, current season refreshed every 6 hours).")
     print(f"** In-season recalibration: margin {corr:+.2f} pts (from {ncorr} games this season), amendment 19.")
     print(f"** Spreads are CENTERED (amendment 29, Chris's call): the model's recent home lean of {smed:+.1f} pts vs DK is removed.")
     print("** No college injury list exists (ESPN: none) - injuries and starting lineups are NOT checked by any tool: check by hand.\n")

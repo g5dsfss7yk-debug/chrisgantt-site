@@ -36,9 +36,16 @@ def _download(url, path):
     os.replace(tmp, path)
 
 
+def _stale(path, y, hours=6):
+    """Bug fix Dec 5 2026: the CURRENT season's cached files were never refreshed (cached Nov 28 -> the college card ran
+    championship week on data through week 12 while the source had weeks 13-14). Refresh the current season after 6 hours."""
+    from datetime import datetime
+    return y >= datetime.now().year and time.time() - os.path.getmtime(path) > hours * 3600
+
+
 def fetch_cfb_pbp(y, force=False):
     out = os.path.join(CFB, f'pbp_{y}.parquet')
-    if os.path.exists(out) and not force:
+    if os.path.exists(out) and not force and not _stale(out, y):
         return out
     raw = os.path.join(CFB, 'raw'); os.makedirs(raw, exist_ok=True)
     rp = os.path.join(raw, f'pbp_{y}.parquet')
@@ -91,7 +98,7 @@ def _fill_passers(p, y):
 
 def fetch_cfb_players(y, force=False):
     out = os.path.join(CFB, f'players_{y}.parquet')
-    if os.path.exists(out) and not force:
+    if os.path.exists(out) and not force and not _stale(out, y):
         return out
     raw = os.path.join(CFB, 'raw'); os.makedirs(raw, exist_ok=True)
     rp = os.path.join(raw, f'ps_{y}.parquet')
