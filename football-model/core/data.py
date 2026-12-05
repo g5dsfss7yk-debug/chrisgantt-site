@@ -125,7 +125,7 @@ def fetch_cfb_players(y, force=False):
 
 def fetch_cfb_lines(y, force=False):
     out = os.path.join(CFB, f'lines_{y}.csv')
-    if os.path.exists(out) and not force:
+    if os.path.exists(out) and not force and not _stale(out, y):
         return out
     rows = []
     for st in ('regular', 'postseason'):

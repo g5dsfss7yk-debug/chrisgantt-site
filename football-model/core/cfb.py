@@ -79,9 +79,20 @@ def ratings_for_slate(hist, H, idx_now):
     return out
 
 
+def _cache_ok(p):
+    """Bug fix Dec 5 2026: feature caches were never rebuilt, so the 2026 calibration and QB start counts stopped at week 12.
+    A cache is used only if it is newer than the current season's play-by-play and lines (refreshed by data.py every 6 h)."""
+    from datetime import datetime
+    if not os.path.exists(p):
+        return False
+    y = datetime.now().year
+    src = [data.fetch_cfb_pbp(y), data.fetch_cfb_lines(y)]
+    return os.path.getmtime(p) >= max(os.path.getmtime(s) for s in src)
+
+
 def build(H, seasons=range(2014, 2027)):
     p = os.path.join(CACHE, f'features_H{H}.pkl' if PREV_K == 1.0 else f'features_H{H}_k{PREV_K}.pkl')
-    if os.path.exists(p):
+    if _cache_ok(p):
         return pd.read_pickle(p)
     tg = team_games(seasons)
     sl = slates(tg)
@@ -127,7 +138,7 @@ def lines(seasons):
 # ---------------------------------------------------------------- amendment 2 variables (QB, Elo, talent, returning, rest, travel)
 def extras(seasons=range(2014, 2027)):
     p = os.path.join(CACHE, 'extras.pkl')
-    if os.path.exists(p):
+    if _cache_ok(p):
         return pd.read_pickle(p)
     pb = data.cfb_pbp(seasons)
     gm = pb.groupby('game_id').agg(season=('season', 'first'), week=('week', 'first'), st=('season_type', 'first'),
