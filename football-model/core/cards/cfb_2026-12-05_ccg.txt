@@ -1,0 +1,107 @@
+core COLLEGE card - 2026-12-05 17:34 UTC. DK lines from ESPN (DraftKings).
+PROVEN TO MAKE MONEY: nothing in college. Every pick on this card is a LEAN - a pick, not a proven edge.
+STRAIGHT-UP PICKS: the model picks the winner right about 3 of 4 times, but betting every one at the moneyline lost (-1.2% / -3.1%).
+** Ratings use play-by-play through 2026 week 12 only (the free data has not added later weeks).
+** In-season recalibration: margin +0.37 pts (from 1470 games this season), amendment 19.
+** Spreads are CENTERED (amendment 29, Chris's call): the model's recent home lean of +0.2 pts vs DK is removed.
+** No college injury list exists (ESPN: none) - injuries and starting lineups are NOT checked by any tool: check by hand.
+
+** Totals are SLATE-CENTERED (amendment 24/25): median model-vs-DK gap across these 5 games = +2.3 pts, removed so Overs/Unders are balanced. Run the card on the WHOLE day's slate.
+
+Wake Forest @ Miami  Sat Dec 05 11:00 AM CT
+  SPREAD  Miami -3 (-108.0)  model: Miami by 5.7, centered edge 2.5  LEAN (2+ pts off the line: 53.2% 2020-22 / 53.5% 2023-26 - not proven)
+  STRAIGHT-UP PICK  Miami (-162) model chance 64%: good bet at this price by the model (needs 62%, value +3%) - NOT proven
+  TOTAL   Under 58.5 (-105.0)  model 60.5, slate gap +2.3 -> edge -0.4  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
+  >> PLAY: SPREAD Miami -3 (-108.0) edge 2.5 | TOTAL Under 58.5 (-105.0) edge 0.4 (COIN FLIP: edge under 0.5 - not a parlay leg)  [LEAN - nothing in college is proven]
+  DEFENSE Wake Forest: pass D 2, run D 1, pass rush 122, takeaways 40, big plays allowed 1, success allowed 1 | composite +2.32 (rank 1 of 138)
+    last 3 games: pass EPA allowed -1.17 (rank 2), rush EPA allowed -0.36 (rank 3), sacks on 3% of dropbacks (rank 121), takeaways 1.7/game (rank 19), big plays 1% (rank 1) | last-3 rank 1 of 138
+  DEFENSE Miami: pass D 86, run D 24, pass rush 61, takeaways 132, big plays allowed 22, success allowed 34 | composite +0.14 (rank 56 of 138)
+    last 3 games: pass EPA allowed +0.04 (rank 73), rush EPA allowed +0.11 (rank 83), sacks on 2% of dropbacks (rank 130), takeaways 0.3/game (rank 124), big plays 5% (rank 25) | last-3 rank 108 of 138
+    TREND: Miami defense SLIPPING (season rank 56 -> last 3 rank 108)
+  DEFENSE-FIRST (live test, no record yet): Wake Forest +3 (model Wake Forest by 3.6, edge 6.6); Under 58.5 (model 53.6, edge 4.9)
+  inputs: QB value +0.111/+0.339, Elo 1986/1993, talent 681/886, rest 7/7 days, travel 703 mi (away/home)
+  ** IN PROGRESS (3:08 - 1st): picks are vs the DK line ESPN shows; the model is PREGAME only - if DK's live line has moved with the score, the edge at the live price is unknown
+  ** Miami QB: Darian Mensah (most passes in last game: Boston College Eagles at Miami Hurricanes; 31 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** Wake Forest QB: Gio Lopez (most passes in last game: Duke Blue Devils at Wake Forest Demon Deacons; 17 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** CHANGE: total moved 56.5 -> 58.5 since the opener (DK via ESPN)
+  ** weather (ESPN forecast): 64F, gusts 3 mph, precip 13%
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+Toledo @ Buffalo  Sat Dec 05 11:00 AM CT
+  SPREAD  Buffalo +8.5 (-115.0)  model: Toledo by 7.5, centered edge 0.8  LEAN (under 2 pts off: 51.9% 2020-22 / 52.7% 2023-26 - not proven)
+  STRAIGHT-UP PICK  Toledo (-325) model chance 69%: NOT a good bet at this price (DK needs 76%, model says 69%)
+  TOTAL   Over 49.5 (-108.0)  model 53.4, slate gap +2.3 -> edge +1.6  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
+  >> PLAY: SPREAD Buffalo +8.5 (-115.0) edge 0.8 | TOTAL Over 49.5 (-108.0) edge 1.6  [LEAN - nothing in college is proven]
+  DEFENSE Toledo: pass D 8, run D 13, pass rush 34, takeaways 64, big plays allowed 72, success allowed 6 | composite +1.14 (rank 21 of 138)
+    last 3 games: pass EPA allowed -0.54 (rank 4), rush EPA allowed -0.18 (rank 11), sacks on 10% of dropbacks (rank 18), takeaways 1.0/game (rank 74), big plays 7% (rank 80) | last-3 rank 16 of 138
+  DEFENSE Buffalo: pass D 68, run D 85, pass rush 73, takeaways 46, big plays allowed 15, success allowed 102 | composite +0.08 (rank 59 of 138)
+    last 3 games: pass EPA allowed -0.12 (rank 43), rush EPA allowed +0.12 (rank 89), sacks on 7% of dropbacks (rank 54), takeaways 1.3/game (rank 44), big plays 3% (rank 9) | last-3 rank 34 of 138
+    TREND: Buffalo defense IMPROVING (season rank 59 -> last 3 rank 34)
+  DEFENSE-FIRST (live test, no record yet): Toledo -8.5 (model Toledo by 11.7, edge 3.2); Under 49.5 (model 47.1, edge 2.4)
+  inputs: QB value +0.257/+0.008, Elo 1554/1361, talent 556/549, rest 8/8 days, travel 264 mi (away/home)
+  ** IN PROGRESS (3:28 - 1st): picks are vs the DK line ESPN shows; the model is PREGAME only - if DK's live line has moved with the score, the edge at the live price is unknown
+  ** Buffalo QB: Jason Wright (most passes in last game: Buffalo Bulls at Akron Zips; 9 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** Toledo QB: John Alan Richter (most passes in last game: Toledo Rockets at Ohio Bobcats; 12 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** CHANGE: spread (home) moved +6 -> +8.5 since the opener (DK via ESPN)
+  ** weather: Ford Field is a dome (ESPN/CFBD) - not a factor
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+Texas @ Georgia  Sat Dec 05 03:00 PM CT
+  SPREAD  Georgia -7.5 (-115.0)  model: Georgia by 9.3, centered edge 1.5  LEAN (under 2 pts off: 51.9% 2020-22 / 52.7% 2023-26 - not proven)
+  STRAIGHT-UP PICK  Georgia (-345) model chance 73%: NOT a good bet at this price (DK needs 78%, model says 73%)
+  TOTAL   Under 43.5 (-115.0)  model 45.8, slate gap +2.3 -> edge +0.0  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
+  >> PLAY: SPREAD Georgia -7.5 (-115.0) edge 1.5 | TOTAL Under 43.5 (-115.0) edge 0.0 (COIN FLIP: edge under 0.5 - not a parlay leg)  [LEAN - nothing in college is proven]
+  DEFENSE Texas: pass D 11, run D 22, pass rush 31, takeaways 17, big plays allowed 30, success allowed 9 | composite +1.43 (rank 14 of 138)
+    last 3 games: pass EPA allowed -0.20 (rank 25), rush EPA allowed -0.07 (rank 25), sacks on 6% of dropbacks (rank 70), takeaways 2.0/game (rank 6), big plays 7% (rank 84) | last-3 rank 28 of 138
+  DEFENSE Georgia: pass D 1, run D 10, pass rush 12, takeaways 89, big plays allowed 37, success allowed 3 | composite +2.10 (rank 3 of 138)
+  PASS-RUSH MISMATCH: Georgia pass rush (top 25%) vs Texas line that gives up sacks (worst 25%)
+  RUN-D MISMATCH: Georgia run defense (top 25%) vs Texas run offense (worst 25%)
+    last 3 games: pass EPA allowed -1.26 (rank 1), rush EPA allowed -0.00 (rank 45), sacks on 9% of dropbacks (rank 35), takeaways 0.7/game (rank 102), big plays 6% (rank 46) | last-3 rank 13 of 138
+  DEFENSE-FIRST (live test, no record yet): Georgia -7.5 (model Georgia by 9.5, edge 2.0); Under 43.5 (model 36.4, edge 7.1)
+  inputs: QB value +0.153/+0.186, Elo 1953/2160, talent 985/1004, rest 8/7 days, travel 877 mi (away/home)
+  ** Georgia QB: Gunner Stockton (most passes in last game: Georgia Tech Yellow Jackets at Georgia Bulldogs; 19 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** Texas QB: Arch Manning (most passes in last game: Texas Longhorns at Texas A&M Aggies; 19 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** CHANGE: spread (home) moved -9.5 -> -7.5 since the opener (DK via ESPN)
+  ** weather: Mercedes-Benz Stadium is a dome (ESPN/CFBD) - not a factor
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+UCLA @ Indiana  Sat Dec 05 07:00 PM CT
+  SPREAD  Indiana -14 (-110.0)  model: Indiana by 16.4, centered edge 2.1  LEAN (2+ pts off the line: 53.2% 2020-22 / 53.5% 2023-26 - not proven)
+  STRAIGHT-UP PICK  Indiana (-650) model chance 85%: NOT a good bet at this price (DK needs 87%, model says 85%)
+  TOTAL   Over 39.5 (-110.0)  model 43.3, slate gap +2.3 -> edge +1.5  LEAN (slate-centered, under 2 pts off: 51.8% 2020-22 / 51.7% 2023-26)
+  >> PLAY: SPREAD Indiana -14 (-110.0) edge 2.1 | TOTAL Over 39.5 (-110.0) edge 1.5  [LEAN - nothing in college is proven]
+  DEFENSE UCLA: pass D 4, run D 12, pass rush 33, takeaways 1, big plays allowed 39, success allowed 8 | composite +1.89 (rank 6 of 138)
+    last 3 games: pass EPA allowed -0.15 (rank 32), rush EPA allowed -0.12 (rank 16), sacks on 7% of dropbacks (rank 59), takeaways 2.0/game (rank 6), big plays 5% (rank 28) | last-3 rank 18 of 138
+  DEFENSE Indiana: pass D 21, run D 27, pass rush 44, takeaways 8, big plays allowed 41, success allowed 25 | composite +1.23 (rank 17 of 138)
+  TURNOVER MISMATCH: Indiana takeaways (top 25%) vs UCLA giveaways (worst 25%)
+  RUN-D MISMATCH: Indiana run defense (top 25%) vs UCLA run offense (worst 25%)
+    last 3 games: pass EPA allowed -0.13 (rank 40), rush EPA allowed +0.11 (rank 86), sacks on 6% of dropbacks (rank 68), takeaways 1.7/game (rank 19), big plays 6% (rank 56) | last-3 rank 51 of 138
+    TREND: Indiana defense SLIPPING (season rank 17 -> last 3 rank 51)
+  DEFENSE-FIRST (live test, no record yet): UCLA +14 (model Indiana by 12.0, edge 2.0); Under 39.5 (model 33.3, edge 6.2)
+  inputs: QB value +0.208/+0.217, Elo 1757/2061, talent 774/735, rest 7/7 days, travel 1778 mi (away/home)
+  ** Indiana QB: Josh Hoover (most passes in last game: Purdue Boilermakers at Indiana Hoosiers; 33 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** UCLA QB: Ty Dieffenbach (most passes in last game: USC Trojans at UCLA Bruins; 11 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** CHANGE: spread (home) moved +11.5 -> -14 since the opener (DK via ESPN)
+  ** weather: Lucas Oil Stadium is a dome (ESPN/CFBD) - not a factor
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+North Texas @ UTSA  Sat Dec 05 07:00 PM CT
+  SPREAD  North Texas +4.5 (-110.0)  model: UTSA by 4.7, centered edge 0.0  LEAN (under 2 pts off: 51.9% 2020-22 / 52.7% 2023-26 - not proven)
+  STRAIGHT-UP PICK  UTSA (-198) model chance 62%: NOT a good bet at this price (DK needs 66%, model says 62%)
+  TOTAL   Under 57.5 (-110.0)  model 56.6, slate gap +2.3 -> edge -3.2  LEAN (slate-centered, 2+ pts off: 52.0% 2020-22 / 55.7% 2023-26)
+  >> PLAY: SPREAD North Texas +4.5 (-110.0) edge 0.0 | TOTAL Under 57.5 (-110.0) edge 3.2  [LEAN - nothing in college is proven]
+  DEFENSE North Texas: pass D 132, run D 54, pass rush 57, takeaways 23, big plays allowed 132, success allowed 79 | composite -0.46 (rank 95 of 138)
+    last 3 games: pass EPA allowed +0.31 (rank 118), rush EPA allowed +0.05 (rank 64), sacks on 10% of dropbacks (rank 19), takeaways 1.0/game (rank 74), big plays 11% (rank 128) | last-3 rank 98 of 138
+  DEFENSE UTSA: pass D 111, run D 56, pass rush 136, takeaways 103, big plays allowed 17, success allowed 39 | composite -0.29 (rank 87 of 138)
+    last 3 games: pass EPA allowed -0.02 (rank 60), rush EPA allowed +0.01 (rank 47), sacks on 3% of dropbacks (rank 124), takeaways 1.3/game (rank 44), big plays 5% (rank 39) | last-3 rank 63 of 138
+  DEFENSE-FIRST (live test, no record yet): UTSA -4.5 (model UTSA by 5.0, edge 0.5); Over 57.5 (model 59.0, edge 1.5)
+  inputs: QB value +0.016/+0.115, Elo 1612/1525, talent 602/656, rest 7/8 days, travel 273 mi (away/home)
+  ** UTSA QB: Owen McCown (most passes in last game: Tulsa Golden Hurricane at UTSA Roadrunners; 34 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** North Texas QB: James Tyre (most passes in last game: UAB Blazers at North Texas Mean Green; 0 starts in the data) - starter NOT confirmed (no college injury/lineup data)
+  ** NOT VERIFIED - BACKUP QB: James Tyre has 0 starts in the data (needs 4) - spread/total NOT VERIFIED
+  ** CHANGE: spread (home) moved -7.5 -> -4.5 since the opener (DK via ESPN)
+  ** CHANGE: total moved 53.5 -> 57.5 since the opener (DK via ESPN)
+  ** weather: Alamodome is a dome (ESPN/CFBD) - not a factor
+  ** BET CAP: at most 3 bets on this game; never two parlay legs from the same team
+
+BIAS CHECK (rule 7b): Overs 40% of totals, favorites 60% and home teams 80% of spread picks  << past 65% one way: home teams
