@@ -46,10 +46,10 @@ Chris's bets: MIN@WIS teaser Wis -2.5 / Over 30.5, $5 at -115, WON $9.34.
   64.9% (2026 DK), passes; leak check clean for QB/line moves, injuries not checked; 2025 lost - PROMISING, NOT PROVEN.
   Chris DECLINED early-week cards (Dec 4: too far ahead for injuries and non-starters). Do NOT propose early cards again.
   (2) Chris's LIVE bets and (3) his READS are logged with `python core/log_entry.py live|read ...` into core/picks/log.csv
+  (markets live_spread/live_total/live_winner, chris_read on any market); core/scoreboard.py grades them with profit per $1.
   LIVE BETS (Chris, Dec 5: "Yes, log my live bets"): log EVERY live bet Chris reports, the same turn, with log_entry.py live; put the
   game clock/score and his reason in --note (e.g. "clock-killing: Toledo running, up 10 Q3") so each kind of read can be graded
   separately. Background: amendment 48 (pregame game-script totals) failed - his in-game read can only be proven from these logs.
-  (markets live_spread/live_total/live_winner, chris_read on any market); core/scoreboard.py grades them with profit per $1.
 - cfbfastR 2026 play-by-play lags (ended at week 12 on Nov 27) - the card prints the last week it has.
 - Open-Meteo is rate-limited some days; v9 Miami weather re-fetch is moot (v9 retired).
 
