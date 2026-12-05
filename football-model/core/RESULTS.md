@@ -520,3 +520,11 @@ Finals: JXST 20 @ LIB 17; LT 17 @ GASO 41; TTU 33 vs UTAH 34; SDSU 17 @ BOIS 28;
 Clean games (4): spreads 1-3 (all favorites; dogs covered 3 of 4), winners 3-1, totals 2-2. NDSU@UNM (NOT VERIFIED,
 backup QBs): UNM -9.5 loss, winner win, Under 38.5 loss. Parlays (not bet): P1 Utah Under/Utah -1.5 LOST, P2 Liberty
 Over/-11.5 LOST -> 0-2. Defense-first test: spreads 3-2 (all dogs/away), totals 1-4.
+
+## Game script -> totals (amendment 48, Dec 5; core/results/script_totals.txt). Chris's Toledo read: ran the ball, killed the clock.
+Favorite by 3+, its run rate when up 8+ in Q3-4 over its last 16 games. ALL 4 LINES FAIL:
+College sits on lead -> Under 50.5% of 1000 / 50.4% of 700 / 50.3% of 575 (2024-26); keeps throwing -> Over 49.2% / 48.0% / 47.9%.
+NFL sits on lead -> Under 55.9% of 202 / 44.3% of 323 / 45.8% of 107; keeps throwing -> Over 52.9% / 47.7% / 51.4%.
+Robustness (20%/33% cutoffs, favorite 3-6.5 vs 7+) all fail. Toledo's 2026 lead-run percentile was 66% (not top 25%), so the
+rule would not have flagged today's game. Reading: a team's PAST game-script habit is already in the closing total; what Chris
+saw was in-game. His live reads are logged (log_entry.py live) and graded by scoreboard.py - that is where that read gets tested.
