@@ -508,3 +508,25 @@ early/late periods, freeze, checks a-k).
     PASS = 52.4%+ both periods, 100+ bets each, p < 0.05 combined, AND 52.4%+ last 3 seasons. Season by season shown, plus the
     Over/Under share (the two lines are opposite sides on purpose - no Under-only fix). Robustness printed, not used to pass:
     cutoff 20% / 33%, favorite 3-6.5 vs 7+. Leak check: only games before this one feed the rate. Card changes only if Chris decides.
+49. (Dec 5, Chris chose "A": "get off the averages ... pick from your models, not DK's". Written BEFORE any result.)
+    HOW-TEAMS-PLAY MATCHUP MODEL, NO DK LINE ANYWHERE IN THE MODEL. DK's line is used only afterwards, to choose the side to bet.
+    Each team's points vs this opponent come from how THIS offense plays meeting how THIS defense defends (last 16 games before
+    the game, crossing seasons, 8+ games; raw, no opponent adjustment):
+      1 MIX-MATCHED EFFICIENCY = offense's neutral pass rate x (its EPA per dropback + defense's EPA per dropback allowed)
+        + (1 - pass rate) x (its EPA per run + defense's EPA per run allowed). Neutral = win prob 0.2-0.8, quarters 1-3.
+      2 BIG PLAYS = offense's 20+ yd play rate + defense's 20+ yd plays allowed rate.
+      3 STAYING ON SCHEDULE = offense's success rate (EPA > 0) + defense's success rate allowed.
+      4 PACE = offense's plays per game + defense's plays faced per game.
+      5 GAME SCRIPT = offense's pass rate when leading by 8+ in Q3-4 (missing -> that week's mean of all teams).
+      6 SITE = home 1 / neutral 0 / away -1.
+    Team points = least squares on 1-6, REFIT EVERY WEEK on all earlier games only (scores only, no line, no centering - scoring
+    drift is followed by the weekly refit, not by DK). Spread = home pts - away pts; total = sum; winner chance = normal on the
+    margin with the residual sd of the fit.
+    Bets vs the closing line (college EARLY 2017-22 median close / LATE 2023-26 DK close; NFL 2012-17 / 2018-26 nflverse close),
+    last 3 = 2024-26: spread and total at edge 0+ / 2+ / 4+; winner where the model chance beats the moneyline break-even by 3+.
+    PASS = 52.4%+ both periods, 100+ each, p < 0.05 combined, AND 52.4%+ last 3 seasons (winner: positive ROI all three).
+    Season by season shown; Over / favorite / home shares shown (rule 7b). Compared with the core card's model on the same games.
+    Leak check: features and fit use only games before the week; the line never enters the model.
+    CLAUDE'S CHOICES, listed for Chris before any pick: the 6 inputs; last 16 games; weekly refit; least squares; missing game
+    script -> week mean; success = EPA > 0; 20+ yd = big play. 47's choices reused: neutral definition, 16-game window.
+    No card change unless it passes and Chris decides.
