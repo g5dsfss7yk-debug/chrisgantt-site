@@ -542,3 +542,14 @@ pace, game script, site; last 16 games; refit weekly on earlier games only. ALL 
 Squared error vs the closing line: college margin 350.5 vs 238.7, total 301.5 vs 260.1; NFL margin 182.0 vs 166.1, total
 187.7 vs 176.3. Biases: picks the underdog ~75% of the time; college totals 65-72% Overs. Raw (not schedule-adjusted) college
 numbers mislead badly (FCS and weak schedules). Second line-free model to fail (amendment 12 was the first).
+
+## Learning model of DK's mistakes (amendment 50, Dec 6; core/results/learner_nfl.txt, learner_cfb.txt). Chris: "a model that learns".
+Target = result minus DK's closing number; inputs = each team's last 8 games as separate slots (no averages); LightGBM retrained
+every week. Bet when it says DK is off by 3+. ALL 4 LINES FAIL:
+| | Early | Recent | Last 3 |
+|---|---|---|---|
+| NFL spread 3+ | 48.3% of 389 (2012-17) | 49.8% of 630 (2018-26) | 55.7% of 140 |
+| NFL total 3+ | 47.8% of 366 | 48.7% of 682 | 48.5% of 167 (Overs 62%) |
+| College spread 3+ | 51.1% of 1530 (2017-22) | 49.5% of 311 (2023-26) | 51.2% of 213 |
+| College total 3+ | 50.3% of 1716 | 51.3% of 390 | 51.1% of 270 (Overs 64%) |
+No input carried more than ~2% of the model's weight - it found no pattern in past games that DK misses.

@@ -1,0 +1,15 @@
+Amendment 50 - learning model of DK's mistakes (core/PROTOCOL.md 50). Last 8 games per team, each game its own input;
+LightGBM retrained every week on earlier weeks only. Bet when the predicted DK miss is 3+ pts. Pushes out.
+PASS = 52.4%+ both periods, 100+ each, p < 0.05, AND 52.4%+ last 3 seasons.
+
+COLLEGE (EARLY median close / LATE DK close): 10374 games predicted
+  spread 3+  2017-22 51.1% of 1530 | 2023-26 49.5% of 311 | 2024-26 51.2% of 213 | p=0.913 | favorites 50%, home 41% | fails
+      by season: 2017 46%/327 | 2018 54%/288 | 2019 50%/248 | 2020 53%/157 | 2021 53%/220 | 2022 53%/290 | 2023 46%/98 | 2024 52%/88 | 2025 48%/71 | 2026 54%/54
+  spread 0+  2017-22 50.5% of 4940 | 2023-26 50.4% of 3110 | 2024-26 50.6% of 2481 | p=1.000 | favorites 51%, home 46% | reference only
+  total  3+  2017-22 50.3% of 1716 | 2023-26 51.3% of 390 | 2024-26 51.1% of 270 | p=0.960 | Overs 64% | fails
+      by season: 2017 51%/317 | 2018 51%/342 | 2019 49%/305 | 2020 49%/142 | 2021 50%/244 | 2022 51%/366 | 2023 52%/120 | 2024 49%/99 | 2025 45%/85 | 2026 59%/86
+  total  0+  2017-22 51.1% of 4971 | 2023-26 51.4% of 3136 | 2024-26 51.7% of 2506 | p=0.984 | Overs 59% | reference only
+  top inputs (spread, last fit): a_ou_6 2%, h_o_big_8 1%, a_ou_8 1%, a_neu_pass_7 1%, a_ou_3 1%, a_ats_1 1%, h_plays_1 1%, a_neu_pass_4 1%
+  top inputs (total, last fit): a_ats_2 1%, a_d_big_8 1%, h_ou_8 1%, tline 1%, h_ou_7 1%, a_ats_1 1%, a_lead_run_5 1%, h_o_big_3 1%
+
+SUMMARY: 0 of 2 bet lines pass.
