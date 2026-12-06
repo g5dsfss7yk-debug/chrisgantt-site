@@ -530,3 +530,23 @@ early/late periods, freeze, checks a-k).
     CLAUDE'S CHOICES, listed for Chris before any pick: the 6 inputs; last 16 games; weekly refit; least squares; missing game
     script -> week mean; success = EPA > 0; 20+ yd = big play. 47's choices reused: neutral definition, 16-game window.
     No card change unless it passes and Chris decides.
+50. (Dec 6, Chris: "innovation and a model that learns" - approved defaults, "include NFL". Written BEFORE any result.)
+    LEARNING MODEL OF DK'S MISTAKES. Target = what DK's closing number got wrong: spread target = home margin + home closing
+    spread (> 0 home covered); total target = final total - closing total. NOT a score prediction.
+    Inputs, NO averages: each team's LAST 8 GAMES before this one, each game kept as its own slot (1 = most recent): points for,
+    points against, margin vs that game's closing spread, total vs that game's closing total, site, offense EPA/play, success
+    rate, big-play (20+ yd) rate, plays (pace), neutral pass rate, run rate when leading by 8+ in Q3-4, defense EPA/play,
+    success and big-play rate allowed. Plus this game's closing spread, closing total and neutral site. Teams need 8 prior
+    games (crosses seasons).
+    Learner: gradient-boosted trees (LightGBM 4.x; fixed settings: 300 trees, learning rate 0.03, 15 leaves, 50+ games per
+    leaf, 50% of inputs and 80% of games sampled per tree, seed 1). RETRAINED EVERY WEEK on all earlier weeks only.
+    Bet when the predicted DK miss is 3+ pts: spread -> the side it says DK under-rated; total -> Over if + , Under if -.
+    Lines: NFL nflverse closing (2010+ inputs), test 2012-17 / 2018-26, last 3 = 2024-26. College closing = DK where it
+    exists, else median of books, for inputs and training; graded EARLY 2017-22 median close / LATE 2023-26 DK close;
+    last 3 = 2024-26.
+    PASS = 52.4%+ both periods, 100+ bets each, p < 0.05 combined, AND 52.4%+ last 3 seasons. Season by season; Over/Under,
+    favorite/dog, home/away shares (rule 7b); edge 0+ shown for reference only. Top inputs printed. Leak check: every input
+    is from games before this one; training only on earlier weeks. A pass is a bug until shown otherwise (rule 7f) - if
+    anything passes, re-run with the order of games inside each week shuffled and with the current game's line removed.
+    CHOICES: Chris approved the defaults (trees, last 8 games, weekly retrain, 3+ pts, both leagues). Claude's choices,
+    listed: the per-game inputs above, the tree settings, 8 prior games required, DK-else-median for college inputs.
