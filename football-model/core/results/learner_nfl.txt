@@ -1,0 +1,15 @@
+Amendment 50 - learning model of DK's mistakes (core/PROTOCOL.md 50). Last 8 games per team, each game its own input;
+LightGBM retrained every week on earlier weeks only. Bet when the predicted DK miss is 3+ pts. Pushes out.
+PASS = 52.4%+ both periods, 100+ each, p < 0.05, AND 52.4%+ last 3 seasons.
+
+NFL (nflverse closing lines): 3375 games predicted
+  spread 3+  2012-17 48.3% of 389 | 2018-26 49.8% of 630 | 2024-26 55.7% of 140 | p=0.979 | favorites 60%, home 53% | fails
+      by season: 2014 48%/81 | 2015 46%/102 | 2016 52%/107 | 2017 46%/99 | 2018 50%/94 | 2019 39%/96 | 2020 55%/85 | 2021 49%/83 | 2022 49%/68 | 2023 48%/64 | 2024 56%/45 | 2025 57%/69 | 2026 54%/26
+  spread 0+  2012-17 50.4% of 952 | 2018-26 49.3% of 2340 | 2024-26 50.5% of 738 | p=0.999 | favorites 52%, home 49% | reference only
+  total  3+  2012-17 47.8% of 366 | 2018-26 48.7% of 682 | 2024-26 48.5% of 167 | p=0.996 | Overs 62% | fails
+      by season: 2014 45%/82 | 2015 44%/97 | 2016 50%/84 | 2017 51%/103 | 2018 47%/97 | 2019 45%/91 | 2020 45%/96 | 2021 44%/86 | 2022 58%/79 | 2023 56%/66 | 2024 52%/67 | 2025 39%/62 | 2026 58%/38
+  total  0+  2012-17 49.3% of 967 | 2018-26 49.7% of 2378 | 2024-26 49.3% of 747 | p=0.999 | Overs 55% | reference only
+  top inputs (spread, last fit): a_o_big_8 2%, h_d_suc_7 1%, a_o_epa_1 1%, a_d_suc_7 1%, a_o_epa_2 1%, h_d_big_3 1%, h_o_suc_4 1%, a_d_suc_2 1%
+  top inputs (total, last fit): h_d_suc_1 1%, a_neu_pass_3 1%, h_neu_pass_5 1%, h_o_big_3 1%, h_d_big_3 1%, h_ats_5 1%, h_o_suc_4 1%, h_o_epa_5 1%
+
+SUMMARY: 0 of 2 bet lines pass.
